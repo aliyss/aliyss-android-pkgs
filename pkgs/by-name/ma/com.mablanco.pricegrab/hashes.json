@@ -1,18 +1,18 @@
 {
-  "apkName": "com.mablanco.pricegrab_12.apk",
+  "apkName": "com.mablanco.pricegrab_14.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-S+VSsofO9jBM7Ir9BJY3RuyO4/wwumzjyZCUWJK8LkA="
+      "hash": "sha256-uHeughIdPjVaI3QrizU5m+yrvQQE82rG64nZHyBOF84="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-S+VSsofO9jBM7Ir9BJY3RuyO4/wwumzjyZCUWJK8LkA="
+      "hash": "sha256-uHeughIdPjVaI3QrizU5m+yrvQQE82rG64nZHyBOF84="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-S+VSsofO9jBM7Ir9BJY3RuyO4/wwumzjyZCUWJK8LkA="
+      "hash": "sha256-uHeughIdPjVaI3QrizU5m+yrvQQE82rG64nZHyBOF84="
     }
   },
-  "version": "0.1.11"
+  "version": "0.1.13"
 }

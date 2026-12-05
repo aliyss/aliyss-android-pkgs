@@ -1,18 +1,18 @@
 {
-  "apkName": "org.privacyguides.verifiedapps_26060014.apk",
+  "apkName": "org.privacyguides.verifiedapps_26110004.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-/UHWoQE90Q5FAqiVOaSuQK/ApgLLdWqcVmUIbAerZLY="
+      "hash": "sha256-jFMzkDvcpVaKS6C3fRAv/8QvD2P2GGEMRWdQwCo+KPs="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-/UHWoQE90Q5FAqiVOaSuQK/ApgLLdWqcVmUIbAerZLY="
+      "hash": "sha256-jFMzkDvcpVaKS6C3fRAv/8QvD2P2GGEMRWdQwCo+KPs="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-/UHWoQE90Q5FAqiVOaSuQK/ApgLLdWqcVmUIbAerZLY="
+      "hash": "sha256-jFMzkDvcpVaKS6C3fRAv/8QvD2P2GGEMRWdQwCo+KPs="
     }
   },
-  "version": "26.6.14"
+  "version": "26.11.4"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "com.phonepvr.friends_1.apk",
+  "apkName": "com.phonepvr.friends_30004.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-cUz3sgsFzyAu50FvmOS1pRCmvEdPdzmKmJtiI/hinYY="
+      "hash": "sha256-rYJfKBVch6kDvnf0a0pkXekfLOl2VKhPyKFJ7R3JGjk="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-cUz3sgsFzyAu50FvmOS1pRCmvEdPdzmKmJtiI/hinYY="
+      "hash": "sha256-rYJfKBVch6kDvnf0a0pkXekfLOl2VKhPyKFJ7R3JGjk="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-cUz3sgsFzyAu50FvmOS1pRCmvEdPdzmKmJtiI/hinYY="
+      "hash": "sha256-rYJfKBVch6kDvnf0a0pkXekfLOl2VKhPyKFJ7R3JGjk="
     }
   },
-  "version": "1.0.0"
+  "version": "1.1.5"
 }

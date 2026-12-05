@@ -1,18 +1,18 @@
 {
-  "apkName": "com.mkulesh.onpc_50.apk",
+  "apkName": "com.mkulesh.onpc_51.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-O3PzkaGm8kQc/6fYp7NHQY9qGhiikM0pOa3uYR2RN0A="
+      "hash": "sha256-lWU/tv4ffVltwASCJ+3c7VONfPsuA1qLd7QyA+KdBbM="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-O3PzkaGm8kQc/6fYp7NHQY9qGhiikM0pOa3uYR2RN0A="
+      "hash": "sha256-lWU/tv4ffVltwASCJ+3c7VONfPsuA1qLd7QyA+KdBbM="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-O3PzkaGm8kQc/6fYp7NHQY9qGhiikM0pOa3uYR2RN0A="
+      "hash": "sha256-lWU/tv4ffVltwASCJ+3c7VONfPsuA1qLd7QyA+KdBbM="
     }
   },
-  "version": "1.37"
+  "version": "1.38"
 }

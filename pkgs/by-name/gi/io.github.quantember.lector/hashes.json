@@ -1,18 +1,18 @@
 {
-  "apkName": "io.github.quantember.lector_12.apk",
+  "apkName": "io.github.quantember.lector_21.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-JuJciaPMtZYL2mOk/tTM242HOSNE7NcsACT5gewH3/M="
+      "hash": "sha256-9w5JALPW0T8pSnLZdrQ+S3mV2zxtYZ6ZDQZynrBIFh4="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-JuJciaPMtZYL2mOk/tTM242HOSNE7NcsACT5gewH3/M="
+      "hash": "sha256-9w5JALPW0T8pSnLZdrQ+S3mV2zxtYZ6ZDQZynrBIFh4="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-JuJciaPMtZYL2mOk/tTM242HOSNE7NcsACT5gewH3/M="
+      "hash": "sha256-9w5JALPW0T8pSnLZdrQ+S3mV2zxtYZ6ZDQZynrBIFh4="
     }
   },
-  "version": "0.6.3"
+  "version": "0.6.6"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "com.superproductivity.superproductivity_1819009000.apk",
+  "apkName": "com.superproductivity.superproductivity_2002009000.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-cgIFqecvtmElJuQyiwdhd2VYzifbBrZEq3Z+VF2E7lM="
+      "hash": "sha256-uX/1kVXVCfSRzrmtMo606Z+KyaZsavuMWcRngeAALWc="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-cgIFqecvtmElJuQyiwdhd2VYzifbBrZEq3Z+VF2E7lM="
+      "hash": "sha256-uX/1kVXVCfSRzrmtMo606Z+KyaZsavuMWcRngeAALWc="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-cgIFqecvtmElJuQyiwdhd2VYzifbBrZEq3Z+VF2E7lM="
+      "hash": "sha256-uX/1kVXVCfSRzrmtMo606Z+KyaZsavuMWcRngeAALWc="
     }
   },
-  "version": "18.19.0"
+  "version": "20.2.0"
 }

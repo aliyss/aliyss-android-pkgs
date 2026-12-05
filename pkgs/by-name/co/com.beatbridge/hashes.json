@@ -1,18 +1,18 @@
 {
-  "apkName": "com.beatbridge_3704.apk",
+  "apkName": "com.beatbridge_8704.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-q2cASGVP83u4pi5pF1wQQ8GO2zWVxh4xU3l5TEjyP7o="
+      "hash": "sha256-hGRqHQw4DSXqZK0kYWqxarHm1CfjxdG2RhQPDpJViZk="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-q2cASGVP83u4pi5pF1wQQ8GO2zWVxh4xU3l5TEjyP7o="
+      "hash": "sha256-hGRqHQw4DSXqZK0kYWqxarHm1CfjxdG2RhQPDpJViZk="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-q2cASGVP83u4pi5pF1wQQ8GO2zWVxh4xU3l5TEjyP7o="
+      "hash": "sha256-hGRqHQw4DSXqZK0kYWqxarHm1CfjxdG2RhQPDpJViZk="
     }
   },
-  "version": "1.0.37"
+  "version": "1.0.87"
 }

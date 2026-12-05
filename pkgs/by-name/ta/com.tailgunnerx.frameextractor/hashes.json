@@ -1,18 +1,18 @@
 {
-  "apkName": "com.tailgunnerx.frameextractor_2.apk",
+  "apkName": "com.tailgunnerx.frameextractor_3.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-hjKTkH8y0I52NnpjxuV3cPvm85ZEdTfntNByvt041FU="
+      "hash": "sha256-/iJBqcu5S7syTmVsWRFPLnRm6XuJhL1OvRzZbBvu3ms="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-hjKTkH8y0I52NnpjxuV3cPvm85ZEdTfntNByvt041FU="
+      "hash": "sha256-/iJBqcu5S7syTmVsWRFPLnRm6XuJhL1OvRzZbBvu3ms="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-hjKTkH8y0I52NnpjxuV3cPvm85ZEdTfntNByvt041FU="
+      "hash": "sha256-/iJBqcu5S7syTmVsWRFPLnRm6XuJhL1OvRzZbBvu3ms="
     }
   },
-  "version": "1.1"
+  "version": "1.2"
 }

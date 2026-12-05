@@ -1,18 +1,18 @@
 {
-  "apkName": "com.rk.taskmanager_52.apk",
+  "apkName": "com.rk.taskmanager_58.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-02u21TpfPxBBV2TSJJ5rqxAcogDqhE9UibtTeB/EGAQ="
+      "hash": "sha256-lBXPrA/W7+wnXbPjzSDiAuXGAgzTQOcIPgrQwug3GxA="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-02u21TpfPxBBV2TSJJ5rqxAcogDqhE9UibtTeB/EGAQ="
+      "hash": "sha256-lBXPrA/W7+wnXbPjzSDiAuXGAgzTQOcIPgrQwug3GxA="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-02u21TpfPxBBV2TSJJ5rqxAcogDqhE9UibtTeB/EGAQ="
+      "hash": "sha256-lBXPrA/W7+wnXbPjzSDiAuXGAgzTQOcIPgrQwug3GxA="
     }
   },
-  "version": "1.5.2"
+  "version": "1.5.8"
 }

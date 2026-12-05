@@ -1,18 +1,18 @@
 {
-  "apkName": "in.hridayan.ashell_62.apk",
+  "apkName": "in.hridayan.ashell_64.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-D/mmlPzbLa/VZhysKFpJtFQcezO8OOjhrrr/paSONLI="
+      "hash": "sha256-tuVlZu6xbMXnzGBs52y9bws4CxQBEykH90eF3K0dksk="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-D/mmlPzbLa/VZhysKFpJtFQcezO8OOjhrrr/paSONLI="
+      "hash": "sha256-tuVlZu6xbMXnzGBs52y9bws4CxQBEykH90eF3K0dksk="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-D/mmlPzbLa/VZhysKFpJtFQcezO8OOjhrrr/paSONLI="
+      "hash": "sha256-tuVlZu6xbMXnzGBs52y9bws4CxQBEykH90eF3K0dksk="
     }
   },
-  "version": "v7.4.0"
+  "version": "v8.1.0"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "com.kylecorry.trail_sense_147.apk",
+  "apkName": "com.kylecorry.trail_sense_149.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-PXUNnJ1+A0ow5u3hvJbx78BXZDfztdzVCAvszZ2nPdI="
+      "hash": "sha256-W9qddQZWN5tceqz9KyzAYCM/S/jgxxIse/3PN8O6k9U="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-PXUNnJ1+A0ow5u3hvJbx78BXZDfztdzVCAvszZ2nPdI="
+      "hash": "sha256-W9qddQZWN5tceqz9KyzAYCM/S/jgxxIse/3PN8O6k9U="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-PXUNnJ1+A0ow5u3hvJbx78BXZDfztdzVCAvszZ2nPdI="
+      "hash": "sha256-W9qddQZWN5tceqz9KyzAYCM/S/jgxxIse/3PN8O6k9U="
     }
   },
-  "version": "8.1.1"
+  "version": "8.3.0"
 }

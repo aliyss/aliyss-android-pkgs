@@ -1,18 +1,18 @@
 {
-  "apkName": "dev.pgaxis.musicaxs_32.apk",
+  "apkName": "dev.pgaxis.musicaxs_39.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-b6+Gxu4OwF91osUpFuyYfxjiQgwGXO09467RVlrATjk="
+      "hash": "sha256-TPWet/XJO0Z9q+bsWKRpU9MMObuUy8u7uC05D3UpMck="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-b6+Gxu4OwF91osUpFuyYfxjiQgwGXO09467RVlrATjk="
+      "hash": "sha256-TPWet/XJO0Z9q+bsWKRpU9MMObuUy8u7uC05D3UpMck="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-b6+Gxu4OwF91osUpFuyYfxjiQgwGXO09467RVlrATjk="
+      "hash": "sha256-TPWet/XJO0Z9q+bsWKRpU9MMObuUy8u7uC05D3UpMck="
     }
   },
-  "version": "1.12.3"
+  "version": "1.15.0"
 }

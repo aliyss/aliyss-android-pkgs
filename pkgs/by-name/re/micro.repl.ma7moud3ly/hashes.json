@@ -1,18 +1,18 @@
 {
-  "apkName": "micro.repl.ma7moud3ly_14.apk",
+  "apkName": "micro.repl.ma7moud3ly_20.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-1JXQxL6AiPBoZ3EEGAyT0TBrx6bri4i2EMWj2YdU5lY="
+      "hash": "sha256-Peh/4oWB29xPQqQyQXNsusjoCrjNyXLU641qbsh5fvw="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-1JXQxL6AiPBoZ3EEGAyT0TBrx6bri4i2EMWj2YdU5lY="
+      "hash": "sha256-Peh/4oWB29xPQqQyQXNsusjoCrjNyXLU641qbsh5fvw="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-1JXQxL6AiPBoZ3EEGAyT0TBrx6bri4i2EMWj2YdU5lY="
+      "hash": "sha256-Peh/4oWB29xPQqQyQXNsusjoCrjNyXLU641qbsh5fvw="
     }
   },
-  "version": "1.9"
+  "version": "4.1.0"
 }

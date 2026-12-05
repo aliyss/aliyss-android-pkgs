@@ -1,18 +1,18 @@
 {
-  "apkName": "com.machiav3lli.backup_8331.apk",
+  "apkName": "com.machiav3lli.backup_8400.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-FIXJZLpStFwQV8LW9ymShuRWxhEJ84HYQsCUq17H6cY="
+      "hash": "sha256-j1/IAAiTDZzgmn3LbpKMAWlEA7rimeaBFrEEYOW0nNA="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-FIXJZLpStFwQV8LW9ymShuRWxhEJ84HYQsCUq17H6cY="
+      "hash": "sha256-j1/IAAiTDZzgmn3LbpKMAWlEA7rimeaBFrEEYOW0nNA="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-FIXJZLpStFwQV8LW9ymShuRWxhEJ84HYQsCUq17H6cY="
+      "hash": "sha256-j1/IAAiTDZzgmn3LbpKMAWlEA7rimeaBFrEEYOW0nNA="
     }
   },
-  "version": "8.3.18"
+  "version": "8.4.0"
 }

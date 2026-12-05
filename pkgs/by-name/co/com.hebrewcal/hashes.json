@@ -1,18 +1,18 @@
 {
-  "apkName": "com.hebrewcal_4.apk",
+  "apkName": "com.hebrewcal_36.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-Y30OjWQJvIVieE7gdVeXtr2oVfXrPXzxY0FiVk6glmo="
+      "hash": "sha256-frbvA3kadmZotiB2FgRcy6fYC5TOU5h0W+YJK+IX3s8="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Y30OjWQJvIVieE7gdVeXtr2oVfXrPXzxY0FiVk6glmo="
+      "hash": "sha256-frbvA3kadmZotiB2FgRcy6fYC5TOU5h0W+YJK+IX3s8="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Y30OjWQJvIVieE7gdVeXtr2oVfXrPXzxY0FiVk6glmo="
+      "hash": "sha256-frbvA3kadmZotiB2FgRcy6fYC5TOU5h0W+YJK+IX3s8="
     }
   },
-  "version": "1.3"
+  "version": "1.29"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "whl.trending.ai_10200.apk",
+  "apkName": "whl.trending.ai_11200.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-UFV35RiwGshQsir7oKueWcWqmLwIboJ9wzk/+1JoEW8="
+      "hash": "sha256-fz2vAfn6aXRA7Nu5Rgz6DohZBli8lUwtD9Fh0sNE6F0="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-UFV35RiwGshQsir7oKueWcWqmLwIboJ9wzk/+1JoEW8="
+      "hash": "sha256-fz2vAfn6aXRA7Nu5Rgz6DohZBli8lUwtD9Fh0sNE6F0="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-UFV35RiwGshQsir7oKueWcWqmLwIboJ9wzk/+1JoEW8="
+      "hash": "sha256-fz2vAfn6aXRA7Nu5Rgz6DohZBli8lUwtD9Fh0sNE6F0="
     }
   },
-  "version": "1.2.0"
+  "version": "1.12.0"
 }

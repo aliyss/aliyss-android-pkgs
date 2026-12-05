@@ -1,18 +1,18 @@
 {
-  "apkName": "com.kaleedtc.nitterium_12.apk",
+  "apkName": "com.kaleedtc.nitterium_14.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-Ov4GppvGVGkWYNryidmGBkgsYSjtUJ+Lufbzwq+ujnw="
+      "hash": "sha256-mZgTM+jGYALiHcST0A6YV4pDyH6b2F5D6nPtuT5deYg="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Ov4GppvGVGkWYNryidmGBkgsYSjtUJ+Lufbzwq+ujnw="
+      "hash": "sha256-mZgTM+jGYALiHcST0A6YV4pDyH6b2F5D6nPtuT5deYg="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Ov4GppvGVGkWYNryidmGBkgsYSjtUJ+Lufbzwq+ujnw="
+      "hash": "sha256-mZgTM+jGYALiHcST0A6YV4pDyH6b2F5D6nPtuT5deYg="
     }
   },
-  "version": "1.5.2"
+  "version": "2.0.1"
 }

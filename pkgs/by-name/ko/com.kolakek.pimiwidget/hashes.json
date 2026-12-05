@@ -1,18 +1,18 @@
 {
-  "apkName": "com.kolakek.pimiwidget_22.apk",
+  "apkName": "com.kolakek.pimiwidget_26.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-aSWcbC1kL+IILA+mELW7YvUOg9cRQbegcWCtlGQsu7A="
+      "hash": "sha256-dunM00Wgt4lhr1NuoMTB5vYVXOuzrk5VkGvsZeQ51Fg="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-aSWcbC1kL+IILA+mELW7YvUOg9cRQbegcWCtlGQsu7A="
+      "hash": "sha256-dunM00Wgt4lhr1NuoMTB5vYVXOuzrk5VkGvsZeQ51Fg="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-aSWcbC1kL+IILA+mELW7YvUOg9cRQbegcWCtlGQsu7A="
+      "hash": "sha256-dunM00Wgt4lhr1NuoMTB5vYVXOuzrk5VkGvsZeQ51Fg="
     }
   },
-  "version": "2.0.0"
+  "version": "3.3.0"
 }

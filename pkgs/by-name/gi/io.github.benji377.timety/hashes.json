@@ -1,18 +1,18 @@
 {
-  "apkName": "io.github.benji377.timety_241.apk",
+  "apkName": "io.github.benji377.timety_250.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-is9+ivy1ZVsLqwrNG+xYLdBGro9RwOjGjNO2pepaK6U="
+      "hash": "sha256-tl3Z8stZ4knpzKx+gKQoFWSpZxV7l3chaxWyFkwuF4I="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-is9+ivy1ZVsLqwrNG+xYLdBGro9RwOjGjNO2pepaK6U="
+      "hash": "sha256-tl3Z8stZ4knpzKx+gKQoFWSpZxV7l3chaxWyFkwuF4I="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-is9+ivy1ZVsLqwrNG+xYLdBGro9RwOjGjNO2pepaK6U="
+      "hash": "sha256-tl3Z8stZ4knpzKx+gKQoFWSpZxV7l3chaxWyFkwuF4I="
     }
   },
-  "version": "2.1.0"
+  "version": "3.2.0"
 }

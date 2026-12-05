@@ -1,0 +1,16 @@
+{
+  "versions": [
+    {
+      "version": "1.89.0-fdroid",
+      "versionCode": 361
+    },
+    {
+      "version": "1.88.4-fdroid",
+      "versionCode": 360
+    },
+    {
+      "version": "1.88.2-fdroid",
+      "versionCode": 358
+    }
+  ]
+}

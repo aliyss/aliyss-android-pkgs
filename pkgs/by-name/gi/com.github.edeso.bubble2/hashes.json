@@ -1,18 +1,18 @@
 {
-  "apkName": "com.github.edeso.bubble2_39.apk",
+  "apkName": "com.github.edeso.bubble2_41.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-Di/pCIz5rsqXW6MSGo66lINYmaNf21V/matGZa63beE="
+      "hash": "sha256-wv9Tvp+3ocr7cKC6OJaAqBPmynyeOg25KVnBnso5Ydg="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Di/pCIz5rsqXW6MSGo66lINYmaNf21V/matGZa63beE="
+      "hash": "sha256-wv9Tvp+3ocr7cKC6OJaAqBPmynyeOg25KVnBnso5Ydg="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Di/pCIz5rsqXW6MSGo66lINYmaNf21V/matGZa63beE="
+      "hash": "sha256-wv9Tvp+3ocr7cKC6OJaAqBPmynyeOg25KVnBnso5Ydg="
     }
   },
-  "version": "v2.12.0-Fortunately_I've_been_adhering_to_a_pretty_strict__uh__drug_regimen_to_keep_my_mind__you_know__limber-0-gc7b307a"
+  "version": "v2.13.1-And_we_know_which_Lebowski_you_are,_Lebowski-0-gbfe2440"
 }

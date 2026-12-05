@@ -1,18 +1,18 @@
 {
-  "apkName": "org.wikipedia_50598.apk",
+  "apkName": "org.wikipedia_50621.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-lsXih8Y+PJ7viFuxFUMVpcsV/k16ygyaFSlH8YwD0Gg="
+      "hash": "sha256-SDq4wkP2sUxt7MAb2GKFcHsuHCELrxHv/BzsK1LNq5I="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-lsXih8Y+PJ7viFuxFUMVpcsV/k16ygyaFSlH8YwD0Gg="
+      "hash": "sha256-SDq4wkP2sUxt7MAb2GKFcHsuHCELrxHv/BzsK1LNq5I="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-lsXih8Y+PJ7viFuxFUMVpcsV/k16ygyaFSlH8YwD0Gg="
+      "hash": "sha256-SDq4wkP2sUxt7MAb2GKFcHsuHCELrxHv/BzsK1LNq5I="
     }
   },
-  "version": "r/50598-r-2026-07-13"
+  "version": "r/50621-r-2026-11-30"
 }

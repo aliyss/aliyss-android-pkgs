@@ -1,18 +1,18 @@
 {
-  "apkName": "com.metrolist.music_153.apk",
+  "apkName": "com.metrolist.music_156.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-bSpbaix98rCcbDGWmjl4phiYh5VW8ia7MJVZbwfIdNc="
+      "hash": "sha256-mIfo7E8C0m7WWk7nLOIFuzVYhi1lf0kVLkQUC5cE57M="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-bSpbaix98rCcbDGWmjl4phiYh5VW8ia7MJVZbwfIdNc="
+      "hash": "sha256-mIfo7E8C0m7WWk7nLOIFuzVYhi1lf0kVLkQUC5cE57M="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-bSpbaix98rCcbDGWmjl4phiYh5VW8ia7MJVZbwfIdNc="
+      "hash": "sha256-mIfo7E8C0m7WWk7nLOIFuzVYhi1lf0kVLkQUC5cE57M="
     }
   },
-  "version": "13.7.0"
+  "version": "14.1.0"
 }

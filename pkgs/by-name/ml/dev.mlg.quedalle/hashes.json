@@ -1,18 +1,18 @@
 {
-  "apkName": "dev.mlg.quedalle_8.apk",
+  "apkName": "dev.mlg.quedalle_12.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-Lp/q0aqRsO1I5zPbhk0br1nINvDinzWP2vqS5zID5S8="
+      "hash": "sha256-wATqNSetGjT3WVZ4pCk2Yl3YWOCjutPsOlT5bqxKuD0="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Lp/q0aqRsO1I5zPbhk0br1nINvDinzWP2vqS5zID5S8="
+      "hash": "sha256-wATqNSetGjT3WVZ4pCk2Yl3YWOCjutPsOlT5bqxKuD0="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Lp/q0aqRsO1I5zPbhk0br1nINvDinzWP2vqS5zID5S8="
+      "hash": "sha256-wATqNSetGjT3WVZ4pCk2Yl3YWOCjutPsOlT5bqxKuD0="
     }
   },
-  "version": "2.2"
+  "version": "3.0.1"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "com.duckduckgo.mobile.android_52911000.apk",
+  "apkName": "com.duckduckgo.mobile.android_53040000.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-q7JCKOhez8nr8Ia8mRAZ+8sF1NV5DZPlO0+ZvwmF2Pg="
+      "hash": "sha256-SA01aFiU8N9I4Yga08uH4BAyc9fkZ146ghNWC0p/SyY="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-q7JCKOhez8nr8Ia8mRAZ+8sF1NV5DZPlO0+ZvwmF2Pg="
+      "hash": "sha256-SA01aFiU8N9I4Yga08uH4BAyc9fkZ146ghNWC0p/SyY="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-q7JCKOhez8nr8Ia8mRAZ+8sF1NV5DZPlO0+ZvwmF2Pg="
+      "hash": "sha256-SA01aFiU8N9I4Yga08uH4BAyc9fkZ146ghNWC0p/SyY="
     }
   },
-  "version": "5.291.1"
+  "version": "5.304.0"
 }

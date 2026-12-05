@@ -1,18 +1,18 @@
 {
-  "apkName": "org.elnix.dragonlauncher_56.apk",
+  "apkName": "org.elnix.dragonlauncher_79.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-h+hDuLO4HOCs3Te0nBN5eCWVJ6doSJCgs6YjIYlOLXQ="
+      "hash": "sha256-9mudvYV0Sv2h2jpo+LYPDZ4hVPrbhbXd9qbSooSBBII="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-h+hDuLO4HOCs3Te0nBN5eCWVJ6doSJCgs6YjIYlOLXQ="
+      "hash": "sha256-9mudvYV0Sv2h2jpo+LYPDZ4hVPrbhbXd9qbSooSBBII="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-h+hDuLO4HOCs3Te0nBN5eCWVJ6doSJCgs6YjIYlOLXQ="
+      "hash": "sha256-9mudvYV0Sv2h2jpo+LYPDZ4hVPrbhbXd9qbSooSBBII="
     }
   },
-  "version": "3.2.2 (Worm)"
+  "version": "4.7.1 (T\u00eatard)"
 }

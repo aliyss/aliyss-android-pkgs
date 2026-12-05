@@ -1,18 +1,18 @@
 {
-  "apkName": "com.android.gpstest.osmdroid_24099.apk",
+  "apkName": "com.android.gpstest.osmdroid_24101.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-AQEZKDbBLaJbECwLbYx/WjdJemYCT/jC+a3q5/Icm3E="
+      "hash": "sha256-iMGsNOsq/zGmvG4QWNwbsL4TI7gLbaRWynI4BwMjsRc="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-AQEZKDbBLaJbECwLbYx/WjdJemYCT/jC+a3q5/Icm3E="
+      "hash": "sha256-iMGsNOsq/zGmvG4QWNwbsL4TI7gLbaRWynI4BwMjsRc="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-AQEZKDbBLaJbECwLbYx/WjdJemYCT/jC+a3q5/Icm3E="
+      "hash": "sha256-iMGsNOsq/zGmvG4QWNwbsL4TI7gLbaRWynI4BwMjsRc="
     }
   },
-  "version": "3.10.5"
+  "version": "3.11.0"
 }

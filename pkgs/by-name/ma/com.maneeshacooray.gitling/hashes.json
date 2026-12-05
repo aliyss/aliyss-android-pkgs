@@ -1,18 +1,18 @@
 {
-  "apkName": "com.maneeshacooray.gitling_59.apk",
+  "apkName": "com.maneeshacooray.gitling_70.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-Z0tpJbQzSU27sOqTfbOlKOtqoqHb9Am1bgyMtysARCQ="
+      "hash": "sha256-TujeZSFt0YnBjXjxZ8/iOytfYUMn/ibwqcKcetRyucY="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Z0tpJbQzSU27sOqTfbOlKOtqoqHb9Am1bgyMtysARCQ="
+      "hash": "sha256-TujeZSFt0YnBjXjxZ8/iOytfYUMn/ibwqcKcetRyucY="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Z0tpJbQzSU27sOqTfbOlKOtqoqHb9Am1bgyMtysARCQ="
+      "hash": "sha256-TujeZSFt0YnBjXjxZ8/iOytfYUMn/ibwqcKcetRyucY="
     }
   },
-  "version": "1.0.59"
+  "version": "1.0.67"
 }

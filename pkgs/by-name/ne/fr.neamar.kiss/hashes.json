@@ -1,18 +1,18 @@
 {
-  "apkName": "fr.neamar.kiss_224.apk",
+  "apkName": "fr.neamar.kiss_229.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-2mqwsSGa07XuVzaYUj+xXWCpGAg+CEP5SgPBsS4QmMk="
+      "hash": "sha256-EXwBPzQSdz4elLQzzAhv8bk4pKOoIghE+F1AB/NXJV8="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-2mqwsSGa07XuVzaYUj+xXWCpGAg+CEP5SgPBsS4QmMk="
+      "hash": "sha256-EXwBPzQSdz4elLQzzAhv8bk4pKOoIghE+F1AB/NXJV8="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-2mqwsSGa07XuVzaYUj+xXWCpGAg+CEP5SgPBsS4QmMk="
+      "hash": "sha256-EXwBPzQSdz4elLQzzAhv8bk4pKOoIghE+F1AB/NXJV8="
     }
   },
-  "version": "3.26.0"
+  "version": "3.29.0"
 }

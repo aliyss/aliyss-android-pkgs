@@ -1,18 +1,18 @@
 {
-  "apkName": "co.adityarajput.notifilter_35.apk",
+  "apkName": "co.adityarajput.notifilter_39.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-KABSrBldAjwnNxixC5RAzHaEMk8u8vc/kSbr0Bz8KME="
+      "hash": "sha256-e1V4AdxapeQOe0Wi0SvlDKiYohjoUdw9f2LP4LRzCpY="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-KABSrBldAjwnNxixC5RAzHaEMk8u8vc/kSbr0Bz8KME="
+      "hash": "sha256-e1V4AdxapeQOe0Wi0SvlDKiYohjoUdw9f2LP4LRzCpY="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-KABSrBldAjwnNxixC5RAzHaEMk8u8vc/kSbr0Bz8KME="
+      "hash": "sha256-e1V4AdxapeQOe0Wi0SvlDKiYohjoUdw9f2LP4LRzCpY="
     }
   },
-  "version": "4.14.0"
+  "version": "4.17.0"
 }

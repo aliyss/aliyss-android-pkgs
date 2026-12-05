@@ -1,18 +1,18 @@
 {
-  "apkName": "com.best.deskclock_2035.apk",
+  "apkName": "com.best.deskclock_2041.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-Tvw0fNFNzW4bkQd7ivnjdLamfhlWOnZDIz2XK4UceEg="
+      "hash": "sha256-d/9d8o96wDjfO0et/loe8jBfSnw9S43bTd8TTFFKv6s="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Tvw0fNFNzW4bkQd7ivnjdLamfhlWOnZDIz2XK4UceEg="
+      "hash": "sha256-d/9d8o96wDjfO0et/loe8jBfSnw9S43bTd8TTFFKv6s="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Tvw0fNFNzW4bkQd7ivnjdLamfhlWOnZDIz2XK4UceEg="
+      "hash": "sha256-d/9d8o96wDjfO0et/loe8jBfSnw9S43bTd8TTFFKv6s="
     }
   },
-  "version": "2.31"
+  "version": "2.41"
 }

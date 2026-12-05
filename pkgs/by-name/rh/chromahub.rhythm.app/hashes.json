@@ -1,18 +1,18 @@
 {
-  "apkName": "chromahub.rhythm.app_534401160.apk",
+  "apkName": "chromahub.rhythm.app_565061360.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-g4a4U/1op8AFqro32JVyYBbDiHY3NQDXA9RKfXOTC/A="
+      "hash": "sha256-/uj/airkVJej2DeZjNm3J3n1bC2aJ6WGlgUKxZAd6Y8="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-g4a4U/1op8AFqro32JVyYBbDiHY3NQDXA9RKfXOTC/A="
+      "hash": "sha256-/uj/airkVJej2DeZjNm3J3n1bC2aJ6WGlgUKxZAd6Y8="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-g4a4U/1op8AFqro32JVyYBbDiHY3NQDXA9RKfXOTC/A="
+      "hash": "sha256-/uj/airkVJej2DeZjNm3J3n1bC2aJ6WGlgUKxZAd6Y8="
     }
   },
-  "version": "5.3.440.1160-fdroid"
+  "version": "5.6.506.1360-fdroid"
 }

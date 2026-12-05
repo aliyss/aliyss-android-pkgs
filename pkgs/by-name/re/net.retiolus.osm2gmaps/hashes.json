@@ -1,18 +1,18 @@
 {
-  "apkName": "net.retiolus.osm2gmaps_38.apk",
+  "apkName": "net.retiolus.osm2gmaps_45.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-szQ1iIPyxq2JlaX30PcA6jnI5yu2MjW7n1S2V+FtXTM="
+      "hash": "sha256-YSVyxL8gYBR+iJvnqiba4EqUMGL8VbnZu1VzfJj2aYM="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-szQ1iIPyxq2JlaX30PcA6jnI5yu2MjW7n1S2V+FtXTM="
+      "hash": "sha256-YSVyxL8gYBR+iJvnqiba4EqUMGL8VbnZu1VzfJj2aYM="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-szQ1iIPyxq2JlaX30PcA6jnI5yu2MjW7n1S2V+FtXTM="
+      "hash": "sha256-YSVyxL8gYBR+iJvnqiba4EqUMGL8VbnZu1VzfJj2aYM="
     }
   },
-  "version": "0.6.0"
+  "version": "0.13.0"
 }

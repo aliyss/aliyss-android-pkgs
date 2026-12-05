@@ -1,18 +1,18 @@
 {
-  "apkName": "com.github.premnirmal.tickerwidget_400100002.apk",
+  "apkName": "com.github.premnirmal.tickerwidget_400100009.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-s0na8cmH7FOaOqSRrFLP2wZ9DZHffrS7ROHVE2j5GZ4="
+      "hash": "sha256-YlBMKvc9CDeJ1zycUGsAXFqe4o4Fh9Vk1E04GQqihpY="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-s0na8cmH7FOaOqSRrFLP2wZ9DZHffrS7ROHVE2j5GZ4="
+      "hash": "sha256-YlBMKvc9CDeJ1zycUGsAXFqe4o4Fh9Vk1E04GQqihpY="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-s0na8cmH7FOaOqSRrFLP2wZ9DZHffrS7ROHVE2j5GZ4="
+      "hash": "sha256-YlBMKvc9CDeJ1zycUGsAXFqe4o4Fh9Vk1E04GQqihpY="
     }
   },
-  "version": "4.1.002"
+  "version": "4.1.009"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "com.dede.android_eggs_80.apk",
+  "apkName": "com.dede.android_eggs_83.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-9PcyfpuynNXRMmgcEIR3BFueHl1QgBm+prCvrLbiXH8="
+      "hash": "sha256-GuuNi3qr5aPTPhX6VwJ5GiXxETA4J50gfOrUWFQHmN8="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-9PcyfpuynNXRMmgcEIR3BFueHl1QgBm+prCvrLbiXH8="
+      "hash": "sha256-GuuNi3qr5aPTPhX6VwJ5GiXxETA4J50gfOrUWFQHmN8="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-9PcyfpuynNXRMmgcEIR3BFueHl1QgBm+prCvrLbiXH8="
+      "hash": "sha256-GuuNi3qr5aPTPhX6VwJ5GiXxETA4J50gfOrUWFQHmN8="
     }
   },
-  "version": "5.4.0"
+  "version": "5.7.0"
 }

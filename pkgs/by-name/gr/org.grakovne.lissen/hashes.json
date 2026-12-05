@@ -1,18 +1,18 @@
 {
-  "apkName": "org.grakovne.lissen_11117.apk",
+  "apkName": "org.grakovne.lissen_11304.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-fIuCs7gFNMjRNw0941+DHo2tWOQiiy4/dRcbQqQNZks="
+      "hash": "sha256-kNa3fol8kU2KDUp9xt+p332Fi2sjYAQodOdxh3Ld5bU="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-fIuCs7gFNMjRNw0941+DHo2tWOQiiy4/dRcbQqQNZks="
+      "hash": "sha256-kNa3fol8kU2KDUp9xt+p332Fi2sjYAQodOdxh3Ld5bU="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-fIuCs7gFNMjRNw0941+DHo2tWOQiiy4/dRcbQqQNZks="
+      "hash": "sha256-kNa3fol8kU2KDUp9xt+p332Fi2sjYAQodOdxh3Ld5bU="
     }
   },
-  "version": "1.11.17-release"
+  "version": "1.13.4-release"
 }

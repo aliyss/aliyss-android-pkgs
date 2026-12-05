@@ -1,18 +1,18 @@
 {
-  "apkName": "org.listenbrainz.android_21520.apk",
+  "apkName": "org.listenbrainz.android_21610.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-MDBeYi7Vdx4oej4xTG1TX53TM1iBy3N1WfBmC+mqddg="
+      "hash": "sha256-ELC98Ct+z4cuySHrpzkT7keFnWtpGd7E8/6KAlN2Mj4="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-MDBeYi7Vdx4oej4xTG1TX53TM1iBy3N1WfBmC+mqddg="
+      "hash": "sha256-ELC98Ct+z4cuySHrpzkT7keFnWtpGd7E8/6KAlN2Mj4="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-MDBeYi7Vdx4oej4xTG1TX53TM1iBy3N1WfBmC+mqddg="
+      "hash": "sha256-ELC98Ct+z4cuySHrpzkT7keFnWtpGd7E8/6KAlN2Mj4="
     }
   },
-  "version": "2.15.2.0"
+  "version": "2.16.1.0"
 }

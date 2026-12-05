@@ -1,18 +1,18 @@
 {
-  "apkName": "com.asksakis.freegate_17.apk",
+  "apkName": "com.asksakis.freegate_24.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-0G52BD4hYk2BmWow3XugRGnbyx3pZJHtfH51lRO/3UI="
+      "hash": "sha256-gXS/MqE8/Zs+CvoPitXdZofnXPYZ6twsIE8l4BhcIy0="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-0G52BD4hYk2BmWow3XugRGnbyx3pZJHtfH51lRO/3UI="
+      "hash": "sha256-gXS/MqE8/Zs+CvoPitXdZofnXPYZ6twsIE8l4BhcIy0="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-0G52BD4hYk2BmWow3XugRGnbyx3pZJHtfH51lRO/3UI="
+      "hash": "sha256-gXS/MqE8/Zs+CvoPitXdZofnXPYZ6twsIE8l4BhcIy0="
     }
   },
-  "version": "2.9"
+  "version": "2.16"
 }

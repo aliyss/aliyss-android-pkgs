@@ -1,18 +1,18 @@
 {
-  "apkName": "com.deepanjanxyz.notepad_4.apk",
+  "apkName": "com.deepanjanxyz.notepad_35.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-a/QKPM4BML/p5m9O+jSjxdfA4j+YyAsnSRqHWaxy7Q4="
+      "hash": "sha256-meJc5/qVmS0wZMq5PAJEf6h+r58CW0FX3P2AxQA4ZaA="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-a/QKPM4BML/p5m9O+jSjxdfA4j+YyAsnSRqHWaxy7Q4="
+      "hash": "sha256-meJc5/qVmS0wZMq5PAJEf6h+r58CW0FX3P2AxQA4ZaA="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-a/QKPM4BML/p5m9O+jSjxdfA4j+YyAsnSRqHWaxy7Q4="
+      "hash": "sha256-meJc5/qVmS0wZMq5PAJEf6h+r58CW0FX3P2AxQA4ZaA="
     }
   },
-  "version": "1.0.4"
+  "version": "1.1.1"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "de.eric_scheibler.tactileclock_17.apk",
+  "apkName": "de.eric_scheibler.tactileclock_18.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-lrR319QlgMI6QPGrniyEjw/DiMMMLIBP/3FQfLBNiQE="
+      "hash": "sha256-DnhFgcBMfm/r3jYrzKACR8iPIcLU3bFm/zV0r1LR978="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-lrR319QlgMI6QPGrniyEjw/DiMMMLIBP/3FQfLBNiQE="
+      "hash": "sha256-DnhFgcBMfm/r3jYrzKACR8iPIcLU3bFm/zV0r1LR978="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-lrR319QlgMI6QPGrniyEjw/DiMMMLIBP/3FQfLBNiQE="
+      "hash": "sha256-DnhFgcBMfm/r3jYrzKACR8iPIcLU3bFm/zV0r1LR978="
     }
   },
-  "version": "2.6.2"
+  "version": "2.6.3"
 }

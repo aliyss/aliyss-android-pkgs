@@ -1,18 +1,18 @@
 {
-  "apkName": "protectedwp.safespace_82.apk",
+  "apkName": "protectedwp.safespace_95.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-hbilcc1XCXSaONnU6FOLf672dL8lBg2l3FRGRtmRW5E="
+      "hash": "sha256-v93Y4CDrKDcUFfPMHPryrK9IKAEyfKSfVNHwEJy5VN8="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-hbilcc1XCXSaONnU6FOLf672dL8lBg2l3FRGRtmRW5E="
+      "hash": "sha256-v93Y4CDrKDcUFfPMHPryrK9IKAEyfKSfVNHwEJy5VN8="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-hbilcc1XCXSaONnU6FOLf672dL8lBg2l3FRGRtmRW5E="
+      "hash": "sha256-v93Y4CDrKDcUFfPMHPryrK9IKAEyfKSfVNHwEJy5VN8="
     }
   },
-  "version": "82.0"
+  "version": "95.0"
 }

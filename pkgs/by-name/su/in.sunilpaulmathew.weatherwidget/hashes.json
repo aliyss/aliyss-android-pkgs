@@ -1,18 +1,18 @@
 {
-  "apkName": "in.sunilpaulmathew.weatherwidget_6.apk",
+  "apkName": "in.sunilpaulmathew.weatherwidget_8.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-uU+WILzBYllhlNs123NVHZZz2mEZ1MK1rLdTlMxrvro="
+      "hash": "sha256-QJ7YIijesZrMmPllsW+UIKBNdNzjQwdVFaFqiQSO0dI="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-uU+WILzBYllhlNs123NVHZZz2mEZ1MK1rLdTlMxrvro="
+      "hash": "sha256-QJ7YIijesZrMmPllsW+UIKBNdNzjQwdVFaFqiQSO0dI="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-uU+WILzBYllhlNs123NVHZZz2mEZ1MK1rLdTlMxrvro="
+      "hash": "sha256-QJ7YIijesZrMmPllsW+UIKBNdNzjQwdVFaFqiQSO0dI="
     }
   },
-  "version": "v0.6"
+  "version": "v0.8"
 }

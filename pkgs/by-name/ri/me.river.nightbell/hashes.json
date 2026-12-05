@@ -1,18 +1,18 @@
 {
-  "apkName": "me.river.nightbell_27.apk",
+  "apkName": "me.river.nightbell_56.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-/nyWZDSXva2XeyDUdSq9ahfJfk6SxZDi3yHszWpoqsg="
+      "hash": "sha256-CEmii2jv4NWnIVhhQqOtbiAE7lc2GJhUE2UFMwhLvTU="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-/nyWZDSXva2XeyDUdSq9ahfJfk6SxZDi3yHszWpoqsg="
+      "hash": "sha256-CEmii2jv4NWnIVhhQqOtbiAE7lc2GJhUE2UFMwhLvTU="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-/nyWZDSXva2XeyDUdSq9ahfJfk6SxZDi3yHszWpoqsg="
+      "hash": "sha256-CEmii2jv4NWnIVhhQqOtbiAE7lc2GJhUE2UFMwhLvTU="
     }
   },
-  "version": "3.0.5"
+  "version": "3.26.0"
 }

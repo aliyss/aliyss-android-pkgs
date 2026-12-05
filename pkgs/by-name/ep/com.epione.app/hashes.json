@@ -1,18 +1,18 @@
 {
-  "apkName": "com.epione.app_11.apk",
+  "apkName": "com.epione.app_17.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-szYg0g/9+Xi1YjvuwuPHgYKKGOKxE2D8SzivpFKveGw="
+      "hash": "sha256-25llC3ueFO3m4uyuLeqxwcB+E+M4uY5E1tuEwwBI9hs="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-szYg0g/9+Xi1YjvuwuPHgYKKGOKxE2D8SzivpFKveGw="
+      "hash": "sha256-25llC3ueFO3m4uyuLeqxwcB+E+M4uY5E1tuEwwBI9hs="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-szYg0g/9+Xi1YjvuwuPHgYKKGOKxE2D8SzivpFKveGw="
+      "hash": "sha256-25llC3ueFO3m4uyuLeqxwcB+E+M4uY5E1tuEwwBI9hs="
     }
   },
-  "version": "1.7.0"
+  "version": "1.10.1"
 }

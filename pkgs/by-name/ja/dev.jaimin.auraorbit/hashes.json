@@ -1,18 +1,18 @@
 {
-  "apkName": "dev.jaimin.auraorbit_10.apk",
+  "apkName": "dev.jaimin.auraorbit_12.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-HQk7sfCOPKJ0ozolfn5EEPuS8m/MDWZjh26d3+TXHFY="
+      "hash": "sha256-tYvboznUMabWjk+Z/2tQE5H21bCkzfxpgMXd30Gkxjk="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-HQk7sfCOPKJ0ozolfn5EEPuS8m/MDWZjh26d3+TXHFY="
+      "hash": "sha256-tYvboznUMabWjk+Z/2tQE5H21bCkzfxpgMXd30Gkxjk="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-HQk7sfCOPKJ0ozolfn5EEPuS8m/MDWZjh26d3+TXHFY="
+      "hash": "sha256-tYvboznUMabWjk+Z/2tQE5H21bCkzfxpgMXd30Gkxjk="
     }
   },
-  "version": "3.0.0"
+  "version": "3.0.2"
 }
