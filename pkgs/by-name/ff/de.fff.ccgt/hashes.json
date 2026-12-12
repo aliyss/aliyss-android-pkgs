@@ -1,18 +1,18 @@
 {
-  "apkName": "de.fff.ccgt_1153.apk",
+  "apkName": "de.fff.ccgt_1201.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-M3ao6I2rLEzr00XWY/2Kis7KKfGl0WT7ecLeIYA9yaU="
+      "hash": "sha256-d7SWNDr8hyFsLZrXJagMXlbf6+DxrgRF2X66k69wBsk="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-M3ao6I2rLEzr00XWY/2Kis7KKfGl0WT7ecLeIYA9yaU="
+      "hash": "sha256-d7SWNDr8hyFsLZrXJagMXlbf6+DxrgRF2X66k69wBsk="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-M3ao6I2rLEzr00XWY/2Kis7KKfGl0WT7ecLeIYA9yaU="
+      "hash": "sha256-d7SWNDr8hyFsLZrXJagMXlbf6+DxrgRF2X66k69wBsk="
     }
   },
-  "version": "1.53"
+  "version": "2.01"
 }

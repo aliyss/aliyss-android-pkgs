@@ -1,18 +1,18 @@
 {
-  "apkName": "app.flicky_971.apk",
+  "apkName": "app.flicky_1071.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-CCgF39o+Q23O48pFwD5bOYWViepyZhPDOooLC3QlgrQ="
+      "hash": "sha256-rlRa6W/OB6JlZ1QkOoSOsQJ2oh7VrgvKHiDCVopSK5g="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-CCgF39o+Q23O48pFwD5bOYWViepyZhPDOooLC3QlgrQ="
+      "hash": "sha256-rlRa6W/OB6JlZ1QkOoSOsQJ2oh7VrgvKHiDCVopSK5g="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-CCgF39o+Q23O48pFwD5bOYWViepyZhPDOooLC3QlgrQ="
+      "hash": "sha256-rlRa6W/OB6JlZ1QkOoSOsQJ2oh7VrgvKHiDCVopSK5g="
     }
   },
-  "version": "4.5.2"
+  "version": "4.6.6"
 }

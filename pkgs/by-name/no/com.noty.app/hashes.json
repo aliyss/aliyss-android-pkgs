@@ -1,18 +1,18 @@
 {
-  "apkName": "com.noty.app_3.apk",
+  "apkName": "com.noty.app_9.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-NQegNeWArSCa82q/qYXKeTVieQb61BysrWGcOFeUmWA="
+      "hash": "sha256-LWb29+bxVGTFL5B9gYxlY0N/Qo1ZOZ/+ecpgCIvG4HY="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-NQegNeWArSCa82q/qYXKeTVieQb61BysrWGcOFeUmWA="
+      "hash": "sha256-LWb29+bxVGTFL5B9gYxlY0N/Qo1ZOZ/+ecpgCIvG4HY="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-NQegNeWArSCa82q/qYXKeTVieQb61BysrWGcOFeUmWA="
+      "hash": "sha256-LWb29+bxVGTFL5B9gYxlY0N/Qo1ZOZ/+ecpgCIvG4HY="
     }
   },
-  "version": "1.0.2"
+  "version": "1.0.8"
 }

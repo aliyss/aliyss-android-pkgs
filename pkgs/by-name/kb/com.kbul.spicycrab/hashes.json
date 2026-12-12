@@ -1,18 +1,18 @@
 {
-  "apkName": "com.kbul.spicycrab_12.apk",
+  "apkName": "com.kbul.spicycrab_19.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-kirJWXE1EVUQ/Xp0gnJyMZHflqoC86ejgDzBAry5CvI="
+      "hash": "sha256-kwWeX3ltyUCVkXTWn9y9OKfrbY0qsN6adrKKt68D254="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-kirJWXE1EVUQ/Xp0gnJyMZHflqoC86ejgDzBAry5CvI="
+      "hash": "sha256-kwWeX3ltyUCVkXTWn9y9OKfrbY0qsN6adrKKt68D254="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-kirJWXE1EVUQ/Xp0gnJyMZHflqoC86ejgDzBAry5CvI="
+      "hash": "sha256-kwWeX3ltyUCVkXTWn9y9OKfrbY0qsN6adrKKt68D254="
     }
   },
-  "version": "0.6.0"
+  "version": "0.11.0"
 }

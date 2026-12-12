@@ -1,18 +1,18 @@
 {
-  "apkName": "com.arthur.arcade_101.apk",
+  "apkName": "com.arthur.arcade_103.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-EU11D+coaG4OvYqFaZC4Na/MbDFgrFs4qcrZ52OU6Yc="
+      "hash": "sha256-eeGzoxNtFLURS9KEikAOsp/W0JDFuqmiyJoeoPq+QBU="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-EU11D+coaG4OvYqFaZC4Na/MbDFgrFs4qcrZ52OU6Yc="
+      "hash": "sha256-eeGzoxNtFLURS9KEikAOsp/W0JDFuqmiyJoeoPq+QBU="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-EU11D+coaG4OvYqFaZC4Na/MbDFgrFs4qcrZ52OU6Yc="
+      "hash": "sha256-eeGzoxNtFLURS9KEikAOsp/W0JDFuqmiyJoeoPq+QBU="
     }
   },
-  "version": "1.1"
+  "version": "1.3"
 }

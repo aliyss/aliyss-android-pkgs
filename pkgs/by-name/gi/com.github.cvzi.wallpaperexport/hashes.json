@@ -1,18 +1,18 @@
 {
-  "apkName": "com.github.cvzi.wallpaperexport_9.apk",
+  "apkName": "com.github.cvzi.wallpaperexport_10.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-NTywxRhyIz1WN2vMPSJ2o2U+BpQz961inKyC6qocJ3g="
+      "hash": "sha256-ySXIG7umrbWs+i5UZj2hdGRY8Pj5DCwt8Gja83VNUms="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-NTywxRhyIz1WN2vMPSJ2o2U+BpQz961inKyC6qocJ3g="
+      "hash": "sha256-ySXIG7umrbWs+i5UZj2hdGRY8Pj5DCwt8Gja83VNUms="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-NTywxRhyIz1WN2vMPSJ2o2U+BpQz961inKyC6qocJ3g="
+      "hash": "sha256-ySXIG7umrbWs+i5UZj2hdGRY8Pj5DCwt8Gja83VNUms="
     }
   },
-  "version": "1.1.4"
+  "version": "1.1.5"
 }

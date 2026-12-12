@@ -1,18 +1,18 @@
 {
-  "apkName": "com.razeeman.util.simpletimetracker_143.apk",
+  "apkName": "com.razeeman.util.simpletimetracker_157.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-d/kWhj6WVI3xWEWxyOCNYgKbrR5pCBuPfW+WLNmHEN4="
+      "hash": "sha256-iTMOg3LSRALOjbRcmiJcgAafm5XnxIWQiHZf0H7b+DY="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-d/kWhj6WVI3xWEWxyOCNYgKbrR5pCBuPfW+WLNmHEN4="
+      "hash": "sha256-iTMOg3LSRALOjbRcmiJcgAafm5XnxIWQiHZf0H7b+DY="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-d/kWhj6WVI3xWEWxyOCNYgKbrR5pCBuPfW+WLNmHEN4="
+      "hash": "sha256-iTMOg3LSRALOjbRcmiJcgAafm5XnxIWQiHZf0H7b+DY="
     }
   },
-  "version": "1.59"
+  "version": "1.62"
 }

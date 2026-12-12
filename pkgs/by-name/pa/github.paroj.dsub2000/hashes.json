@@ -1,18 +1,18 @@
 {
-  "apkName": "github.paroj.dsub2000_217.apk",
+  "apkName": "github.paroj.dsub2000_223.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-j1tMybBaf6m5x98p7e/tvzDTM/o2OjeqxVIb50zKnDs="
+      "hash": "sha256-9t/P2jsky0M7ArcYfeFS7euCuB9wEvM0N52rTkcNTeM="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-j1tMybBaf6m5x98p7e/tvzDTM/o2OjeqxVIb50zKnDs="
+      "hash": "sha256-9t/P2jsky0M7ArcYfeFS7euCuB9wEvM0N52rTkcNTeM="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-j1tMybBaf6m5x98p7e/tvzDTM/o2OjeqxVIb50zKnDs="
+      "hash": "sha256-9t/P2jsky0M7ArcYfeFS7euCuB9wEvM0N52rTkcNTeM="
     }
   },
-  "version": "5.7.4"
+  "version": "5.8.2"
 }

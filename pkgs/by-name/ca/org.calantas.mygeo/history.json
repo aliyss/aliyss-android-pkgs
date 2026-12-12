@@ -1,0 +1,16 @@
+{
+  "versions": [
+    {
+      "version": "Anunnaki",
+      "versionCode": 5
+    },
+    {
+      "version": "Earthling",
+      "versionCode": 4
+    },
+    {
+      "version": "3.0.2",
+      "versionCode": 3
+    }
+  ]
+}

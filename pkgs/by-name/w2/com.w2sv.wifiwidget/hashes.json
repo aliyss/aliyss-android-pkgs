@@ -1,18 +1,18 @@
 {
-  "apkName": "com.w2sv.wifiwidget_71.apk",
+  "apkName": "com.w2sv.wifiwidget_77.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-+Yv8grOBoFHRccVkMEoqPFYj9oZxTPDc0pIJm7dJjOg="
+      "hash": "sha256-ZVE3X04UwgAJeicma3kiUt260aIKW5xAtqcHv6zHl1w="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-+Yv8grOBoFHRccVkMEoqPFYj9oZxTPDc0pIJm7dJjOg="
+      "hash": "sha256-ZVE3X04UwgAJeicma3kiUt260aIKW5xAtqcHv6zHl1w="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-+Yv8grOBoFHRccVkMEoqPFYj9oZxTPDc0pIJm7dJjOg="
+      "hash": "sha256-ZVE3X04UwgAJeicma3kiUt260aIKW5xAtqcHv6zHl1w="
     }
   },
-  "version": "1.8.1"
+  "version": "1.9.0"
 }

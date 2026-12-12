@@ -1,0 +1,16 @@
+{
+  "versions": [
+    {
+      "version": "1.7.175-lite-fdroid",
+      "versionCode": 918
+    },
+    {
+      "version": "1.7.167-lite-fdroid",
+      "versionCode": 894
+    },
+    {
+      "version": "1.7.163-lite-fdroid",
+      "versionCode": 882
+    }
+  ]
+}

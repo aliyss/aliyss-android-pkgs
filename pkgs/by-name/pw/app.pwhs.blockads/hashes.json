@@ -1,18 +1,18 @@
 {
-  "apkName": "app.pwhs.blockads_51.apk",
+  "apkName": "app.pwhs.blockads_71.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-DDyVBjy5qf0XNt+V1KoesqJFoCsmhe+8OVjh5l8DS7c="
+      "hash": "sha256-vR9/bRS86M9YvTiSz5tLAskGmHLzyPVPe+uovtUYQH0="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-DDyVBjy5qf0XNt+V1KoesqJFoCsmhe+8OVjh5l8DS7c="
+      "hash": "sha256-vR9/bRS86M9YvTiSz5tLAskGmHLzyPVPe+uovtUYQH0="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-DDyVBjy5qf0XNt+V1KoesqJFoCsmhe+8OVjh5l8DS7c="
+      "hash": "sha256-vR9/bRS86M9YvTiSz5tLAskGmHLzyPVPe+uovtUYQH0="
     }
   },
-  "version": "6.5.2"
+  "version": "7.2.2"
 }

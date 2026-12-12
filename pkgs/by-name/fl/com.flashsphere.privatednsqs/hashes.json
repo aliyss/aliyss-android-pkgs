@@ -1,18 +1,18 @@
 {
-  "apkName": "com.flashsphere.privatednsqs_54.apk",
+  "apkName": "com.flashsphere.privatednsqs_67.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-h41G4xanEvbAjVqG3goYOInQg/JsJsUmQpWxyHFBOao="
+      "hash": "sha256-3zWgBcXgifLp8+ou1o1CWeV1f6WDvZ0BeGnkc+S5oXU="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-h41G4xanEvbAjVqG3goYOInQg/JsJsUmQpWxyHFBOao="
+      "hash": "sha256-3zWgBcXgifLp8+ou1o1CWeV1f6WDvZ0BeGnkc+S5oXU="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-h41G4xanEvbAjVqG3goYOInQg/JsJsUmQpWxyHFBOao="
+      "hash": "sha256-3zWgBcXgifLp8+ou1o1CWeV1f6WDvZ0BeGnkc+S5oXU="
     }
   },
-  "version": "2.4"
+  "version": "3.7"
 }

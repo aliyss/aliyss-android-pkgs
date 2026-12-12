@@ -1,18 +1,18 @@
 {
-  "apkName": "de.rwth_aachen.phyphox_1020009.apk",
+  "apkName": "de.rwth_aachen.phyphox_1030003.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-GJfcfhEnK3cPLKeyKBcFMjo8aJ+8nBp3fp7iGns6FBk="
+      "hash": "sha256-cV5MZTZ5aCVYfT+WxNcjcz488b/8EolG1owbjhv8zxU="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-GJfcfhEnK3cPLKeyKBcFMjo8aJ+8nBp3fp7iGns6FBk="
+      "hash": "sha256-cV5MZTZ5aCVYfT+WxNcjcz488b/8EolG1owbjhv8zxU="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-GJfcfhEnK3cPLKeyKBcFMjo8aJ+8nBp3fp7iGns6FBk="
+      "hash": "sha256-cV5MZTZ5aCVYfT+WxNcjcz488b/8EolG1owbjhv8zxU="
     }
   },
-  "version": "1.2.0"
+  "version": "1.3.0"
 }

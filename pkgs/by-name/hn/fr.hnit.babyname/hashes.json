@@ -1,18 +1,18 @@
 {
-  "apkName": "fr.hnit.babyname_204.apk",
+  "apkName": "fr.hnit.babyname_205.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-FjdHwb7sCYMj5fHhVy8DEPYCBXs7wG3Y5qqzUQ8HTuk="
+      "hash": "sha256-h08K6jhiagcyxQl6BWgZHRddvdyF2Rv3Vx6LsOXSSek="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-FjdHwb7sCYMj5fHhVy8DEPYCBXs7wG3Y5qqzUQ8HTuk="
+      "hash": "sha256-h08K6jhiagcyxQl6BWgZHRddvdyF2Rv3Vx6LsOXSSek="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-FjdHwb7sCYMj5fHhVy8DEPYCBXs7wG3Y5qqzUQ8HTuk="
+      "hash": "sha256-h08K6jhiagcyxQl6BWgZHRddvdyF2Rv3Vx6LsOXSSek="
     }
   },
-  "version": "2.0.4"
+  "version": "2.0.5"
 }

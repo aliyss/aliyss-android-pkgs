@@ -1,18 +1,18 @@
 {
-  "apkName": "app.notesr_64.apk",
+  "apkName": "app.notesr_65.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-FnPP8UsXgl+3hAYTLBJcqoHaLV8Ni4Ji2Ox13o53CXo="
+      "hash": "sha256-/QS7wg+4wdjocxSA5a08503RNCumlGRDdeeuTPSC3cs="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-FnPP8UsXgl+3hAYTLBJcqoHaLV8Ni4Ji2Ox13o53CXo="
+      "hash": "sha256-/QS7wg+4wdjocxSA5a08503RNCumlGRDdeeuTPSC3cs="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-FnPP8UsXgl+3hAYTLBJcqoHaLV8Ni4Ji2Ox13o53CXo="
+      "hash": "sha256-/QS7wg+4wdjocxSA5a08503RNCumlGRDdeeuTPSC3cs="
     }
   },
-  "version": "5.6.0"
+  "version": "5.7.0"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "com.jvdegithub.aiscatcher_118.apk",
+  "apkName": "com.jvdegithub.aiscatcher_128.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-/qbINtLfspWKBahdRBl1NlFS3n/scSE8JVMZi3cxu94="
+      "hash": "sha256-aVHLo/zZNomwGzMd8sQBGb/l/me4jTL6j4A9JZthLbM="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-/qbINtLfspWKBahdRBl1NlFS3n/scSE8JVMZi3cxu94="
+      "hash": "sha256-aVHLo/zZNomwGzMd8sQBGb/l/me4jTL6j4A9JZthLbM="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-/qbINtLfspWKBahdRBl1NlFS3n/scSE8JVMZi3cxu94="
+      "hash": "sha256-aVHLo/zZNomwGzMd8sQBGb/l/me4jTL6j4A9JZthLbM="
     }
   },
-  "version": "1.18"
+  "version": "1.28"
 }

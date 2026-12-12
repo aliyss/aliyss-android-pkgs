@@ -1,18 +1,18 @@
 {
-  "apkName": "ca.cgagnier.wlednativeandroid_52.apk",
+  "apkName": "ca.cgagnier.wlednativeandroid_114.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-V0qTkSDM41UOvZJyBk460rq8DNZeJikWKUBVA7Ki9cY="
+      "hash": "sha256-jlWd7L0qmIi7PuTqzLM3qGwxGydJSIvBVAoggHrvc4I="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-V0qTkSDM41UOvZJyBk460rq8DNZeJikWKUBVA7Ki9cY="
+      "hash": "sha256-jlWd7L0qmIi7PuTqzLM3qGwxGydJSIvBVAoggHrvc4I="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-V0qTkSDM41UOvZJyBk460rq8DNZeJikWKUBVA7Ki9cY="
+      "hash": "sha256-jlWd7L0qmIi7PuTqzLM3qGwxGydJSIvBVAoggHrvc4I="
     }
   },
-  "version": "7.0.1"
+  "version": "8.1.1"
 }

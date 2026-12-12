@@ -1,18 +1,18 @@
 {
-  "apkName": "de.fampopprol.dhbwhorb_25.apk",
+  "apkName": "de.fampopprol.dhbwhorb_34.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-ijWk2tQ1TxSgjieyiWhQsWy6ARkCtnIaS7n/jhU/LDY="
+      "hash": "sha256-Y23fVDYdo2RMnxRhSz2oyniTrHsd6uOh2JH7yXd88yA="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ijWk2tQ1TxSgjieyiWhQsWy6ARkCtnIaS7n/jhU/LDY="
+      "hash": "sha256-Y23fVDYdo2RMnxRhSz2oyniTrHsd6uOh2JH7yXd88yA="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ijWk2tQ1TxSgjieyiWhQsWy6ARkCtnIaS7n/jhU/LDY="
+      "hash": "sha256-Y23fVDYdo2RMnxRhSz2oyniTrHsd6uOh2JH7yXd88yA="
     }
   },
-  "version": "v2.1.1"
+  "version": "v3.1.0"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "org.xcsoar_182.apk",
+  "apkName": "org.xcsoar_74700000.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-AVsM3AKyhfe1SaIbXAckLvcPIwIZeOsuWT+M+HxZTt0="
+      "hash": "sha256-rpo3HK2Cd6BxnFvPEECC1hCGkSont3hvc2Hht11y/Z4="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-AVsM3AKyhfe1SaIbXAckLvcPIwIZeOsuWT+M+HxZTt0="
+      "hash": "sha256-rpo3HK2Cd6BxnFvPEECC1hCGkSont3hvc2Hht11y/Z4="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-AVsM3AKyhfe1SaIbXAckLvcPIwIZeOsuWT+M+HxZTt0="
+      "hash": "sha256-rpo3HK2Cd6BxnFvPEECC1hCGkSont3hvc2Hht11y/Z4="
     }
   },
-  "version": "7.44"
+  "version": "7.47"
 }

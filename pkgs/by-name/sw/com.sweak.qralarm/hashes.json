@@ -1,18 +1,18 @@
 {
-  "apkName": "com.sweak.qralarm_85.apk",
+  "apkName": "com.sweak.qralarm_97.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-bQ0/oxL5aR05H4E3LCBPcfYNRclaaWk9zH5K34Kzy+Y="
+      "hash": "sha256-Zt6ML0EKuko6WqJfuq0yv5RmyQHv7+K3mg1+CptqfSg="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-bQ0/oxL5aR05H4E3LCBPcfYNRclaaWk9zH5K34Kzy+Y="
+      "hash": "sha256-Zt6ML0EKuko6WqJfuq0yv5RmyQHv7+K3mg1+CptqfSg="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-bQ0/oxL5aR05H4E3LCBPcfYNRclaaWk9zH5K34Kzy+Y="
+      "hash": "sha256-Zt6ML0EKuko6WqJfuq0yv5RmyQHv7+K3mg1+CptqfSg="
     }
   },
-  "version": "2.10.4"
+  "version": "2.11.8"
 }

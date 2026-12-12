@@ -1,18 +1,18 @@
 {
-  "apkName": "com.github.digitallyrefined.androidipcamera_100.apk",
+  "apkName": "com.github.digitallyrefined.androidipcamera_220.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-WxfN7GDFW+4cgXL3T6Aixp+XIFoSYWRV6LjMJgfgNpI="
+      "hash": "sha256-TVap87IB7fAwtN5j8By2ToE9MZpfMLKNoxVxR78aCZ0="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-WxfN7GDFW+4cgXL3T6Aixp+XIFoSYWRV6LjMJgfgNpI="
+      "hash": "sha256-TVap87IB7fAwtN5j8By2ToE9MZpfMLKNoxVxR78aCZ0="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-WxfN7GDFW+4cgXL3T6Aixp+XIFoSYWRV6LjMJgfgNpI="
+      "hash": "sha256-TVap87IB7fAwtN5j8By2ToE9MZpfMLKNoxVxR78aCZ0="
     }
   },
-  "version": "0.10.0"
+  "version": "0.22.0"
 }

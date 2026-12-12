@@ -1,18 +1,18 @@
 {
-  "apkName": "dev.bikram.remember.gh_130.apk",
+  "apkName": "dev.bikram.remember.gh_13101.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-uoayhbj8X+Oj2nRUAUDZoA1xxJpMEH60kjsVo9rP76w="
+      "hash": "sha256-mNHX5nmXmeTtSt2RrZqXECxuMylgVwaL5hGZ66MLjVo="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-uoayhbj8X+Oj2nRUAUDZoA1xxJpMEH60kjsVo9rP76w="
+      "hash": "sha256-mNHX5nmXmeTtSt2RrZqXECxuMylgVwaL5hGZ66MLjVo="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-uoayhbj8X+Oj2nRUAUDZoA1xxJpMEH60kjsVo9rP76w="
+      "hash": "sha256-mNHX5nmXmeTtSt2RrZqXECxuMylgVwaL5hGZ66MLjVo="
     }
   },
-  "version": "1.3.0"
+  "version": "1.31.1"
 }

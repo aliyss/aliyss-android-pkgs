@@ -1,18 +1,18 @@
 {
-  "apkName": "fr.gouv.etalab.mastodon_566.apk",
+  "apkName": "fr.gouv.etalab.mastodon_573.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-DUcX2MLq5M3Ysk558dFiYdmNi8jvUf5YiqgEKOypvz8="
+      "hash": "sha256-jmpiA3TJLLE1KoX0qNOCcJ0q/9tGr77/Wf8VFjoQpDY="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-DUcX2MLq5M3Ysk558dFiYdmNi8jvUf5YiqgEKOypvz8="
+      "hash": "sha256-jmpiA3TJLLE1KoX0qNOCcJ0q/9tGr77/Wf8VFjoQpDY="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-DUcX2MLq5M3Ysk558dFiYdmNi8jvUf5YiqgEKOypvz8="
+      "hash": "sha256-jmpiA3TJLLE1KoX0qNOCcJ0q/9tGr77/Wf8VFjoQpDY="
     }
   },
-  "version": "3.43.1"
+  "version": "3.46.0"
 }

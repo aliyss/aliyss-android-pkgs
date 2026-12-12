@@ -1,18 +1,18 @@
 {
-  "apkName": "com.pranshulgg.weather_master_app_58.apk",
+  "apkName": "com.pranshulgg.weather_master_app_69.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-2ia4Ro1lnPlUuBwtxOt8djI6uYGf1lZn6OSCYPv0SA4="
+      "hash": "sha256-2wBrXf0ewvg9uksYRDxDV2bY7NFj3ZY5JKX0w9JJrww="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-2ia4Ro1lnPlUuBwtxOt8djI6uYGf1lZn6OSCYPv0SA4="
+      "hash": "sha256-2wBrXf0ewvg9uksYRDxDV2bY7NFj3ZY5JKX0w9JJrww="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-2ia4Ro1lnPlUuBwtxOt8djI6uYGf1lZn6OSCYPv0SA4="
+      "hash": "sha256-2wBrXf0ewvg9uksYRDxDV2bY7NFj3ZY5JKX0w9JJrww="
     }
   },
-  "version": "3.8.0"
+  "version": "3.11.1"
 }

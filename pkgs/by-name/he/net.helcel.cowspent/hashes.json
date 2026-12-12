@@ -1,18 +1,18 @@
 {
-  "apkName": "net.helcel.cowspent_33.apk",
+  "apkName": "net.helcel.cowspent_149.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-HOvl5Ri9zIc5BPVVfhhZ4Wcawm8btbNj+7z0WonObrc="
+      "hash": "sha256-ZcGXBDfuhRBNLTVzuvuRyVx4/HX5jtdsWiOZETXfgQ8="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-HOvl5Ri9zIc5BPVVfhhZ4Wcawm8btbNj+7z0WonObrc="
+      "hash": "sha256-ZcGXBDfuhRBNLTVzuvuRyVx4/HX5jtdsWiOZETXfgQ8="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-HOvl5Ri9zIc5BPVVfhhZ4Wcawm8btbNj+7z0WonObrc="
+      "hash": "sha256-ZcGXBDfuhRBNLTVzuvuRyVx4/HX5jtdsWiOZETXfgQ8="
     }
   },
-  "version": "1.4"
+  "version": "1.10"
 }

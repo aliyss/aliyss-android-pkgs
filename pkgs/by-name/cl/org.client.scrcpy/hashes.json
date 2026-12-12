@@ -1,18 +1,18 @@
 {
-  "apkName": "org.client.scrcpy_14.apk",
+  "apkName": "org.client.scrcpy_37.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-9sSNrNOTcsoEMq0XKwYr3NdosX8Mlz+RPMlNU+LVbHI="
+      "hash": "sha256-y2Y0FaezzPWFBOOHGuMrreyVM/gHnsfm1FQYZ31N4k4="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-9sSNrNOTcsoEMq0XKwYr3NdosX8Mlz+RPMlNU+LVbHI="
+      "hash": "sha256-y2Y0FaezzPWFBOOHGuMrreyVM/gHnsfm1FQYZ31N4k4="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-9sSNrNOTcsoEMq0XKwYr3NdosX8Mlz+RPMlNU+LVbHI="
+      "hash": "sha256-y2Y0FaezzPWFBOOHGuMrreyVM/gHnsfm1FQYZ31N4k4="
     }
   },
-  "version": "1.5.1"
+  "version": "1.7.0"
 }

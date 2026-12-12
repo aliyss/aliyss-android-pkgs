@@ -1,18 +1,18 @@
 {
-  "apkName": "com.kaleedtc.privacium_38.apk",
+  "apkName": "com.kaleedtc.privacium_40.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-ukLhrfKKRqIqaYRipxRTnH/G9OXJXLN4q5eTB9iXFO8="
+      "hash": "sha256-wbIBSOD+RPZbIOWnutUi98NtqwRxA/TPAcznj72rzLE="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ukLhrfKKRqIqaYRipxRTnH/G9OXJXLN4q5eTB9iXFO8="
+      "hash": "sha256-wbIBSOD+RPZbIOWnutUi98NtqwRxA/TPAcznj72rzLE="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ukLhrfKKRqIqaYRipxRTnH/G9OXJXLN4q5eTB9iXFO8="
+      "hash": "sha256-wbIBSOD+RPZbIOWnutUi98NtqwRxA/TPAcznj72rzLE="
     }
   },
-  "version": "2.1.2"
+  "version": "2.2.0"
 }

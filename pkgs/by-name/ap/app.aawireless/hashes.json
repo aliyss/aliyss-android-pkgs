@@ -1,4 +1,17 @@
 {
-  "version": "",
-  "architectures": {}
+  "architectures": {
+    "aarch64-darwin": {
+      "archStr": "universal",
+      "hash": "sha256-HZlvp7ayv7eP/iUHK53ETbOQIM13BXYLPUIxXLEavfU="
+    },
+    "aarch64-linux": {
+      "archStr": "universal",
+      "hash": "sha256-HZlvp7ayv7eP/iUHK53ETbOQIM13BXYLPUIxXLEavfU="
+    },
+    "x86_64-linux": {
+      "archStr": "universal",
+      "hash": "sha256-HZlvp7ayv7eP/iUHK53ETbOQIM13BXYLPUIxXLEavfU="
+    }
+  },
+  "version": "8.11.2858"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "dev.easonhuang.heartwood_1.apk",
+  "apkName": "dev.easonhuang.heartwood_3.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-50HzfW+6YrI/tErNnlsXn6nx4R5dQKRajhNGkxabkr4="
+      "hash": "sha256-mlaxAdjF2WdjfC0bwjypanJN+BgERJF89EPmwQaQFGk="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-50HzfW+6YrI/tErNnlsXn6nx4R5dQKRajhNGkxabkr4="
+      "hash": "sha256-mlaxAdjF2WdjfC0bwjypanJN+BgERJF89EPmwQaQFGk="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-50HzfW+6YrI/tErNnlsXn6nx4R5dQKRajhNGkxabkr4="
+      "hash": "sha256-mlaxAdjF2WdjfC0bwjypanJN+BgERJF89EPmwQaQFGk="
     }
   },
-  "version": "1.0.0"
+  "version": "1.2.0"
 }

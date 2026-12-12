@@ -1,18 +1,18 @@
 {
-  "apkName": "com.prhlt.aemus.Read4SpeechExperiments_19.apk",
+  "apkName": "com.prhlt.aemus.Read4SpeechExperiments_21.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-Y4sUWD2SDgwiM39Xeo2+E1Rj70SR9NKT+OR6IwcRDHY="
+      "hash": "sha256-Js/cBO2NDsLnPFdm+BpEV6QDbqjAq0smCW1fbqkqmAc="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Y4sUWD2SDgwiM39Xeo2+E1Rj70SR9NKT+OR6IwcRDHY="
+      "hash": "sha256-Js/cBO2NDsLnPFdm+BpEV6QDbqjAq0smCW1fbqkqmAc="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Y4sUWD2SDgwiM39Xeo2+E1Rj70SR9NKT+OR6IwcRDHY="
+      "hash": "sha256-Js/cBO2NDsLnPFdm+BpEV6QDbqjAq0smCW1fbqkqmAc="
     }
   },
-  "version": "1.1"
+  "version": "2.1"
 }

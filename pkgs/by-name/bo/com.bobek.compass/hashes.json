@@ -1,18 +1,18 @@
 {
-  "apkName": "com.bobek.compass_35.apk",
+  "apkName": "com.bobek.compass_38.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-6VL2/jqdf0Wcn3by0D/cjOu+dZDAX3xMG3nYtwZocsY="
+      "hash": "sha256-e8UffcS+BOejr6GfN3Y6uCgTu9Afmn6bBXIyUdiOFiY="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-6VL2/jqdf0Wcn3by0D/cjOu+dZDAX3xMG3nYtwZocsY="
+      "hash": "sha256-e8UffcS+BOejr6GfN3Y6uCgTu9Afmn6bBXIyUdiOFiY="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-6VL2/jqdf0Wcn3by0D/cjOu+dZDAX3xMG3nYtwZocsY="
+      "hash": "sha256-e8UffcS+BOejr6GfN3Y6uCgTu9Afmn6bBXIyUdiOFiY="
     }
   },
-  "version": "2.1.1"
+  "version": "2.3.1"
 }

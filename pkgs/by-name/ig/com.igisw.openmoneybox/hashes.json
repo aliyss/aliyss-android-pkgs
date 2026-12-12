@@ -1,18 +1,18 @@
 {
-  "apkName": "com.igisw.openmoneybox_71.apk",
+  "apkName": "com.igisw.openmoneybox_75.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-yQmYDfC3xSOVpstJCg+aAiacZvlD1GQZPmy2/XdPs44="
+      "hash": "sha256-XRrkbIXtndp6dSkWDHuBsLgKTmySRvq92i8XFy3Ky5o="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-yQmYDfC3xSOVpstJCg+aAiacZvlD1GQZPmy2/XdPs44="
+      "hash": "sha256-XRrkbIXtndp6dSkWDHuBsLgKTmySRvq92i8XFy3Ky5o="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-yQmYDfC3xSOVpstJCg+aAiacZvlD1GQZPmy2/XdPs44="
+      "hash": "sha256-XRrkbIXtndp6dSkWDHuBsLgKTmySRvq92i8XFy3Ky5o="
     }
   },
-  "version": "3.5.1.13"
+  "version": "3.5.2.2"
 }

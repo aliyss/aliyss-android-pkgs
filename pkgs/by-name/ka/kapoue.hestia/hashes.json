@@ -1,18 +1,18 @@
 {
-  "apkName": "kapoue.hestia_30.apk",
+  "apkName": "kapoue.hestia_63.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-bUjhK4hx68oHGeel+HpZq03FeUqGmiBoHITSxh4C5qg="
+      "hash": "sha256-CtKztsXrZX8ghhn+E3hzK5xTAUYe2QmZ6qIJDqTln0A="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-bUjhK4hx68oHGeel+HpZq03FeUqGmiBoHITSxh4C5qg="
+      "hash": "sha256-CtKztsXrZX8ghhn+E3hzK5xTAUYe2QmZ6qIJDqTln0A="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-bUjhK4hx68oHGeel+HpZq03FeUqGmiBoHITSxh4C5qg="
+      "hash": "sha256-CtKztsXrZX8ghhn+E3hzK5xTAUYe2QmZ6qIJDqTln0A="
     }
   },
-  "version": "1.0.0"
+  "version": "3.3.0"
 }

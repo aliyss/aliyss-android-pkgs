@@ -1,0 +1,16 @@
+{
+  "versions": [
+    {
+      "version": "5.6.506.1360-fdroid",
+      "versionCode": 565061360
+    },
+    {
+      "version": "5.5.499.1302-fdroid",
+      "versionCode": 554991302
+    },
+    {
+      "version": "5.5.498.1300-fdroid",
+      "versionCode": 554981300
+    }
+  ]
+}

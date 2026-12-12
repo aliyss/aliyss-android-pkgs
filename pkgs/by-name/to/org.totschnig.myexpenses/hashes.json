@@ -1,18 +1,18 @@
 {
-  "apkName": "org.totschnig.myexpenses_871.apk",
+  "apkName": "org.totschnig.myexpenses_896.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-vi5QWrUGBPoHPPH08HKNRTWDu7dHaxyVQABURsFh5VA="
+      "hash": "sha256-Ld/ZPAcS8vKYhWL0JSeYxJg+3KjBI4UU1O6acxngI4o="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-vi5QWrUGBPoHPPH08HKNRTWDu7dHaxyVQABURsFh5VA="
+      "hash": "sha256-Ld/ZPAcS8vKYhWL0JSeYxJg+3KjBI4UU1O6acxngI4o="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-vi5QWrUGBPoHPPH08HKNRTWDu7dHaxyVQABURsFh5VA="
+      "hash": "sha256-Ld/ZPAcS8vKYhWL0JSeYxJg+3KjBI4UU1O6acxngI4o="
     }
   },
-  "version": "4.1.0.2"
+  "version": "4.1.5"
 }

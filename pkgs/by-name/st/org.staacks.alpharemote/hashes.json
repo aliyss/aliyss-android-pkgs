@@ -1,18 +1,18 @@
 {
-  "apkName": "org.staacks.alpharemote_10300.apk",
+  "apkName": "org.staacks.alpharemote_10500.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-2wY1cceYL0GjlkrRKUvTpEBVHXg5KWOMYsukBpmQM7s="
+      "hash": "sha256-j3CGMBGqaeagNxiAoPhWiMGvQYx4NLetnTef0lD0mgQ="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-2wY1cceYL0GjlkrRKUvTpEBVHXg5KWOMYsukBpmQM7s="
+      "hash": "sha256-j3CGMBGqaeagNxiAoPhWiMGvQYx4NLetnTef0lD0mgQ="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-2wY1cceYL0GjlkrRKUvTpEBVHXg5KWOMYsukBpmQM7s="
+      "hash": "sha256-j3CGMBGqaeagNxiAoPhWiMGvQYx4NLetnTef0lD0mgQ="
     }
   },
-  "version": "1.3"
+  "version": "1.5"
 }

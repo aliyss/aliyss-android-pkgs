@@ -1,18 +1,18 @@
 {
-  "apkName": "com.arn.scrobble_442.apk",
+  "apkName": "com.arn.scrobble_448.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-NOtJu3yalqtvk8H15SOp8KYHnLFaNJMSLk58K073bUQ="
+      "hash": "sha256-mYJNNEwYpaz2vyTHHsDKFmPwpiB2wReKFsYYET03yU0="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-NOtJu3yalqtvk8H15SOp8KYHnLFaNJMSLk58K073bUQ="
+      "hash": "sha256-mYJNNEwYpaz2vyTHHsDKFmPwpiB2wReKFsYYET03yU0="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-NOtJu3yalqtvk8H15SOp8KYHnLFaNJMSLk58K073bUQ="
+      "hash": "sha256-mYJNNEwYpaz2vyTHHsDKFmPwpiB2wReKFsYYET03yU0="
     }
   },
-  "version": "4.42 GH"
+  "version": "4.48 GH"
 }

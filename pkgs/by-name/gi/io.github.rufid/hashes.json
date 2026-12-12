@@ -1,18 +1,18 @@
 {
-  "apkName": "io.github.rufid_5.apk",
+  "apkName": "io.github.rufid_6.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-lPh3vW1VxheF0h5TtaCztmIbX8l3axmps5pPz4wiTVc="
+      "hash": "sha256-5fb/jMsbyrSb77fTbJk1iv0SaPiV15+ik8fCeHe7X+Y="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-lPh3vW1VxheF0h5TtaCztmIbX8l3axmps5pPz4wiTVc="
+      "hash": "sha256-5fb/jMsbyrSb77fTbJk1iv0SaPiV15+ik8fCeHe7X+Y="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-lPh3vW1VxheF0h5TtaCztmIbX8l3axmps5pPz4wiTVc="
+      "hash": "sha256-5fb/jMsbyrSb77fTbJk1iv0SaPiV15+ik8fCeHe7X+Y="
     }
   },
-  "version": "0.2.1"
+  "version": "0.3.0"
 }

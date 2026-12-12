@@ -1,0 +1,16 @@
+{
+  "versions": [
+    {
+      "version": "1.0.3-beta",
+      "versionCode": 367
+    },
+    {
+      "version": "0.2.1-beta",
+      "versionCode": 364
+    },
+    {
+      "version": "0.1.7-alpha",
+      "versionCode": 363
+    }
+  ]
+}

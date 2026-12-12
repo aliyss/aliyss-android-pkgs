@@ -1,18 +1,18 @@
 {
-  "apkName": "com.kazumaproject.markdownhelperkeyboard.lite.fdroid_799.apk",
+  "apkName": "com.kazumaproject.markdownhelperkeyboard.lite.fdroid_918.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-5LwwC3kV7DnaQKQY5PEvrgZrTcUhRXAJ/N0J/X4oIN8="
+      "hash": "sha256-QkbCalJdk64Z/OdvzmD4w+ivmFurI8WxC/Empea1SLM="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-5LwwC3kV7DnaQKQY5PEvrgZrTcUhRXAJ/N0J/X4oIN8="
+      "hash": "sha256-QkbCalJdk64Z/OdvzmD4w+ivmFurI8WxC/Empea1SLM="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-5LwwC3kV7DnaQKQY5PEvrgZrTcUhRXAJ/N0J/X4oIN8="
+      "hash": "sha256-QkbCalJdk64Z/OdvzmD4w+ivmFurI8WxC/Empea1SLM="
     }
   },
-  "version": "1.7.106-lite-fdroid"
+  "version": "1.7.175-lite-fdroid"
 }

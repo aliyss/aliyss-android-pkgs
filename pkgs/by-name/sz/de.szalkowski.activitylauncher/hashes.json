@@ -1,18 +1,18 @@
 {
-  "apkName": "de.szalkowski.activitylauncher_20500.apk",
+  "apkName": "de.szalkowski.activitylauncher_20502.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-DHMfAcs1nhM7PC0dVlXOIamd6eRKMk/LTcZODcGVxkQ="
+      "hash": "sha256-bzsANPeX6iPh4DilVYTFGZ+2JdTvy7oHiqURxGMN1e4="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-DHMfAcs1nhM7PC0dVlXOIamd6eRKMk/LTcZODcGVxkQ="
+      "hash": "sha256-bzsANPeX6iPh4DilVYTFGZ+2JdTvy7oHiqURxGMN1e4="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-DHMfAcs1nhM7PC0dVlXOIamd6eRKMk/LTcZODcGVxkQ="
+      "hash": "sha256-bzsANPeX6iPh4DilVYTFGZ+2JdTvy7oHiqURxGMN1e4="
     }
   },
-  "version": "2.5.0-dev"
+  "version": "2.5.1"
 }

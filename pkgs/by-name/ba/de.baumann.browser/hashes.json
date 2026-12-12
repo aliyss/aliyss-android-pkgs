@@ -1,18 +1,18 @@
 {
-  "apkName": "de.baumann.browser_158.apk",
+  "apkName": "de.baumann.browser_162.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-XR/cwVxZGWRfVfEPad2xdV5u8hh/L4KefJGa3yToKpo="
+      "hash": "sha256-0hcIaQ4uPM6lhOZLYouPDRYoQwieune1mA9PHyiakpM="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-XR/cwVxZGWRfVfEPad2xdV5u8hh/L4KefJGa3yToKpo="
+      "hash": "sha256-0hcIaQ4uPM6lhOZLYouPDRYoQwieune1mA9PHyiakpM="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-XR/cwVxZGWRfVfEPad2xdV5u8hh/L4KefJGa3yToKpo="
+      "hash": "sha256-0hcIaQ4uPM6lhOZLYouPDRYoQwieune1mA9PHyiakpM="
     }
   },
-  "version": "23"
+  "version": "25.2"
 }

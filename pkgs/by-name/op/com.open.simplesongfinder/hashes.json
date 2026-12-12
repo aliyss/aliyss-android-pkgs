@@ -1,18 +1,18 @@
 {
-  "apkName": "com.open.simplesongfinder_29.apk",
+  "apkName": "com.open.simplesongfinder_30.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-nE/i1H4aQk8IkvuuLBeDGHG58g1wvAq05UNf0GLMsjw="
+      "hash": "sha256-LxLM58BEmJDpCpQ4ZcJDlyrEnplzwvRoZ1wBB4+L34k="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-nE/i1H4aQk8IkvuuLBeDGHG58g1wvAq05UNf0GLMsjw="
+      "hash": "sha256-LxLM58BEmJDpCpQ4ZcJDlyrEnplzwvRoZ1wBB4+L34k="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-nE/i1H4aQk8IkvuuLBeDGHG58g1wvAq05UNf0GLMsjw="
+      "hash": "sha256-LxLM58BEmJDpCpQ4ZcJDlyrEnplzwvRoZ1wBB4+L34k="
     }
   },
-  "version": "1.0.29"
+  "version": "1.0.30"
 }

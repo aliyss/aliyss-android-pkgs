@@ -1,18 +1,18 @@
 {
-  "apkName": "com.idunnololz.summit.fdroid_347.apk",
+  "apkName": "com.idunnololz.summit.fdroid_363.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-oy+YUVSV8A1mSpbve580I1VRoJ4q9kiP0VbmSRG3n4w="
+      "hash": "sha256-8ZVE6kKjhTt4UxmMa0qGa2K7e4Bshb4kbiEoT26184M="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-oy+YUVSV8A1mSpbve580I1VRoJ4q9kiP0VbmSRG3n4w="
+      "hash": "sha256-8ZVE6kKjhTt4UxmMa0qGa2K7e4Bshb4kbiEoT26184M="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-oy+YUVSV8A1mSpbve580I1VRoJ4q9kiP0VbmSRG3n4w="
+      "hash": "sha256-8ZVE6kKjhTt4UxmMa0qGa2K7e4Bshb4kbiEoT26184M="
     }
   },
-  "version": "1.83.3-fdroid"
+  "version": "1.89.2-fdroid"
 }

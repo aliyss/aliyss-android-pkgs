@@ -1,18 +1,18 @@
 {
-  "apkName": "com.vakarux.instadownload_13.apk",
+  "apkName": "com.vakarux.instadownload_24.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-waKYbz5bD7QDS47BKE8Y9ZSVLkqjzhqr9MLXK2wwljg="
+      "hash": "sha256-XRqfvrWMpX0jK90uew1Syda3Nh2x0T+nDQQ96kTXON4="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-waKYbz5bD7QDS47BKE8Y9ZSVLkqjzhqr9MLXK2wwljg="
+      "hash": "sha256-XRqfvrWMpX0jK90uew1Syda3Nh2x0T+nDQQ96kTXON4="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-waKYbz5bD7QDS47BKE8Y9ZSVLkqjzhqr9MLXK2wwljg="
+      "hash": "sha256-XRqfvrWMpX0jK90uew1Syda3Nh2x0T+nDQQ96kTXON4="
     }
   },
-  "version": "2.5.0"
+  "version": "3.1.2"
 }

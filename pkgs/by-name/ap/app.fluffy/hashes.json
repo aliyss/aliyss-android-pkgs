@@ -1,18 +1,18 @@
 {
-  "apkName": "app.fluffy_801.apk",
+  "apkName": "app.fluffy_1041.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-kuy2sGmfppEwoRQGndJJUrITEvPpcy+9+V1/yU+yxSU="
+      "hash": "sha256-I0MGRCE8DAiv4JfasSHmvsvkttkcdn5jRuNr4/RGU6Y="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-kuy2sGmfppEwoRQGndJJUrITEvPpcy+9+V1/yU+yxSU="
+      "hash": "sha256-I0MGRCE8DAiv4JfasSHmvsvkttkcdn5jRuNr4/RGU6Y="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-kuy2sGmfppEwoRQGndJJUrITEvPpcy+9+V1/yU+yxSU="
+      "hash": "sha256-I0MGRCE8DAiv4JfasSHmvsvkttkcdn5jRuNr4/RGU6Y="
     }
   },
-  "version": "4.2.5"
+  "version": "4.7.3"
 }

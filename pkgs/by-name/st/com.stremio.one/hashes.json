@@ -1,4 +1,17 @@
 {
-  "version": "",
-  "architectures": {}
+  "architectures": {
+    "aarch64-darwin": {
+      "archStr": "universal",
+      "hash": "sha256-uT8QyRPKV8x8Yq1ZJW9cfV2ONIQ9kphGZlKkaFnM3lE="
+    },
+    "aarch64-linux": {
+      "archStr": "universal",
+      "hash": "sha256-uT8QyRPKV8x8Yq1ZJW9cfV2ONIQ9kphGZlKkaFnM3lE="
+    },
+    "x86_64-linux": {
+      "archStr": "universal",
+      "hash": "sha256-uT8QyRPKV8x8Yq1ZJW9cfV2ONIQ9kphGZlKkaFnM3lE="
+    }
+  },
+  "version": "2.7.1"
 }

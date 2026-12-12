@@ -1,18 +1,18 @@
 {
-  "apkName": "org.navitproject.navit_2026020887.apk",
+  "apkName": "org.navitproject.navit_2026120557.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-/1qCW1Muu32J9dLXEote1vrJa/TcOz4MOAUoMhUpGbo="
+      "hash": "sha256-o1c+nRy+Cjr3I5Py9mToIg8z0bhJACAWKWGw2F8Ogls="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-/1qCW1Muu32J9dLXEote1vrJa/TcOz4MOAUoMhUpGbo="
+      "hash": "sha256-o1c+nRy+Cjr3I5Py9mToIg8z0bhJACAWKWGw2F8Ogls="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-/1qCW1Muu32J9dLXEote1vrJa/TcOz4MOAUoMhUpGbo="
+      "hash": "sha256-o1c+nRy+Cjr3I5Py9mToIg8z0bhJACAWKWGw2F8Ogls="
     }
   },
-  "version": "v0.5.7"
+  "version": "v0.5.9"
 }

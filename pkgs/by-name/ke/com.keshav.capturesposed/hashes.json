@@ -1,18 +1,18 @@
 {
-  "apkName": "com.keshav.capturesposed_10.apk",
+  "apkName": "com.keshav.capturesposed_11.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-UXr5k+Hj9wYFjFmkQ10GXZElQi9J/9tBTsmXwT/GD4o="
+      "hash": "sha256-Hch9oG2DjH/kdzMyojJswIIPRJdkoJI3PUy4U9wDgUw="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-UXr5k+Hj9wYFjFmkQ10GXZElQi9J/9tBTsmXwT/GD4o="
+      "hash": "sha256-Hch9oG2DjH/kdzMyojJswIIPRJdkoJI3PUy4U9wDgUw="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-UXr5k+Hj9wYFjFmkQ10GXZElQi9J/9tBTsmXwT/GD4o="
+      "hash": "sha256-Hch9oG2DjH/kdzMyojJswIIPRJdkoJI3PUy4U9wDgUw="
     }
   },
-  "version": "1.1.0"
+  "version": "1.1.1"
 }

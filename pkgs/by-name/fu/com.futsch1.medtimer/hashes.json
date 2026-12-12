@@ -1,18 +1,18 @@
 {
-  "apkName": "com.futsch1.medtimer_183.apk",
+  "apkName": "com.futsch1.medtimer_194.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-4maiS3Mvpor5dtv1sMb4btLDSkRcWsPeG2DN+kniTNs="
+      "hash": "sha256-ORfCuMjv8kZOOFmTSvoTFXRPZNy7KdQU/PGiKvNwVGE="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-4maiS3Mvpor5dtv1sMb4btLDSkRcWsPeG2DN+kniTNs="
+      "hash": "sha256-ORfCuMjv8kZOOFmTSvoTFXRPZNy7KdQU/PGiKvNwVGE="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-4maiS3Mvpor5dtv1sMb4btLDSkRcWsPeG2DN+kniTNs="
+      "hash": "sha256-ORfCuMjv8kZOOFmTSvoTFXRPZNy7KdQU/PGiKvNwVGE="
     }
   },
-  "version": "1.25.0"
+  "version": "1.26.7"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "com.cvc953.localplayer_12.apk",
+  "apkName": "com.cvc953.localplayer_10106.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-PaCEvgC0OJ0b4kC+5UB9B88JOgEzzDLapqHrJ9M+hmI="
+      "hash": "sha256-9B4EQgL4rVWK728M8CHC0DGJaKkpKRpqLFr+zEcz47E="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-PaCEvgC0OJ0b4kC+5UB9B88JOgEzzDLapqHrJ9M+hmI="
+      "hash": "sha256-9B4EQgL4rVWK728M8CHC0DGJaKkpKRpqLFr+zEcz47E="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-PaCEvgC0OJ0b4kC+5UB9B88JOgEzzDLapqHrJ9M+hmI="
+      "hash": "sha256-9B4EQgL4rVWK728M8CHC0DGJaKkpKRpqLFr+zEcz47E="
     }
   },
-  "version": "1.1.1"
+  "version": "1.1.6"
 }

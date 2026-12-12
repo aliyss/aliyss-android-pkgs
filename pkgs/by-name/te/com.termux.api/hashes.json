@@ -1,18 +1,18 @@
 {
-  "apkName": "com.termux.api_1002.apk",
+  "apkName": "com.termux.api_1003.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-RJfbv4GQbfUuWe04elIj0iWqDeOsqBfMVXpiHk2t2kQ="
+      "hash": "sha256-yG1fFlp/PQFFp1Q7Lmj1ZYdHZ7SsAiMKAj6qdOxpDMo="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-RJfbv4GQbfUuWe04elIj0iWqDeOsqBfMVXpiHk2t2kQ="
+      "hash": "sha256-yG1fFlp/PQFFp1Q7Lmj1ZYdHZ7SsAiMKAj6qdOxpDMo="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-RJfbv4GQbfUuWe04elIj0iWqDeOsqBfMVXpiHk2t2kQ="
+      "hash": "sha256-yG1fFlp/PQFFp1Q7Lmj1ZYdHZ7SsAiMKAj6qdOxpDMo="
     }
   },
-  "version": "0.53.0"
+  "version": "0.54.0"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "com.techtrest.privamatic_6.apk",
+  "apkName": "com.techtrest.privamatic_11.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-19rDQBcnkDwkQCjS8wyHGdTBREyZK8H5JSWypjQy2YY="
+      "hash": "sha256-181Gecq2AnIi/AKwEuxdWmsIajWozJ2JixiEFgo3Y4A="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-19rDQBcnkDwkQCjS8wyHGdTBREyZK8H5JSWypjQy2YY="
+      "hash": "sha256-181Gecq2AnIi/AKwEuxdWmsIajWozJ2JixiEFgo3Y4A="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-19rDQBcnkDwkQCjS8wyHGdTBREyZK8H5JSWypjQy2YY="
+      "hash": "sha256-181Gecq2AnIi/AKwEuxdWmsIajWozJ2JixiEFgo3Y4A="
     }
   },
-  "version": "1.4.0"
+  "version": "1.5.3"
 }

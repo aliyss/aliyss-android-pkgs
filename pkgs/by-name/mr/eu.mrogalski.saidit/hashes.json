@@ -1,18 +1,18 @@
 {
-  "apkName": "eu.mrogalski.saidit_15.apk",
+  "apkName": "eu.mrogalski.saidit_16.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-rGTPz9jdxibk6VgBGrdI99JKDgdBEiPYMvoo2jGai9E="
+      "hash": "sha256-aN+z44KQ8FPCjdrE1KISG3T1LN/iCwIFmOuYsIyEvXg="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-rGTPz9jdxibk6VgBGrdI99JKDgdBEiPYMvoo2jGai9E="
+      "hash": "sha256-aN+z44KQ8FPCjdrE1KISG3T1LN/iCwIFmOuYsIyEvXg="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-rGTPz9jdxibk6VgBGrdI99JKDgdBEiPYMvoo2jGai9E="
+      "hash": "sha256-aN+z44KQ8FPCjdrE1KISG3T1LN/iCwIFmOuYsIyEvXg="
     }
   },
-  "version": "2.0.0"
+  "version": "2.1.0"
 }
