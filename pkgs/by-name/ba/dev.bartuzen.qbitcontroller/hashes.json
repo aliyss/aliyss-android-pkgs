@@ -1,18 +1,18 @@
 {
-  "apkName": "dev.bartuzen.qbitcontroller_29.apk",
+  "apkName": "dev.bartuzen.qbitcontroller_31.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-3O+RuocDUe2JXXv559e/GolUtre40nrTPsn9FBOzH9s="
+      "hash": "sha256-inGxFHNy/v/r4XKyPDLv6+GO+SS7Vj0chsUVwseXBuY="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-3O+RuocDUe2JXXv559e/GolUtre40nrTPsn9FBOzH9s="
+      "hash": "sha256-inGxFHNy/v/r4XKyPDLv6+GO+SS7Vj0chsUVwseXBuY="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-3O+RuocDUe2JXXv559e/GolUtre40nrTPsn9FBOzH9s="
+      "hash": "sha256-inGxFHNy/v/r4XKyPDLv6+GO+SS7Vj0chsUVwseXBuY="
     }
   },
-  "version": "2.2.1"
+  "version": "2.3.1"
 }

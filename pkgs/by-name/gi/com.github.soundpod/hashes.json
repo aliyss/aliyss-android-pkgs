@@ -1,18 +1,18 @@
 {
-  "apkName": "com.github.soundpod_31.apk",
+  "apkName": "com.github.soundpod_34.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-xSpsYj1ipeDkELDn7wsxmvU87/pZT+qktlqyIoiOW4k="
+      "hash": "sha256-anHz4k0COTPiWeCI/QB2SOyqPk7WOmXvHNRE5q/gxTg="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-xSpsYj1ipeDkELDn7wsxmvU87/pZT+qktlqyIoiOW4k="
+      "hash": "sha256-anHz4k0COTPiWeCI/QB2SOyqPk7WOmXvHNRE5q/gxTg="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-xSpsYj1ipeDkELDn7wsxmvU87/pZT+qktlqyIoiOW4k="
+      "hash": "sha256-anHz4k0COTPiWeCI/QB2SOyqPk7WOmXvHNRE5q/gxTg="
     }
   },
-  "version": "1.3.5"
+  "version": "2.0.0"
 }

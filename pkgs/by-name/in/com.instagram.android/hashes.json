@@ -1,4 +1,17 @@
 {
-  "version": "",
-  "architectures": {}
+  "architectures": {
+    "aarch64-darwin": {
+      "archStr": "universal",
+      "hash": "sha256-gAGVtcpTv54sALuaPorv4bn5+N7/hgDpUZi3IC1dx8c="
+    },
+    "aarch64-linux": {
+      "archStr": "universal",
+      "hash": "sha256-gAGVtcpTv54sALuaPorv4bn5+N7/hgDpUZi3IC1dx8c="
+    },
+    "x86_64-linux": {
+      "archStr": "universal",
+      "hash": "sha256-gAGVtcpTv54sALuaPorv4bn5+N7/hgDpUZi3IC1dx8c="
+    }
+  },
+  "version": "459.0.0.47.68"
 }

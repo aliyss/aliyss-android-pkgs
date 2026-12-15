@@ -1,18 +1,18 @@
 {
-  "apkName": "com.amrdeveloper.linkhub_48.apk",
+  "apkName": "com.amrdeveloper.linkhub_49.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-r5kTYxeyj6zUb8g3d3qhg0/czSeVDCu071EKSTMarfo="
+      "hash": "sha256-XDK17l0KiS4GR6XI7vyqriVqUSa92EqI9K+MdYho7dY="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-r5kTYxeyj6zUb8g3d3qhg0/czSeVDCu071EKSTMarfo="
+      "hash": "sha256-XDK17l0KiS4GR6XI7vyqriVqUSa92EqI9K+MdYho7dY="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-r5kTYxeyj6zUb8g3d3qhg0/czSeVDCu071EKSTMarfo="
+      "hash": "sha256-XDK17l0KiS4GR6XI7vyqriVqUSa92EqI9K+MdYho7dY="
     }
   },
-  "version": "2.2.1"
+  "version": "2.2.2"
 }

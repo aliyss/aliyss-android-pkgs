@@ -1,18 +1,18 @@
 {
-  "apkName": "k4ustu3h.monocons.izzy_9.apk",
+  "apkName": "k4ustu3h.monocons.izzy_12.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-9M8O52C/v3oWocvzPeEk4TNHa3PwwbVgRSoTLm40SFI="
+      "hash": "sha256-3VLez6nKpORiRSxis4Q69ZJsfjdHjSXn6FAXjxh674Q="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-9M8O52C/v3oWocvzPeEk4TNHa3PwwbVgRSoTLm40SFI="
+      "hash": "sha256-3VLez6nKpORiRSxis4Q69ZJsfjdHjSXn6FAXjxh674Q="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-9M8O52C/v3oWocvzPeEk4TNHa3PwwbVgRSoTLm40SFI="
+      "hash": "sha256-3VLez6nKpORiRSxis4Q69ZJsfjdHjSXn6FAXjxh674Q="
     }
   },
-  "version": "1.2.0"
+  "version": "1.3.1"
 }

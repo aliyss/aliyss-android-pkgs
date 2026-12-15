@@ -1,18 +1,18 @@
 {
-  "apkName": "space.o4bit.projectasteria.foss_50.apk",
+  "apkName": "space.o4bit.projectasteria.foss_59.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-4XInP8tGnaX0GcsMA5hRxRra8geJqnqvyQpV1akk0dM="
+      "hash": "sha256-SC5umEUt0mfSJ1NLAr9Jv8FcV2yv2hqd54Qn+5c8S6c="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-4XInP8tGnaX0GcsMA5hRxRra8geJqnqvyQpV1akk0dM="
+      "hash": "sha256-SC5umEUt0mfSJ1NLAr9Jv8FcV2yv2hqd54Qn+5c8S6c="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-4XInP8tGnaX0GcsMA5hRxRra8geJqnqvyQpV1akk0dM="
+      "hash": "sha256-SC5umEUt0mfSJ1NLAr9Jv8FcV2yv2hqd54Qn+5c8S6c="
     }
   },
-  "version": "4.5.0"
+  "version": "5.0.2"
 }

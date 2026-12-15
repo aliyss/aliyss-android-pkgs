@@ -1,18 +1,18 @@
 {
-  "apkName": "com.mantz_it.rfanalyzer_20208.apk",
+  "apkName": "com.mantz_it.rfanalyzer_20303.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-B6X1qxD4CovK1IPBjCdCj2v3UBKrcaro9NS88aPr6cY="
+      "hash": "sha256-fxsACRcY9nGtBTaRU/2OrRbBULpXnYrOnLEn3soUB68="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-B6X1qxD4CovK1IPBjCdCj2v3UBKrcaro9NS88aPr6cY="
+      "hash": "sha256-fxsACRcY9nGtBTaRU/2OrRbBULpXnYrOnLEn3soUB68="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-B6X1qxD4CovK1IPBjCdCj2v3UBKrcaro9NS88aPr6cY="
+      "hash": "sha256-fxsACRcY9nGtBTaRU/2OrRbBULpXnYrOnLEn3soUB68="
     }
   },
-  "version": "2.2.1-foss"
+  "version": "2.3.1-foss"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "com.relaypony.android_2.apk",
+  "apkName": "com.relaypony.android_18.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-uADEaJd/ROISe4ZyDwk2dzeGB8EHLezCk1E2ezfViBc="
+      "hash": "sha256-2dVlnud+GKKuerWnhOIaRyibOD3S0rTgfpOtl9hsAYw="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-uADEaJd/ROISe4ZyDwk2dzeGB8EHLezCk1E2ezfViBc="
+      "hash": "sha256-2dVlnud+GKKuerWnhOIaRyibOD3S0rTgfpOtl9hsAYw="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-uADEaJd/ROISe4ZyDwk2dzeGB8EHLezCk1E2ezfViBc="
+      "hash": "sha256-2dVlnud+GKKuerWnhOIaRyibOD3S0rTgfpOtl9hsAYw="
     }
   },
-  "version": "2.0"
+  "version": "5.0.1"
 }

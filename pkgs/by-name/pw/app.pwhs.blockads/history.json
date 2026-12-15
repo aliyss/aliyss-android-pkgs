@@ -1,0 +1,16 @@
+{
+  "versions": [
+    {
+      "version": "7.2.2",
+      "versionCode": 71
+    },
+    {
+      "version": "7.2.1",
+      "versionCode": 70
+    },
+    {
+      "version": "7.2.0",
+      "versionCode": 69
+    }
+  ]
+}

@@ -1,18 +1,18 @@
 {
-  "apkName": "me.hackerchick.catima_168.apk",
+  "apkName": "me.hackerchick.catima_1010.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-tlx6bVXJYgl7hVEkRTfM5ex0FWV/Q69lOIhlyia1vFc="
+      "hash": "sha256-UfyQXJH82f+hfe2EklNV6fLnnPB3+ViQy1BV1VOas/U="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-tlx6bVXJYgl7hVEkRTfM5ex0FWV/Q69lOIhlyia1vFc="
+      "hash": "sha256-UfyQXJH82f+hfe2EklNV6fLnnPB3+ViQy1BV1VOas/U="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-tlx6bVXJYgl7hVEkRTfM5ex0FWV/Q69lOIhlyia1vFc="
+      "hash": "sha256-UfyQXJH82f+hfe2EklNV6fLnnPB3+ViQy1BV1VOas/U="
     }
   },
-  "version": "2.44.0"
+  "version": "2.46.1"
 }

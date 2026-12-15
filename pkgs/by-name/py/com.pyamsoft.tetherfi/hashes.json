@@ -1,18 +1,18 @@
 {
-  "apkName": "com.pyamsoft.tetherfi_68.apk",
+  "apkName": "com.pyamsoft.tetherfi_80.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-QtHlcwttwobu1CmRV7ELyVGkvu+B00I+jL99v4R9x3I="
+      "hash": "sha256-g67ErzSe8/vFeLtiiCzI/5vtgovmcbz/+gO1JORTl+s="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-QtHlcwttwobu1CmRV7ELyVGkvu+B00I+jL99v4R9x3I="
+      "hash": "sha256-g67ErzSe8/vFeLtiiCzI/5vtgovmcbz/+gO1JORTl+s="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-QtHlcwttwobu1CmRV7ELyVGkvu+B00I+jL99v4R9x3I="
+      "hash": "sha256-g67ErzSe8/vFeLtiiCzI/5vtgovmcbz/+gO1JORTl+s="
     }
   },
-  "version": "20260620-1"
+  "version": "20261209-2"
 }

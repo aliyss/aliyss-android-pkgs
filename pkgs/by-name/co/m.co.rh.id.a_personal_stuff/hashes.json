@@ -1,18 +1,18 @@
 {
-  "apkName": "m.co.rh.id.a_personal_stuff_20.apk",
+  "apkName": "m.co.rh.id.a_personal_stuff_30.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-AVouKXsHIqJ6eosOlHJWl4yX0io8L5sqNBD3zLGYgQg="
+      "hash": "sha256-so0nXH4VUmLc45wQjEDTr6wH+Dg/UoBYLwqfJSN5wNM="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-AVouKXsHIqJ6eosOlHJWl4yX0io8L5sqNBD3zLGYgQg="
+      "hash": "sha256-so0nXH4VUmLc45wQjEDTr6wH+Dg/UoBYLwqfJSN5wNM="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-AVouKXsHIqJ6eosOlHJWl4yX0io8L5sqNBD3zLGYgQg="
+      "hash": "sha256-so0nXH4VUmLc45wQjEDTr6wH+Dg/UoBYLwqfJSN5wNM="
     }
   },
-  "version": "1.6.0"
+  "version": "2.6.0"
 }

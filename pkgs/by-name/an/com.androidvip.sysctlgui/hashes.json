@@ -1,18 +1,18 @@
 {
-  "apkName": "com.androidvip.sysctlgui_23.apk",
+  "apkName": "com.androidvip.sysctlgui_26.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-l34B9lBhmTFaQC6bDxDSdz9p5sBj9E/VvK7yUImiowg="
+      "hash": "sha256-7iNV/Tmt/ibQ2njbSXx3txxsFfn62IqfFH+aD38BkQs="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-l34B9lBhmTFaQC6bDxDSdz9p5sBj9E/VvK7yUImiowg="
+      "hash": "sha256-7iNV/Tmt/ibQ2njbSXx3txxsFfn62IqfFH+aD38BkQs="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-l34B9lBhmTFaQC6bDxDSdz9p5sBj9E/VvK7yUImiowg="
+      "hash": "sha256-7iNV/Tmt/ibQ2njbSXx3txxsFfn62IqfFH+aD38BkQs="
     }
   },
-  "version": "3.1.0"
+  "version": "3.4.0"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "com.ventoid.app_13.apk",
+  "apkName": "com.ventoid.app_18.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-kwd0tplCNlsdFtocjXndGfxF4QdDHlhb4ibHRnLiQfQ="
+      "hash": "sha256-Fq4jA2vTmcvuD2qJAywofOO65yodvmL6KdJVIv0AU7I="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-kwd0tplCNlsdFtocjXndGfxF4QdDHlhb4ibHRnLiQfQ="
+      "hash": "sha256-Fq4jA2vTmcvuD2qJAywofOO65yodvmL6KdJVIv0AU7I="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-kwd0tplCNlsdFtocjXndGfxF4QdDHlhb4ibHRnLiQfQ="
+      "hash": "sha256-Fq4jA2vTmcvuD2qJAywofOO65yodvmL6KdJVIv0AU7I="
     }
   },
-  "version": "0.3.1"
+  "version": "0.4.2"
 }

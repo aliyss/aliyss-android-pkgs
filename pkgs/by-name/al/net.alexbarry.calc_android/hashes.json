@@ -1,18 +1,18 @@
 {
-  "apkName": "net.alexbarry.calc_android_20.apk",
+  "apkName": "net.alexbarry.calc_android_21.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-sTg7yVDOhINgL2CsCSpjqqsbHHOUlOH9qSCFlGVLQio="
+      "hash": "sha256-aIAaPjqFphO9bXZnK1EbQPJLTK1P097DFtG5pngwwTA="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-sTg7yVDOhINgL2CsCSpjqqsbHHOUlOH9qSCFlGVLQio="
+      "hash": "sha256-aIAaPjqFphO9bXZnK1EbQPJLTK1P097DFtG5pngwwTA="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-sTg7yVDOhINgL2CsCSpjqqsbHHOUlOH9qSCFlGVLQio="
+      "hash": "sha256-aIAaPjqFphO9bXZnK1EbQPJLTK1P097DFtG5pngwwTA="
     }
   },
-  "version": "1.0.16"
+  "version": "1.0.17"
 }

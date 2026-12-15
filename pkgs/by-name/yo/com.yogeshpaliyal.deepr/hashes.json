@@ -1,18 +1,18 @@
 {
-  "apkName": "com.yogeshpaliyal.deepr_29.apk",
+  "apkName": "com.yogeshpaliyal.deepr_32.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-gC7BJPLkDUjurxtXCRk89dj03AnXUSSgiOj0w/GKFt8="
+      "hash": "sha256-jqVGM5Emc3QIQYFItO2WzpLyB46dYwNAExtxRPomYqQ="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-gC7BJPLkDUjurxtXCRk89dj03AnXUSSgiOj0w/GKFt8="
+      "hash": "sha256-jqVGM5Emc3QIQYFItO2WzpLyB46dYwNAExtxRPomYqQ="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-gC7BJPLkDUjurxtXCRk89dj03AnXUSSgiOj0w/GKFt8="
+      "hash": "sha256-jqVGM5Emc3QIQYFItO2WzpLyB46dYwNAExtxRPomYqQ="
     }
   },
-  "version": "1.0.28"
+  "version": "1.0.31"
 }

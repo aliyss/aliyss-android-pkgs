@@ -1,18 +1,18 @@
 {
-  "apkName": "com.markreader_3.apk",
+  "apkName": "com.markreader_11.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-F92u7xJbRDCDyyQkPvtQxmbf++YlEBFPi/dPbYwp3vY="
+      "hash": "sha256-naA9So7GdYO6NN7VIKn+uDIZYEGrgdcn+w9g41JUQ88="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-F92u7xJbRDCDyyQkPvtQxmbf++YlEBFPi/dPbYwp3vY="
+      "hash": "sha256-naA9So7GdYO6NN7VIKn+uDIZYEGrgdcn+w9g41JUQ88="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-F92u7xJbRDCDyyQkPvtQxmbf++YlEBFPi/dPbYwp3vY="
+      "hash": "sha256-naA9So7GdYO6NN7VIKn+uDIZYEGrgdcn+w9g41JUQ88="
     }
   },
-  "version": "1.0.2"
+  "version": "1.2.0"
 }

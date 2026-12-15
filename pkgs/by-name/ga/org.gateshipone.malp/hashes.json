@@ -1,18 +1,18 @@
 {
-  "apkName": "org.gateshipone.malp_42.apk",
+  "apkName": "org.gateshipone.malp_43.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-pg9T7QEK3ql2Vxm6IFS6p07KvgxIq/48Rpyybp4tqZQ="
+      "hash": "sha256-RZaqbjDfYOeYiP6eF7798U67l2dBUQcskc9eflRGovs="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-pg9T7QEK3ql2Vxm6IFS6p07KvgxIq/48Rpyybp4tqZQ="
+      "hash": "sha256-RZaqbjDfYOeYiP6eF7798U67l2dBUQcskc9eflRGovs="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-pg9T7QEK3ql2Vxm6IFS6p07KvgxIq/48Rpyybp4tqZQ="
+      "hash": "sha256-RZaqbjDfYOeYiP6eF7798U67l2dBUQcskc9eflRGovs="
     }
   },
-  "version": "1.3.2"
+  "version": "1.4.0"
 }

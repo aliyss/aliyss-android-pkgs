@@ -1,18 +1,18 @@
 {
-  "apkName": "com.livefast.eattrash.raccoonforfriendica_90.apk",
+  "apkName": "com.livefast.eattrash.raccoonforfriendica_122.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-DIHP23UkMG9Gx5bHSOnvArjU4u/VUE/mXAZ9NJ14HMk="
+      "hash": "sha256-5frTN8W/Iwmracx6a0C1C6m+GGVxzfhJvkpyNAXqkhU="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-DIHP23UkMG9Gx5bHSOnvArjU4u/VUE/mXAZ9NJ14HMk="
+      "hash": "sha256-5frTN8W/Iwmracx6a0C1C6m+GGVxzfhJvkpyNAXqkhU="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-DIHP23UkMG9Gx5bHSOnvArjU4u/VUE/mXAZ9NJ14HMk="
+      "hash": "sha256-5frTN8W/Iwmracx6a0C1C6m+GGVxzfhJvkpyNAXqkhU="
     }
   },
-  "version": "0.4.2"
+  "version": "1.2.2"
 }

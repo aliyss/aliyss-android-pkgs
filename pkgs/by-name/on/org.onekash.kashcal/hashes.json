@@ -1,18 +1,18 @@
 {
-  "apkName": "org.onekash.kashcal_717.apk",
+  "apkName": "org.onekash.kashcal_851.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-Eijoiaju9FoABbuomULOnJhKF9yumX36c2wYBdnzsgY="
+      "hash": "sha256-GBxNwYwz26iBlL8gDMjP35modYnBIeB8cWYSsi6UpNM="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Eijoiaju9FoABbuomULOnJhKF9yumX36c2wYBdnzsgY="
+      "hash": "sha256-GBxNwYwz26iBlL8gDMjP35modYnBIeB8cWYSsi6UpNM="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Eijoiaju9FoABbuomULOnJhKF9yumX36c2wYBdnzsgY="
+      "hash": "sha256-GBxNwYwz26iBlL8gDMjP35modYnBIeB8cWYSsi6UpNM="
     }
   },
-  "version": "2026.08.09"
+  "version": "2026.12.06"
 }

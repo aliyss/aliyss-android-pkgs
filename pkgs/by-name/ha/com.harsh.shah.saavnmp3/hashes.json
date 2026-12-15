@@ -1,18 +1,18 @@
 {
-  "apkName": "com.harsh.shah.saavnmp3_12.apk",
+  "apkName": "com.harsh.shah.saavnmp3_19.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-ChC9DQoqlz6dzJU7kocU2GE6Xk9tYNljzy0ltdiSMxs="
+      "hash": "sha256-0oP42YXGSH4x7J45alOg6SJ9oXpER6o8TlOgw8rzaj8="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ChC9DQoqlz6dzJU7kocU2GE6Xk9tYNljzy0ltdiSMxs="
+      "hash": "sha256-0oP42YXGSH4x7J45alOg6SJ9oXpER6o8TlOgw8rzaj8="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ChC9DQoqlz6dzJU7kocU2GE6Xk9tYNljzy0ltdiSMxs="
+      "hash": "sha256-0oP42YXGSH4x7J45alOg6SJ9oXpER6o8TlOgw8rzaj8="
     }
   },
-  "version": "1.0.18"
+  "version": "1.0.25"
 }

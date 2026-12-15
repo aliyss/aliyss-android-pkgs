@@ -1,18 +1,18 @@
 {
-  "apkName": "com.aicodix.rattlegram_19.apk",
+  "apkName": "com.aicodix.rattlegram_21.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-C+7RdQ5QbcLwZuyKhCtZMtdd6FibUlDQ4DoSyQSUpmI="
+      "hash": "sha256-CB955fhkhbJNApqpi7zoSMf+h/HWO1TCZyIU/n+d8fA="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-C+7RdQ5QbcLwZuyKhCtZMtdd6FibUlDQ4DoSyQSUpmI="
+      "hash": "sha256-CB955fhkhbJNApqpi7zoSMf+h/HWO1TCZyIU/n+d8fA="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-C+7RdQ5QbcLwZuyKhCtZMtdd6FibUlDQ4DoSyQSUpmI="
+      "hash": "sha256-CB955fhkhbJNApqpi7zoSMf+h/HWO1TCZyIU/n+d8fA="
     }
   },
-  "version": "1.18"
+  "version": "1.20"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "com.reteclock_24.apk",
+  "apkName": "com.reteclock_101.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-kEKswCg3Ie4rUiw3+kZGuq6J6jlAy3NypIzTodPpgPM="
+      "hash": "sha256-qRa+9J3lP6SgNXVtjTBKcm2ySacWLNo1mPyae5c7qHY="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-kEKswCg3Ie4rUiw3+kZGuq6J6jlAy3NypIzTodPpgPM="
+      "hash": "sha256-qRa+9J3lP6SgNXVtjTBKcm2ySacWLNo1mPyae5c7qHY="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-kEKswCg3Ie4rUiw3+kZGuq6J6jlAy3NypIzTodPpgPM="
+      "hash": "sha256-qRa+9J3lP6SgNXVtjTBKcm2ySacWLNo1mPyae5c7qHY="
     }
   },
-  "version": "0.12.0"
+  "version": "0.66.0"
 }

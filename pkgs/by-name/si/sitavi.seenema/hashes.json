@@ -1,18 +1,18 @@
 {
-  "apkName": "sitavi.seenema_4.apk",
+  "apkName": "sitavi.seenema_6.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-yQXmzNcoE8XTb01KrIJnnA4S0LjpSDssGXJnjOx1HG0="
+      "hash": "sha256-L8gFSbtq+RMMlap2ONgOMkM3EBpih63pWicRcBNC+JI="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-yQXmzNcoE8XTb01KrIJnnA4S0LjpSDssGXJnjOx1HG0="
+      "hash": "sha256-L8gFSbtq+RMMlap2ONgOMkM3EBpih63pWicRcBNC+JI="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-yQXmzNcoE8XTb01KrIJnnA4S0LjpSDssGXJnjOx1HG0="
+      "hash": "sha256-L8gFSbtq+RMMlap2ONgOMkM3EBpih63pWicRcBNC+JI="
     }
   },
-  "version": "1.2.1"
+  "version": "1.2.3"
 }

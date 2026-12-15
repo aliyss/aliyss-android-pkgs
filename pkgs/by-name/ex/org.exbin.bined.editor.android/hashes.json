@@ -1,18 +1,18 @@
 {
-  "apkName": "org.exbin.bined.editor.android_19.apk",
+  "apkName": "org.exbin.bined.editor.android_21.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-TOrD8kGxMnl27f+Ya0167rBGLAUp0zcXizLyDPjF9AM="
+      "hash": "sha256-7e5S5Cw/2vKxNxrWHQpaFD2kiCFaN5PDAwSdU/QI734="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-TOrD8kGxMnl27f+Ya0167rBGLAUp0zcXizLyDPjF9AM="
+      "hash": "sha256-7e5S5Cw/2vKxNxrWHQpaFD2kiCFaN5PDAwSdU/QI734="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-TOrD8kGxMnl27f+Ya0167rBGLAUp0zcXizLyDPjF9AM="
+      "hash": "sha256-7e5S5Cw/2vKxNxrWHQpaFD2kiCFaN5PDAwSdU/QI734="
     }
   },
-  "version": "0.2.10"
+  "version": "0.2.12"
 }

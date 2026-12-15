@@ -1,18 +1,18 @@
 {
-  "apkName": "org.roto_6.apk",
+  "apkName": "org.roto_8.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-I++YAM6I+T8DfWVus4NAmnhGK0hefBN/46sEt2mtHi4="
+      "hash": "sha256-ZjhjW1MWc2PDO2E8B1sbTN8KyBzmgxYGM3gs8w94V4M="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-I++YAM6I+T8DfWVus4NAmnhGK0hefBN/46sEt2mtHi4="
+      "hash": "sha256-ZjhjW1MWc2PDO2E8B1sbTN8KyBzmgxYGM3gs8w94V4M="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-I++YAM6I+T8DfWVus4NAmnhGK0hefBN/46sEt2mtHi4="
+      "hash": "sha256-ZjhjW1MWc2PDO2E8B1sbTN8KyBzmgxYGM3gs8w94V4M="
     }
   },
-  "version": "1.0.8"
+  "version": "1.0.10"
 }

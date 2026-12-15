@@ -1,18 +1,18 @@
 {
-  "apkName": "org.woheller69.browser_3500.apk",
+  "apkName": "org.woheller69.browser_3700.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-bFkl6ZIrsv7d9EFF9H5klOqeq+2ua9Fm5yruMf8+YuA="
+      "hash": "sha256-Dk3EwfXJq3aASKUSamXaNd1rtjLSWh5Yu0mqZ8P2Ecw="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-bFkl6ZIrsv7d9EFF9H5klOqeq+2ua9Fm5yruMf8+YuA="
+      "hash": "sha256-Dk3EwfXJq3aASKUSamXaNd1rtjLSWh5Yu0mqZ8P2Ecw="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-bFkl6ZIrsv7d9EFF9H5klOqeq+2ua9Fm5yruMf8+YuA="
+      "hash": "sha256-Dk3EwfXJq3aASKUSamXaNd1rtjLSWh5Yu0mqZ8P2Ecw="
     }
   },
-  "version": "3.5"
+  "version": "3.7"
 }

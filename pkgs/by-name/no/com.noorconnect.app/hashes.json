@@ -1,18 +1,18 @@
 {
-  "apkName": "com.noorconnect.app_6.apk",
+  "apkName": "com.noorconnect.app_16.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-kwZYJ40NFDVJirOjC4/KAGtwXuPBWkgb7bnrKj160/g="
+      "hash": "sha256-VT8PGJELE2eFy8dr6TKvn+rPMilEnzIdx7k0F4Jc+sw="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-kwZYJ40NFDVJirOjC4/KAGtwXuPBWkgb7bnrKj160/g="
+      "hash": "sha256-VT8PGJELE2eFy8dr6TKvn+rPMilEnzIdx7k0F4Jc+sw="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-kwZYJ40NFDVJirOjC4/KAGtwXuPBWkgb7bnrKj160/g="
+      "hash": "sha256-VT8PGJELE2eFy8dr6TKvn+rPMilEnzIdx7k0F4Jc+sw="
     }
   },
-  "version": "2.0.1"
+  "version": "2.6.0"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "com.nvllz.stepsy_20.apk",
+  "apkName": "com.nvllz.stepsy_21.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-c7FZZ9ZHxoW1krwD/EmDvufzAJ1Sb9abKnQ7s92WRCk="
+      "hash": "sha256-SadrNzJGzB7MSR5E9/aWPnLggylITXDSLLMFTq4fR8Q="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-c7FZZ9ZHxoW1krwD/EmDvufzAJ1Sb9abKnQ7s92WRCk="
+      "hash": "sha256-SadrNzJGzB7MSR5E9/aWPnLggylITXDSLLMFTq4fR8Q="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-c7FZZ9ZHxoW1krwD/EmDvufzAJ1Sb9abKnQ7s92WRCk="
+      "hash": "sha256-SadrNzJGzB7MSR5E9/aWPnLggylITXDSLLMFTq4fR8Q="
     }
   },
-  "version": "1.6.2"
+  "version": "2.0.0"
 }

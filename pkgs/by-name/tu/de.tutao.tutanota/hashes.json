@@ -1,18 +1,18 @@
 {
-  "apkName": "de.tutao.tutanota_396691.apk",
+  "apkName": "de.tutao.tutanota_396753.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-ni2x0tEkoi878sxnhu4JwlLKvCTy1zoN2Vq4Wcq36Gc="
+      "hash": "sha256-iiIP4elYWeojSfguCxJaiI3BYptFQt39rdevuip9pEw="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ni2x0tEkoi878sxnhu4JwlLKvCTy1zoN2Vq4Wcq36Gc="
+      "hash": "sha256-iiIP4elYWeojSfguCxJaiI3BYptFQt39rdevuip9pEw="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ni2x0tEkoi878sxnhu4JwlLKvCTy1zoN2Vq4Wcq36Gc="
+      "hash": "sha256-iiIP4elYWeojSfguCxJaiI3BYptFQt39rdevuip9pEw="
     }
   },
-  "version": "356.260806.1"
+  "version": "373.261126.0"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "com.divinelink.scenepeek_55.apk",
+  "apkName": "com.divinelink.scenepeek_69.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-dWJ3INMop8OR+si38YoNYTanCVjed9HXSlVfm7nMLkA="
+      "hash": "sha256-Y59ZUntKN2inL9zzczvaHpfRJ3BgqHa6zYLirPf4FUQ="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-dWJ3INMop8OR+si38YoNYTanCVjed9HXSlVfm7nMLkA="
+      "hash": "sha256-Y59ZUntKN2inL9zzczvaHpfRJ3BgqHa6zYLirPf4FUQ="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-dWJ3INMop8OR+si38YoNYTanCVjed9HXSlVfm7nMLkA="
+      "hash": "sha256-Y59ZUntKN2inL9zzczvaHpfRJ3BgqHa6zYLirPf4FUQ="
     }
   },
-  "version": "0.36.0 F-Droid"
+  "version": "0.42.0 F-Droid"
 }

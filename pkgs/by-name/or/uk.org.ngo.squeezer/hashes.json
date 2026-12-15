@@ -1,18 +1,18 @@
 {
-  "apkName": "uk.org.ngo.squeezer_158.apk",
+  "apkName": "uk.org.ngo.squeezer_164.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-aMdNzepRHfEM3bP/2InYi9leu4rucmVTrQbz+p1zDGg="
+      "hash": "sha256-6VEbQmLwYmuRnrFQHJxOUY7Grb6QI3cj3Wp0UPoK8E0="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-aMdNzepRHfEM3bP/2InYi9leu4rucmVTrQbz+p1zDGg="
+      "hash": "sha256-6VEbQmLwYmuRnrFQHJxOUY7Grb6QI3cj3Wp0UPoK8E0="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-aMdNzepRHfEM3bP/2InYi9leu4rucmVTrQbz+p1zDGg="
+      "hash": "sha256-6VEbQmLwYmuRnrFQHJxOUY7Grb6QI3cj3Wp0UPoK8E0="
     }
   },
-  "version": "2.4.1"
+  "version": "2.5.0"
 }

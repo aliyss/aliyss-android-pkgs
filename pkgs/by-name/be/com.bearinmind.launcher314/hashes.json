@@ -1,18 +1,18 @@
 {
-  "apkName": "com.bearinmind.launcher314_31.apk",
+  "apkName": "com.bearinmind.launcher314_40.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-jfgcwp1GNPEKG7l6KMwLDmDBfGnAfkPv3u+9ajFXCU8="
+      "hash": "sha256-EH1KOX3vkd3i5TKb04Tu1QtwVJMu73GiYhIFyV20cnk="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-jfgcwp1GNPEKG7l6KMwLDmDBfGnAfkPv3u+9ajFXCU8="
+      "hash": "sha256-EH1KOX3vkd3i5TKb04Tu1QtwVJMu73GiYhIFyV20cnk="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-jfgcwp1GNPEKG7l6KMwLDmDBfGnAfkPv3u+9ajFXCU8="
+      "hash": "sha256-EH1KOX3vkd3i5TKb04Tu1QtwVJMu73GiYhIFyV20cnk="
     }
   },
-  "version": "0.0.22-beta"
+  "version": "0.0.29-beta"
 }

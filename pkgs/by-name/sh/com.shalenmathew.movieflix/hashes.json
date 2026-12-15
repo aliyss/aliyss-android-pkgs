@@ -1,18 +1,18 @@
 {
-  "apkName": "com.shalenmathew.movieflix_7.apk",
+  "apkName": "com.shalenmathew.movieflix_11.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-77k/NB+VNN9Ta0Xp/s4c39c6RhGSRHgfCoHnELvkylA="
+      "hash": "sha256-NUYaTIbzNhwdo/BYAwi6twUYlE43tq9UTGXOYLlft94="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-77k/NB+VNN9Ta0Xp/s4c39c6RhGSRHgfCoHnELvkylA="
+      "hash": "sha256-NUYaTIbzNhwdo/BYAwi6twUYlE43tq9UTGXOYLlft94="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-77k/NB+VNN9Ta0Xp/s4c39c6RhGSRHgfCoHnELvkylA="
+      "hash": "sha256-NUYaTIbzNhwdo/BYAwi6twUYlE43tq9UTGXOYLlft94="
     }
   },
-  "version": "2.0"
+  "version": "2.4"
 }

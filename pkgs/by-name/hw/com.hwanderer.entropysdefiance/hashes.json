@@ -1,18 +1,18 @@
 {
-  "apkName": "com.hwanderer.entropysdefiance_7.apk",
+  "apkName": "com.hwanderer.entropysdefiance_10.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-qujLFZDRBvSWqMcSrk+kC3Z++jL/bNAXT80+3FsO/IM="
+      "hash": "sha256-297iVwGAqG8jfYcj17a8HUAo3+GnM8167zVTezjdLKI="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-qujLFZDRBvSWqMcSrk+kC3Z++jL/bNAXT80+3FsO/IM="
+      "hash": "sha256-297iVwGAqG8jfYcj17a8HUAo3+GnM8167zVTezjdLKI="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-qujLFZDRBvSWqMcSrk+kC3Z++jL/bNAXT80+3FsO/IM="
+      "hash": "sha256-297iVwGAqG8jfYcj17a8HUAo3+GnM8167zVTezjdLKI="
     }
   },
-  "version": "3.3.0"
+  "version": "4.1.0"
 }

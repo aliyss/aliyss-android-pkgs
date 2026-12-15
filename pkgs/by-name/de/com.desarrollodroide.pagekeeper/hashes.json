@@ -1,18 +1,18 @@
 {
-  "apkName": "com.desarrollodroide.pagekeeper_53.apk",
+  "apkName": "com.desarrollodroide.pagekeeper_61.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-KS37JAFOv7rDkE1Reab7Y9z8zLpdfwH08sqWd9wTNmk="
+      "hash": "sha256-yuZvPCEiHvxWWGw2f47iMDMHbbDSYls15Gn+WXAdxHY="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-KS37JAFOv7rDkE1Reab7Y9z8zLpdfwH08sqWd9wTNmk="
+      "hash": "sha256-yuZvPCEiHvxWWGw2f47iMDMHbbDSYls15Gn+WXAdxHY="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-KS37JAFOv7rDkE1Reab7Y9z8zLpdfwH08sqWd9wTNmk="
+      "hash": "sha256-yuZvPCEiHvxWWGw2f47iMDMHbbDSYls15Gn+WXAdxHY="
     }
   },
-  "version": "1.51.01"
+  "version": "1.54.00"
 }

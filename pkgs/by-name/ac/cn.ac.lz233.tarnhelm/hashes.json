@@ -1,18 +1,18 @@
 {
-  "apkName": "cn.ac.lz233.tarnhelm_20250630.apk",
+  "apkName": "cn.ac.lz233.tarnhelm_20261205.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-CcklRG5aPyh41fiIVjsfVeGohcdDoSlIPHhrSutGm88="
+      "hash": "sha256-AQmxB5nZnu3FYIIY1HbimwY7t5za4NlsPztosEx8+RE="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-CcklRG5aPyh41fiIVjsfVeGohcdDoSlIPHhrSutGm88="
+      "hash": "sha256-AQmxB5nZnu3FYIIY1HbimwY7t5za4NlsPztosEx8+RE="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-CcklRG5aPyh41fiIVjsfVeGohcdDoSlIPHhrSutGm88="
+      "hash": "sha256-AQmxB5nZnu3FYIIY1HbimwY7t5za4NlsPztosEx8+RE="
     }
   },
-  "version": "1.8.2"
+  "version": "1.8.3"
 }

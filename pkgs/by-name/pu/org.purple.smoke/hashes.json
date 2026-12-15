@@ -1,18 +1,18 @@
 {
-  "apkName": "org.purple.smoke_20240625.apk",
+  "apkName": "org.purple.smoke_20261208.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-OeVWjwRC0nsQTSwBYGL+5h5mr9EnoxBLlMf4s0Qb5WE="
+      "hash": "sha256-vzeWnvcbJgKMfGxVpSlD29KdQP2DGmJl/BPV9kS73FM="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-OeVWjwRC0nsQTSwBYGL+5h5mr9EnoxBLlMf4s0Qb5WE="
+      "hash": "sha256-vzeWnvcbJgKMfGxVpSlD29KdQP2DGmJl/BPV9kS73FM="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-OeVWjwRC0nsQTSwBYGL+5h5mr9EnoxBLlMf4s0Qb5WE="
+      "hash": "sha256-vzeWnvcbJgKMfGxVpSlD29KdQP2DGmJl/BPV9kS73FM="
     }
   },
-  "version": "2024.06.25"
+  "version": "2026.12.08"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "org.woheller69.whobird_54.apk",
+  "apkName": "org.woheller69.whobird_56.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-d/E/pkP4EK4mSmo/vNiS2W6EDqvPt7UJ7r/IuLG+mVQ="
+      "hash": "sha256-ZsFXqhDUijAmegXmfr8fVJUAwd0AxzlzHwz4U6grXAw="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-d/E/pkP4EK4mSmo/vNiS2W6EDqvPt7UJ7r/IuLG+mVQ="
+      "hash": "sha256-ZsFXqhDUijAmegXmfr8fVJUAwd0AxzlzHwz4U6grXAw="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-d/E/pkP4EK4mSmo/vNiS2W6EDqvPt7UJ7r/IuLG+mVQ="
+      "hash": "sha256-ZsFXqhDUijAmegXmfr8fVJUAwd0AxzlzHwz4U6grXAw="
     }
   },
-  "version": "5.4"
+  "version": "5.6"
 }

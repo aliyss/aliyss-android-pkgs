@@ -1,18 +1,18 @@
 {
-  "apkName": "com.ericlowry.dnstoggle_23.apk",
+  "apkName": "com.ericlowry.dnstoggle_40.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-+cSXHXVLc0E/hTB8qUoXPvU8ArZDeN9Yv7qS98rZPu4="
+      "hash": "sha256-TC0Rogtu8jQJJA2OMA/nqpDmupM6KBurMc+4xjq7qYQ="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-+cSXHXVLc0E/hTB8qUoXPvU8ArZDeN9Yv7qS98rZPu4="
+      "hash": "sha256-TC0Rogtu8jQJJA2OMA/nqpDmupM6KBurMc+4xjq7qYQ="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-+cSXHXVLc0E/hTB8qUoXPvU8ArZDeN9Yv7qS98rZPu4="
+      "hash": "sha256-TC0Rogtu8jQJJA2OMA/nqpDmupM6KBurMc+4xjq7qYQ="
     }
   },
-  "version": "2.1.0"
+  "version": "3.2.2"
 }

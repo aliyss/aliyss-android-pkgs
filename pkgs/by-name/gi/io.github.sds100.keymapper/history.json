@@ -1,0 +1,16 @@
+{
+  "versions": [
+    {
+      "version": "4.7.2-foss",
+      "versionCode": 297
+    },
+    {
+      "version": "4.7.1-foss",
+      "versionCode": 295
+    },
+    {
+      "version": "4.7.0-foss",
+      "versionCode": 292
+    }
+  ]
+}

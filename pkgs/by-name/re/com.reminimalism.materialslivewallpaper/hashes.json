@@ -1,18 +1,18 @@
 {
-  "apkName": "com.reminimalism.materialslivewallpaper_15.apk",
+  "apkName": "com.reminimalism.materialslivewallpaper_16.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-1Kg/gBzC+cV7KUPCg5XeeMBTWA0acWjujalmc7PanYo="
+      "hash": "sha256-n34lU3j/8JkZHYvJBTm2QDvJlR1u1PsyLMyDO2FUVLM="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-1Kg/gBzC+cV7KUPCg5XeeMBTWA0acWjujalmc7PanYo="
+      "hash": "sha256-n34lU3j/8JkZHYvJBTm2QDvJlR1u1PsyLMyDO2FUVLM="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-1Kg/gBzC+cV7KUPCg5XeeMBTWA0acWjujalmc7PanYo="
+      "hash": "sha256-n34lU3j/8JkZHYvJBTm2QDvJlR1u1PsyLMyDO2FUVLM="
     }
   },
-  "version": "1.9"
+  "version": "1.10"
 }

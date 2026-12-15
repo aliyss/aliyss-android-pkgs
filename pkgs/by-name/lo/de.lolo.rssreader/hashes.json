@@ -1,18 +1,18 @@
 {
-  "apkName": "de.lolo.rssreader_158.apk",
+  "apkName": "de.lolo.rssreader_180.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-Fvv7U1sD+iVV+fRHM4oghvUzdY2IdxzOjxfcYbEAMic="
+      "hash": "sha256-cUXON6S6qvsXIQPAUtAUr4ivOrAhG8OZCPs6k4FYVnA="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Fvv7U1sD+iVV+fRHM4oghvUzdY2IdxzOjxfcYbEAMic="
+      "hash": "sha256-cUXON6S6qvsXIQPAUtAUr4ivOrAhG8OZCPs6k4FYVnA="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Fvv7U1sD+iVV+fRHM4oghvUzdY2IdxzOjxfcYbEAMic="
+      "hash": "sha256-cUXON6S6qvsXIQPAUtAUr4ivOrAhG8OZCPs6k4FYVnA="
     }
   },
-  "version": "1.87.29"
+  "version": "1.87.51"
 }

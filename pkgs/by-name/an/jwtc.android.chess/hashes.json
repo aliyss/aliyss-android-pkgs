@@ -1,18 +1,18 @@
 {
-  "apkName": "jwtc.android.chess_284.apk",
+  "apkName": "jwtc.android.chess_336.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-TTrHfvu9PaAwiZk36bqNTvRyuBO22KqTm1YyYjK747I="
+      "hash": "sha256-k+tcywQkewoe3go0sIOX/cO34nn/yvDoFDPLOI6bCpw="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-TTrHfvu9PaAwiZk36bqNTvRyuBO22KqTm1YyYjK747I="
+      "hash": "sha256-k+tcywQkewoe3go0sIOX/cO34nn/yvDoFDPLOI6bCpw="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-TTrHfvu9PaAwiZk36bqNTvRyuBO22KqTm1YyYjK747I="
+      "hash": "sha256-k+tcywQkewoe3go0sIOX/cO34nn/yvDoFDPLOI6bCpw="
     }
   },
-  "version": "10.3.2"
+  "version": "10.8.0"
 }

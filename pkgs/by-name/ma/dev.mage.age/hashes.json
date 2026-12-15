@@ -1,18 +1,18 @@
 {
-  "apkName": "dev.mage.age_5.apk",
+  "apkName": "dev.mage.age_15.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-GseCKYzItUGQOwg2N6up6ozlXSXY4lkYC/4b9HdDPc4="
+      "hash": "sha256-N066lUwkSmxLUD7AldFeZbcV7qfZOX/b5+p5SZ4J/DQ="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-GseCKYzItUGQOwg2N6up6ozlXSXY4lkYC/4b9HdDPc4="
+      "hash": "sha256-N066lUwkSmxLUD7AldFeZbcV7qfZOX/b5+p5SZ4J/DQ="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-GseCKYzItUGQOwg2N6up6ozlXSXY4lkYC/4b9HdDPc4="
+      "hash": "sha256-N066lUwkSmxLUD7AldFeZbcV7qfZOX/b5+p5SZ4J/DQ="
     }
   },
-  "version": "0.1.3"
+  "version": "0.1.13"
 }

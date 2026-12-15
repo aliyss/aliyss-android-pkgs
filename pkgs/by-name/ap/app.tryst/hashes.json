@@ -1,18 +1,18 @@
 {
-  "apkName": "app.tryst_9.apk",
+  "apkName": "app.tryst_30.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-cwjVZazMbg7Ee+JEuR+aPtRyIpGafZgl91rgFwFlHz8="
+      "hash": "sha256-Tm8E0z2NFE84l3CVv17bjjfPu7JeD5NNws8m0CPGPDM="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-cwjVZazMbg7Ee+JEuR+aPtRyIpGafZgl91rgFwFlHz8="
+      "hash": "sha256-Tm8E0z2NFE84l3CVv17bjjfPu7JeD5NNws8m0CPGPDM="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-cwjVZazMbg7Ee+JEuR+aPtRyIpGafZgl91rgFwFlHz8="
+      "hash": "sha256-Tm8E0z2NFE84l3CVv17bjjfPu7JeD5NNws8m0CPGPDM="
     }
   },
-  "version": "0.5.2"
+  "version": "0.7.7"
 }

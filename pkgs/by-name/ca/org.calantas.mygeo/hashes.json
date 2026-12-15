@@ -1,18 +1,18 @@
 {
-  "apkName": "org.calantas.mygeo_3.apk",
+  "apkName": "org.calantas.mygeo_5.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-F+jaV0lK29R7mzTtPLXJLuA0iJVw+KHmi4Inv4NU3I8="
+      "hash": "sha256-QYTx9gSm1s2fJNjlE2gi8dtfoQOBWxjTURIjc8kQS5g="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-F+jaV0lK29R7mzTtPLXJLuA0iJVw+KHmi4Inv4NU3I8="
+      "hash": "sha256-QYTx9gSm1s2fJNjlE2gi8dtfoQOBWxjTURIjc8kQS5g="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-F+jaV0lK29R7mzTtPLXJLuA0iJVw+KHmi4Inv4NU3I8="
+      "hash": "sha256-QYTx9gSm1s2fJNjlE2gi8dtfoQOBWxjTURIjc8kQS5g="
     }
   },
-  "version": "3.0.2"
+  "version": "Anunnaki"
 }

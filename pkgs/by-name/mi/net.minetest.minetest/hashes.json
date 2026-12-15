@@ -1,18 +1,18 @@
 {
-  "apkName": "net.minetest.minetest_5160001.apk",
+  "apkName": "net.minetest.minetest_5180001.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-qecMQd592VmjWkTtqMcnAS2SCjArwxHseMRUCwVr1Xs="
+      "hash": "sha256-YkTmjg1Ayux4ZLhSrqGhW4tD1lCm6iHS52uSW02J36w="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-qecMQd592VmjWkTtqMcnAS2SCjArwxHseMRUCwVr1Xs="
+      "hash": "sha256-YkTmjg1Ayux4ZLhSrqGhW4tD1lCm6iHS52uSW02J36w="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-qecMQd592VmjWkTtqMcnAS2SCjArwxHseMRUCwVr1Xs="
+      "hash": "sha256-YkTmjg1Ayux4ZLhSrqGhW4tD1lCm6iHS52uSW02J36w="
     }
   },
-  "version": "5.16.1"
+  "version": "5.18.1"
 }

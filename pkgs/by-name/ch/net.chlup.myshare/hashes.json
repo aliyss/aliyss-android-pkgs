@@ -1,18 +1,18 @@
 {
-  "apkName": "net.chlup.myshare_178.apk",
+  "apkName": "net.chlup.myshare_1802.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-Xypgqbo/5WA90IHX0c8dmMBnaTzlVamj9iQkPMBezAg="
+      "hash": "sha256-70d4eYUJOuI0eCP9t+fRsJwWSHfnkT3Mfn9c2h14od8="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Xypgqbo/5WA90IHX0c8dmMBnaTzlVamj9iQkPMBezAg="
+      "hash": "sha256-70d4eYUJOuI0eCP9t+fRsJwWSHfnkT3Mfn9c2h14od8="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Xypgqbo/5WA90IHX0c8dmMBnaTzlVamj9iQkPMBezAg="
+      "hash": "sha256-70d4eYUJOuI0eCP9t+fRsJwWSHfnkT3Mfn9c2h14od8="
     }
   },
-  "version": "1.78"
+  "version": "1.80"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "com.github.frimtec.android.pikettassist_2923261.apk",
+  "apkName": "com.github.frimtec.android.pikettassist_3153649.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-vexLemPK8rcrCMcw/bkhj/YxgXRTtJskSN50SZrBWAg="
+      "hash": "sha256-qGHLJgYxK/R1GQc7H4lcBEln1vBkgiIaD0ya2KNejRo="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-vexLemPK8rcrCMcw/bkhj/YxgXRTtJskSN50SZrBWAg="
+      "hash": "sha256-qGHLJgYxK/R1GQc7H4lcBEln1vBkgiIaD0ya2KNejRo="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-vexLemPK8rcrCMcw/bkhj/YxgXRTtJskSN50SZrBWAg="
+      "hash": "sha256-qGHLJgYxK/R1GQc7H4lcBEln1vBkgiIaD0ya2KNejRo="
     }
   },
-  "version": "3.0.3-Anchovy-oss"
+  "version": "3.1.0-Barracuda-oss"
 }

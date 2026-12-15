@@ -1,18 +1,18 @@
 {
-  "apkName": "com.frequent.habits_17.apk",
+  "apkName": "com.frequent.habits_38.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-O2y0aEfJn7glN+f6PwUn9EQ8VE+oqIOViMXOMuNotEY="
+      "hash": "sha256-BnxkbAKRqztZW0cV7EU8TlyqkTTju/4Dxn8XTHc+ftw="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-O2y0aEfJn7glN+f6PwUn9EQ8VE+oqIOViMXOMuNotEY="
+      "hash": "sha256-BnxkbAKRqztZW0cV7EU8TlyqkTTju/4Dxn8XTHc+ftw="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-O2y0aEfJn7glN+f6PwUn9EQ8VE+oqIOViMXOMuNotEY="
+      "hash": "sha256-BnxkbAKRqztZW0cV7EU8TlyqkTTju/4Dxn8XTHc+ftw="
     }
   },
-  "version": "2.0.1"
+  "version": "2.4.1"
 }

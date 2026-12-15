@@ -1,18 +1,18 @@
 {
-  "apkName": "de.storchp.opentracks.osmplugin_71.apk",
+  "apkName": "de.storchp.opentracks.osmplugin_72.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-3O0GZkU8c3oTcGd+6s8oN+zBSy6AbiayKTGHcVwIngw="
+      "hash": "sha256-LktZGiTuCNUrWV41XNt35LO/rUuH80UUdYWi71VIDQ0="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-3O0GZkU8c3oTcGd+6s8oN+zBSy6AbiayKTGHcVwIngw="
+      "hash": "sha256-LktZGiTuCNUrWV41XNt35LO/rUuH80UUdYWi71VIDQ0="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-3O0GZkU8c3oTcGd+6s8oN+zBSy6AbiayKTGHcVwIngw="
+      "hash": "sha256-LktZGiTuCNUrWV41XNt35LO/rUuH80UUdYWi71VIDQ0="
     }
   },
-  "version": "6.10.0"
+  "version": "6.11.0"
 }

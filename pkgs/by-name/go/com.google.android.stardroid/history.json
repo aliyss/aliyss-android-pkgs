@@ -1,0 +1,16 @@
+{
+  "versions": [
+    {
+      "version": "2.4.0:BepiColombo",
+      "versionCode": 1807
+    },
+    {
+      "version": "2.3.2:Cassini",
+      "versionCode": 1794
+    },
+    {
+      "version": "2.3.1:Cassini",
+      "versionCode": 1791
+    }
+  ]
+}
