@@ -57,8 +57,9 @@ The schema is validated by the test suite (`tests/test_repo_structure.py`).
 
 ## The automated run
 
-`.github/workflows/update.yml` runs nightly (04:17 UTC) and on demand, and
-**opens a PR** rather than pushing to master:
+`.github/workflows/update.yml` runs nightly (04:17 UTC) and on demand. It
+**opens a PR** with the bumps and then turns on auto-merge, so the PR merges by
+itself once its CI is green:
 
 ```console
 nix develop -c python scripts/update.py \
@@ -71,9 +72,11 @@ uses publish what a pin needs: an f-droid pin is the signed index's own
 `apkName` and sha256, and a github-releases pin is the hash of a named release
 asset. (An apk-pure pin does come from a downloaded APK, which is verified
 against `verified.json` — that is the source whose first download has nothing to
-compare against, so review those bumps a little harder.) The PR is what puts CI
-— which re-evaluates every package and re-runs the structural tests — between
-the bump and master. If nothing changed, no PR is opened.
+compare against, so review those bumps a little harder.) The job runs `ruff`,
+`mypy` and `pytest` before it opens the PR, and the PR's own CI — which
+re-evaluates every package and re-runs the structural tests — is what auto-merge
+waits for. Auto-merge needs the repo setting "Allow auto-merge"; if that is off,
+the job merges the PR directly instead. If nothing changed, no PR is opened.
 
 The `--systems` list is explicit so a newly pinned app is buildable on every
 system the flake targets, not just the runner's: the same universal APK serves

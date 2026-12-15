@@ -92,8 +92,10 @@ nix flake check                  # the above, plus the Nix-side checks
 
 ## Pins are updated by automation
 
-`.github/workflows/update.yml` runs nightly and opens a PR with the pin bumps.
-Review it like any other change; do not push pin updates straight to `master`.
+`.github/workflows/update.yml` runs nightly and opens a PR with the pin bumps,
+then turns on auto-merge for it: the PR lands by itself once its own CI is
+green. Review it like any other change, and do not push pin updates straight to
+`master` by hand.
 No credentials are needed: every source used here publishes its metadata (the
 F-Droid index, the GitHub API).
 

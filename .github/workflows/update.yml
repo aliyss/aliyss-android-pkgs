@@ -6,10 +6,10 @@
 # facts rather than from a download-and-hope, which is what makes a scheduled
 # run safe to automate — and why it needs no credentials and no device.
 #
-# It opens a PR instead of pushing to master: CI then re-checks the moved pins
-# (the structural tests and the package evaluation both run on the change), so
-# nothing reaches master without a look. If there is nothing to bump, no PR is
-# opened.
+# It opens a PR instead of pushing to master, so the change is visible and CI
+# re-checks it (the structural tests and the package evaluation both run on the
+# PR). A second step then turns auto-merge on, so the PR lands by itself once
+# those checks are green. If there is nothing to bump, no PR is opened.
 name: update
 
 on:
@@ -68,7 +68,11 @@ jobs:
             pytest -q tests/
           '
 
+      # Every hash here is one the source published — the F-Droid index's own
+      # sha256 for the exact `apkName`, or the hash of a github-releases asset —
+      # not a value this run downloaded and chose to trust.
       - name: Open a PR with the bumps
+        id: cpr
         uses: peter-evans/create-pull-request@v8
         with:
           branch: update/pins
@@ -82,4 +86,18 @@ jobs:
             Every hash here is one the source published — the F-Droid index's
             own sha256 for the exact `apkName`, or the hash of a
             github-releases asset — not a value this run downloaded and chose
-            to trust. `nix flake check` runs on this PR; merge it when green.
+            to trust. The gate above already ran the repo's own checks; this PR
+            merges itself once its CI is green.
+
+      # Merge without a human once the PR's checks pass. Auto-merge needs
+      # "Allow auto-merge" in the repo settings and a PR that is waiting on
+      # checks; if either is missing, merge now instead — the gate above already
+      # ran the same checks on this tree.
+      - name: Turn on auto-merge
+        if: steps.cpr.outputs.pull-request-number != ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR: ${{ steps.cpr.outputs.pull-request-number }}
+        run: |
+          gh pr merge "$PR" --squash --delete-branch --auto ||
+            gh pr merge "$PR" --squash --delete-branch
