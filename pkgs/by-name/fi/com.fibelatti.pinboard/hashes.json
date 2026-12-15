@@ -1,18 +1,18 @@
 {
-  "apkName": "com.fibelatti.pinboard_3180100.apk",
+  "apkName": "com.fibelatti.pinboard_3210000.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-zez+W02wE1ioeu2kflL8J93TurlzIxhePNb71YJkps8="
+      "hash": "sha256-ppJZTUP3DmCffRIvhZzZc6Yp0bXp8Za0GapbUGH0XuM="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-zez+W02wE1ioeu2kflL8J93TurlzIxhePNb71YJkps8="
+      "hash": "sha256-ppJZTUP3DmCffRIvhZzZc6Yp0bXp8Za0GapbUGH0XuM="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-zez+W02wE1ioeu2kflL8J93TurlzIxhePNb71YJkps8="
+      "hash": "sha256-ppJZTUP3DmCffRIvhZzZc6Yp0bXp8Za0GapbUGH0XuM="
     }
   },
-  "version": "3.18.1"
+  "version": "3.21"
 }

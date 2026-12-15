@@ -1,18 +1,18 @@
 {
-  "apkName": "com.kunzisoft.keepass.free_44500.apk",
+  "apkName": "com.kunzisoft.keepass.free_46200.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-gD13nXbGK4HSwOKs7ok45VvEYaigI4/LJWZwsyeaHPA="
+      "hash": "sha256-5WYjuK5fthjgyNtDRoea4nY5GnLo0QbXhdKhD9TQu+A="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-gD13nXbGK4HSwOKs7ok45VvEYaigI4/LJWZwsyeaHPA="
+      "hash": "sha256-5WYjuK5fthjgyNtDRoea4nY5GnLo0QbXhdKhD9TQu+A="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-gD13nXbGK4HSwOKs7ok45VvEYaigI4/LJWZwsyeaHPA="
+      "hash": "sha256-5WYjuK5fthjgyNtDRoea4nY5GnLo0QbXhdKhD9TQu+A="
     }
   },
-  "version": "4.4.5"
+  "version": "4.6.2"
 }

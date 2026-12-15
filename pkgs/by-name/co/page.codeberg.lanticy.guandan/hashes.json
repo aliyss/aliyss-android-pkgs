@@ -1,18 +1,18 @@
 {
-  "apkName": "page.codeberg.lanticy.guandan_4.apk",
+  "apkName": "page.codeberg.lanticy.guandan_8.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-05gW+sex/tO3oZoZlfM3guXVrAEO6uW4bAhFM9j6Ilo="
+      "hash": "sha256-vjv7Akm8+2m4UmoBYDebAWwzXvYx6EX5JNxwrayR4YU="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-05gW+sex/tO3oZoZlfM3guXVrAEO6uW4bAhFM9j6Ilo="
+      "hash": "sha256-vjv7Akm8+2m4UmoBYDebAWwzXvYx6EX5JNxwrayR4YU="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-05gW+sex/tO3oZoZlfM3guXVrAEO6uW4bAhFM9j6Ilo="
+      "hash": "sha256-vjv7Akm8+2m4UmoBYDebAWwzXvYx6EX5JNxwrayR4YU="
     }
   },
-  "version": "1.1.2"
+  "version": "1.2.3"
 }

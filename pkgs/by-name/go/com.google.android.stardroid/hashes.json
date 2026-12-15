@@ -1,18 +1,18 @@
 {
-  "apkName": "com.google.android.stardroid_1704.apk",
+  "apkName": "com.google.android.stardroid_1807.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-ncY6hRA/L4vg1Rswf0d/UNPA2A4XgrnsiQv1WtOb0nM="
+      "hash": "sha256-I0q5zZ388QYDY1oCeouSMXVcQqP5VFTnWcNSfyP7mj4="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ncY6hRA/L4vg1Rswf0d/UNPA2A4XgrnsiQv1WtOb0nM="
+      "hash": "sha256-I0q5zZ388QYDY1oCeouSMXVcQqP5VFTnWcNSfyP7mj4="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ncY6hRA/L4vg1Rswf0d/UNPA2A4XgrnsiQv1WtOb0nM="
+      "hash": "sha256-I0q5zZ388QYDY1oCeouSMXVcQqP5VFTnWcNSfyP7mj4="
     }
   },
-  "version": "1.18.0:Eclipse"
+  "version": "2.4.0:BepiColombo"
 }

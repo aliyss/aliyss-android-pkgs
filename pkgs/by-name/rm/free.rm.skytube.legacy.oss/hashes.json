@@ -1,18 +1,18 @@
 {
-  "apkName": "free.rm.skytube.legacy.oss_59.apk",
+  "apkName": "free.rm.skytube.legacy.oss_64.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-Mlrye3HbP3eE9zL3K1HuecAt+0uGJ89alKZIVgyF7hk="
+      "hash": "sha256-o+lAhqZtkJMfwjtOhRe3J+xWJpHukzZntetCNf/stqo="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Mlrye3HbP3eE9zL3K1HuecAt+0uGJ89alKZIVgyF7hk="
+      "hash": "sha256-o+lAhqZtkJMfwjtOhRe3J+xWJpHukzZntetCNf/stqo="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Mlrye3HbP3eE9zL3K1HuecAt+0uGJ89alKZIVgyF7hk="
+      "hash": "sha256-o+lAhqZtkJMfwjtOhRe3J+xWJpHukzZntetCNf/stqo="
     }
   },
-  "version": "2.999"
+  "version": "3.004"
 }

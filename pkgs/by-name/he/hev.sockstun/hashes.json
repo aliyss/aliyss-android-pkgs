@@ -1,18 +1,18 @@
 {
-  "apkName": "hev.sockstun_12.apk",
+  "apkName": "hev.sockstun_13.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-wNdsBCl06coTM9E1Vi11lgS2Kkrire3Bd6rx84qOTSU="
+      "hash": "sha256-HJS2iZYczwS03e/JJZr2JCFHMT6Nejw5K7YlDLyoZjk="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-wNdsBCl06coTM9E1Vi11lgS2Kkrire3Bd6rx84qOTSU="
+      "hash": "sha256-HJS2iZYczwS03e/JJZr2JCFHMT6Nejw5K7YlDLyoZjk="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-wNdsBCl06coTM9E1Vi11lgS2Kkrire3Bd6rx84qOTSU="
+      "hash": "sha256-HJS2iZYczwS03e/JJZr2JCFHMT6Nejw5K7YlDLyoZjk="
     }
   },
-  "version": "8.0"
+  "version": "9.0"
 }

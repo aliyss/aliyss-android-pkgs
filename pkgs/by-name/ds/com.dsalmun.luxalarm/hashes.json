@@ -1,18 +1,18 @@
 {
-  "apkName": "com.dsalmun.luxalarm_12.apk",
+  "apkName": "com.dsalmun.luxalarm_17.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-VjkL4plhGOYe5lfyUUAHJCpcI7gvyAJuJnGgeyxptfs="
+      "hash": "sha256-PgGPyffw4cV89W7JqifvcEPKa5pVWC5afSHYJkgf5n4="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-VjkL4plhGOYe5lfyUUAHJCpcI7gvyAJuJnGgeyxptfs="
+      "hash": "sha256-PgGPyffw4cV89W7JqifvcEPKa5pVWC5afSHYJkgf5n4="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-VjkL4plhGOYe5lfyUUAHJCpcI7gvyAJuJnGgeyxptfs="
+      "hash": "sha256-PgGPyffw4cV89W7JqifvcEPKa5pVWC5afSHYJkgf5n4="
     }
   },
-  "version": "2.3.0"
+  "version": "2.5.0"
 }

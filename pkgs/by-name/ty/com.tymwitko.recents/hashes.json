@@ -1,18 +1,18 @@
 {
-  "apkName": "com.tymwitko.recents_33.apk",
+  "apkName": "com.tymwitko.recents_37.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-dsJF+UyP88GZxBN5cNzFSTwBwFDOuip5iIuZMP3u17g="
+      "hash": "sha256-SQ0b7NF3dOzpTPyBz/xkg4EDl9E2Al94CDx/6xUJcTM="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-dsJF+UyP88GZxBN5cNzFSTwBwFDOuip5iIuZMP3u17g="
+      "hash": "sha256-SQ0b7NF3dOzpTPyBz/xkg4EDl9E2Al94CDx/6xUJcTM="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-dsJF+UyP88GZxBN5cNzFSTwBwFDOuip5iIuZMP3u17g="
+      "hash": "sha256-SQ0b7NF3dOzpTPyBz/xkg4EDl9E2Al94CDx/6xUJcTM="
     }
   },
-  "version": "1.7.3"
+  "version": "1.8.2"
 }

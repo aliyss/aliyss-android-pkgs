@@ -1,18 +1,18 @@
 {
-  "apkName": "com.raiiware.forcestophelper_13.apk",
+  "apkName": "com.raiiware.forcestophelper_17.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-/9CAMFnv0wFo7vhxMuXskBnsI5yjQ2vHEOx8GqNY4Ek="
+      "hash": "sha256-QDh0nEzXfzHV96e57A3glAhPbgCbirE4PdNnzTURxL0="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-/9CAMFnv0wFo7vhxMuXskBnsI5yjQ2vHEOx8GqNY4Ek="
+      "hash": "sha256-QDh0nEzXfzHV96e57A3glAhPbgCbirE4PdNnzTURxL0="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-/9CAMFnv0wFo7vhxMuXskBnsI5yjQ2vHEOx8GqNY4Ek="
+      "hash": "sha256-QDh0nEzXfzHV96e57A3glAhPbgCbirE4PdNnzTURxL0="
     }
   },
-  "version": "0.12.0"
+  "version": "0.15.0"
 }

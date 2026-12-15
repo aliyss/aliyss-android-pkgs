@@ -1,18 +1,18 @@
 {
-  "apkName": "com.android.keepass_222.apk",
+  "apkName": "com.android.keepass_230.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-zFdeuC/1d4CmcGCtiW2N2kyFdhBH77ilRHgfRzmoy/A="
+      "hash": "sha256-9rluzfozgFs6oPU80hkuk3D5dwe2hd6pAaiOR1lCYK4="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-zFdeuC/1d4CmcGCtiW2N2kyFdhBH77ilRHgfRzmoy/A="
+      "hash": "sha256-9rluzfozgFs6oPU80hkuk3D5dwe2hd6pAaiOR1lCYK4="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-zFdeuC/1d4CmcGCtiW2N2kyFdhBH77ilRHgfRzmoy/A="
+      "hash": "sha256-9rluzfozgFs6oPU80hkuk3D5dwe2hd6pAaiOR1lCYK4="
     }
   },
-  "version": "2.6.9.2"
+  "version": "2.8.1"
 }

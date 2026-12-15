@@ -1,18 +1,18 @@
 {
-  "apkName": "org.sunsetware.phocid_20260610.apk",
+  "apkName": "org.sunsetware.phocid_20261208.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-wnEoIrp74712QVEn2qObVa+jsbrm06KnWWNsEcz2R+8="
+      "hash": "sha256-lRXw4S1D9kHPxN3Vr9aqT7TO+dE35G/hiVq9juuEIXk="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-wnEoIrp74712QVEn2qObVa+jsbrm06KnWWNsEcz2R+8="
+      "hash": "sha256-lRXw4S1D9kHPxN3Vr9aqT7TO+dE35G/hiVq9juuEIXk="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-wnEoIrp74712QVEn2qObVa+jsbrm06KnWWNsEcz2R+8="
+      "hash": "sha256-lRXw4S1D9kHPxN3Vr9aqT7TO+dE35G/hiVq9juuEIXk="
     }
   },
-  "version": "20260610"
+  "version": "20261208"
 }

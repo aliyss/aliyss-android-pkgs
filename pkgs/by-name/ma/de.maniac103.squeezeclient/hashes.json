@@ -1,18 +1,18 @@
 {
-  "apkName": "de.maniac103.squeezeclient_11.apk",
+  "apkName": "de.maniac103.squeezeclient_14.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-wTirhv3IPBlt0UqK3z2hK/cuS2v3b0YQKzwjYvcxvKk="
+      "hash": "sha256-1xTY7ax3IiYsP/u57eR/SitAlehat+vWLs/2rKf5Ce4="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-wTirhv3IPBlt0UqK3z2hK/cuS2v3b0YQKzwjYvcxvKk="
+      "hash": "sha256-1xTY7ax3IiYsP/u57eR/SitAlehat+vWLs/2rKf5Ce4="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-wTirhv3IPBlt0UqK3z2hK/cuS2v3b0YQKzwjYvcxvKk="
+      "hash": "sha256-1xTY7ax3IiYsP/u57eR/SitAlehat+vWLs/2rKf5Ce4="
     }
   },
-  "version": "2.3"
+  "version": "2.6"
 }

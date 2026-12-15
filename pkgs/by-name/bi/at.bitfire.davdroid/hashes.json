@@ -1,18 +1,18 @@
 {
-  "apkName": "at.bitfire.davdroid_405190003.apk",
+  "apkName": "at.bitfire.davdroid_405220004.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-Hv1NYlHSVvlfEg0AxI2sdBkm14kPdnMil2IuloOW0sQ="
+      "hash": "sha256-nXlEe64KbhhP9JwUbkJ+lX+K0xELsTd0pUF62jrzo9E="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Hv1NYlHSVvlfEg0AxI2sdBkm14kPdnMil2IuloOW0sQ="
+      "hash": "sha256-nXlEe64KbhhP9JwUbkJ+lX+K0xELsTd0pUF62jrzo9E="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Hv1NYlHSVvlfEg0AxI2sdBkm14kPdnMil2IuloOW0sQ="
+      "hash": "sha256-nXlEe64KbhhP9JwUbkJ+lX+K0xELsTd0pUF62jrzo9E="
     }
   },
-  "version": "4.5.19-ose"
+  "version": "4.5.22-ose"
 }

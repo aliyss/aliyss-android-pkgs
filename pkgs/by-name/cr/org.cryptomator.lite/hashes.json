@@ -1,18 +1,18 @@
 {
-  "apkName": "org.cryptomator.lite_3030.apk",
+  "apkName": "org.cryptomator.lite_3263.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-1ctsC7QLWoL+TqVolZmqhxu3JcJfDW0b3kQSC2lgc7k="
+      "hash": "sha256-7VtaNCgkhuwbiQPefzaI55znoR2hRUddVq905pY4TFM="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-1ctsC7QLWoL+TqVolZmqhxu3JcJfDW0b3kQSC2lgc7k="
+      "hash": "sha256-7VtaNCgkhuwbiQPefzaI55znoR2hRUddVq905pY4TFM="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-1ctsC7QLWoL+TqVolZmqhxu3JcJfDW0b3kQSC2lgc7k="
+      "hash": "sha256-7VtaNCgkhuwbiQPefzaI55znoR2hRUddVq905pY4TFM="
     }
   },
-  "version": "1.12.3"
+  "version": "3.1.0"
 }

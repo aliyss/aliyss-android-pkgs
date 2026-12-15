@@ -1,18 +1,18 @@
 {
-  "apkName": "com.atharok.barcodescanner_52.apk",
+  "apkName": "com.atharok.barcodescanner_53.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-92wDPEe/LXmqG0CqiGni1lm4LUzkEEjgprHHDEgwnLY="
+      "hash": "sha256-XViFWMd3kRNJqvphZVfdqv2fo/TlW395mBimnPQGbn4="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-92wDPEe/LXmqG0CqiGni1lm4LUzkEEjgprHHDEgwnLY="
+      "hash": "sha256-XViFWMd3kRNJqvphZVfdqv2fo/TlW395mBimnPQGbn4="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-92wDPEe/LXmqG0CqiGni1lm4LUzkEEjgprHHDEgwnLY="
+      "hash": "sha256-XViFWMd3kRNJqvphZVfdqv2fo/TlW395mBimnPQGbn4="
     }
   },
-  "version": "1.26.3"
+  "version": "1.27.0"
 }

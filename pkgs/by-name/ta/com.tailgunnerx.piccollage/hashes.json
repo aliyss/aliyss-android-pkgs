@@ -1,18 +1,18 @@
 {
-  "apkName": "com.tailgunnerx.piccollage_1.apk",
+  "apkName": "com.tailgunnerx.piccollage_4.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-JirNu56Xjx0gvYKXpqvsFMV57LoR1MoymXbqxC65e38="
+      "hash": "sha256-vjrVIbviKNkaWq9lKWcolQLu48/2QDZD6JMdQU8SOaA="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-JirNu56Xjx0gvYKXpqvsFMV57LoR1MoymXbqxC65e38="
+      "hash": "sha256-vjrVIbviKNkaWq9lKWcolQLu48/2QDZD6JMdQU8SOaA="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-JirNu56Xjx0gvYKXpqvsFMV57LoR1MoymXbqxC65e38="
+      "hash": "sha256-vjrVIbviKNkaWq9lKWcolQLu48/2QDZD6JMdQU8SOaA="
     }
   },
-  "version": "1.0"
+  "version": "1.3"
 }

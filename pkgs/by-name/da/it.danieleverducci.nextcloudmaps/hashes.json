@@ -1,18 +1,18 @@
 {
-  "apkName": "it.danieleverducci.nextcloudmaps_9.apk",
+  "apkName": "it.danieleverducci.nextcloudmaps_10.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-abcBLYwCZ7I5C3Tn4gNtdq3bZQ18fU4PapgBFvDFMTk="
+      "hash": "sha256-nK4trvOwD79JMY7I4ZUX0QtIEozcOBiAfuRPABZz8O4="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-abcBLYwCZ7I5C3Tn4gNtdq3bZQ18fU4PapgBFvDFMTk="
+      "hash": "sha256-nK4trvOwD79JMY7I4ZUX0QtIEozcOBiAfuRPABZz8O4="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-abcBLYwCZ7I5C3Tn4gNtdq3bZQ18fU4PapgBFvDFMTk="
+      "hash": "sha256-nK4trvOwD79JMY7I4ZUX0QtIEozcOBiAfuRPABZz8O4="
     }
   },
-  "version": "0.4.0"
+  "version": "0.4.2"
 }

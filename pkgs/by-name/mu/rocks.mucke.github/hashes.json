@@ -1,18 +1,18 @@
 {
-  "apkName": "rocks.mucke.github_12.apk",
+  "apkName": "rocks.mucke.github_163.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-g2uMrCWJYsXlEjenr6cJaeRPsFb5zqXFlQ92pws77cQ="
+      "hash": "sha256-ZuQJxtfVnWIWM6PITVhCLwLCmQYnJWcUwhnL9udhcEU="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-g2uMrCWJYsXlEjenr6cJaeRPsFb5zqXFlQ92pws77cQ="
+      "hash": "sha256-ZuQJxtfVnWIWM6PITVhCLwLCmQYnJWcUwhnL9udhcEU="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-g2uMrCWJYsXlEjenr6cJaeRPsFb5zqXFlQ92pws77cQ="
+      "hash": "sha256-ZuQJxtfVnWIWM6PITVhCLwLCmQYnJWcUwhnL9udhcEU="
     }
   },
-  "version": "1.5.1"
+  "version": "1.7.2"
 }

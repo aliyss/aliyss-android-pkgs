@@ -1,18 +1,18 @@
 {
-  "apkName": "me.echeung.moemoekyun.fdroid_221.apk",
+  "apkName": "me.echeung.moemoekyun.fdroid_222.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-RpAx6VLHQQ8nc4LqBGrvXzYsGD/te6Azpm9pqja3rFw="
+      "hash": "sha256-PFs7/9x3MWv+VbLDxwsgut/cm3xZztpLI4M6m4oN8f0="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-RpAx6VLHQQ8nc4LqBGrvXzYsGD/te6Azpm9pqja3rFw="
+      "hash": "sha256-PFs7/9x3MWv+VbLDxwsgut/cm3xZztpLI4M6m4oN8f0="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-RpAx6VLHQQ8nc4LqBGrvXzYsGD/te6Azpm9pqja3rFw="
+      "hash": "sha256-PFs7/9x3MWv+VbLDxwsgut/cm3xZztpLI4M6m4oN8f0="
     }
   },
-  "version": "7.0.0-beta.10"
+  "version": "7.0.0"
 }

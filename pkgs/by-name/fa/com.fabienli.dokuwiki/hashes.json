@@ -1,18 +1,18 @@
 {
-  "apkName": "com.fabienli.dokuwiki_82.apk",
+  "apkName": "com.fabienli.dokuwiki_86.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-ApZhMcvWlRC43RO8LV68QdbexQmmVTa7xET6fu8Kzww="
+      "hash": "sha256-VkKKeUuNDob2QoOZilaPoWqzEq8Vt0qA3j6HV3LZV+Q="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ApZhMcvWlRC43RO8LV68QdbexQmmVTa7xET6fu8Kzww="
+      "hash": "sha256-VkKKeUuNDob2QoOZilaPoWqzEq8Vt0qA3j6HV3LZV+Q="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ApZhMcvWlRC43RO8LV68QdbexQmmVTa7xET6fu8Kzww="
+      "hash": "sha256-VkKKeUuNDob2QoOZilaPoWqzEq8Vt0qA3j6HV3LZV+Q="
     }
   },
-  "version": "v1.4.0"
+  "version": "v1.7.0"
 }

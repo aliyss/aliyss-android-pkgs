@@ -1,18 +1,18 @@
 {
-  "apkName": "org.birthdayadapter_31304.apk",
+  "apkName": "org.birthdayadapter_40000.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-3lqg/SE83l43AXS2iDOoJdyM5C7G8dgRkJFA4WQffzs="
+      "hash": "sha256-+GhMHvvvQGYQ/M3vhRQ6b6E3PsDayajF5KfczsI7zhc="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-3lqg/SE83l43AXS2iDOoJdyM5C7G8dgRkJFA4WQffzs="
+      "hash": "sha256-+GhMHvvvQGYQ/M3vhRQ6b6E3PsDayajF5KfczsI7zhc="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-3lqg/SE83l43AXS2iDOoJdyM5C7G8dgRkJFA4WQffzs="
+      "hash": "sha256-+GhMHvvvQGYQ/M3vhRQ6b6E3PsDayajF5KfczsI7zhc="
     }
   },
-  "version": "3.13.4"
+  "version": "4.0"
 }

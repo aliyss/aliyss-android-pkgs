@@ -1,18 +1,18 @@
 {
-  "apkName": "net.yukh.xui_100600.apk",
+  "apkName": "net.yukh.xui_1000087.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-pf5McLtb1FTDsC9OzKG/aCXg2nBCnN37LAF9GRQB+gM="
+      "hash": "sha256-GWnfsS9PS7y4oiJo1FlUKvXN2+vSfzx+g/8cDmbDYyw="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-pf5McLtb1FTDsC9OzKG/aCXg2nBCnN37LAF9GRQB+gM="
+      "hash": "sha256-GWnfsS9PS7y4oiJo1FlUKvXN2+vSfzx+g/8cDmbDYyw="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-pf5McLtb1FTDsC9OzKG/aCXg2nBCnN37LAF9GRQB+gM="
+      "hash": "sha256-GWnfsS9PS7y4oiJo1FlUKvXN2+vSfzx+g/8cDmbDYyw="
     }
   },
-  "version": "0.10.6"
+  "version": "26.12.7.87"
 }

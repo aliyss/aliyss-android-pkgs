@@ -1,4 +1,17 @@
 {
-  "version": "",
-  "architectures": {}
+  "architectures": {
+    "aarch64-darwin": {
+      "archStr": "universal",
+      "hash": "sha256-lOhEGyxLSydq/IbS/I48nD1MaCLYRkKIOSWAXZF1MEQ="
+    },
+    "aarch64-linux": {
+      "archStr": "universal",
+      "hash": "sha256-lOhEGyxLSydq/IbS/I48nD1MaCLYRkKIOSWAXZF1MEQ="
+    },
+    "x86_64-linux": {
+      "archStr": "universal",
+      "hash": "sha256-lOhEGyxLSydq/IbS/I48nD1MaCLYRkKIOSWAXZF1MEQ="
+    }
+  },
+  "version": "2026.50.4"
 }

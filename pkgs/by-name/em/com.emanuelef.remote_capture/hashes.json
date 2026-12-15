@@ -1,18 +1,18 @@
 {
-  "apkName": "com.emanuelef.remote_capture_91.apk",
+  "apkName": "com.emanuelef.remote_capture_98.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-9HhVrmkVv68q4omjJ6FDTrQGd3EEX2nKX1Z6+S5ZDRQ="
+      "hash": "sha256-3wnrkwUc3v1GGt3fsv1pZsX/HyenBwl7PKgUfioZm68="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-9HhVrmkVv68q4omjJ6FDTrQGd3EEX2nKX1Z6+S5ZDRQ="
+      "hash": "sha256-3wnrkwUc3v1GGt3fsv1pZsX/HyenBwl7PKgUfioZm68="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-9HhVrmkVv68q4omjJ6FDTrQGd3EEX2nKX1Z6+S5ZDRQ="
+      "hash": "sha256-3wnrkwUc3v1GGt3fsv1pZsX/HyenBwl7PKgUfioZm68="
     }
   },
-  "version": "1.9.1"
+  "version": "2.0.5"
 }

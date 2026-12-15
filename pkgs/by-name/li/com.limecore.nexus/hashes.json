@@ -1,18 +1,18 @@
 {
-  "apkName": "com.limecore.nexus_28.apk",
+  "apkName": "com.limecore.nexus_50.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-Gk/4csCZxvU0iCRwc4hSxqxJeJ0+DHMDrxugj7GRsqo="
+      "hash": "sha256-u7NfHQ2upv59C2S7gmGPftXhUbbrHUd0Neg5o62Cmq4="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Gk/4csCZxvU0iCRwc4hSxqxJeJ0+DHMDrxugj7GRsqo="
+      "hash": "sha256-u7NfHQ2upv59C2S7gmGPftXhUbbrHUd0Neg5o62Cmq4="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Gk/4csCZxvU0iCRwc4hSxqxJeJ0+DHMDrxugj7GRsqo="
+      "hash": "sha256-u7NfHQ2upv59C2S7gmGPftXhUbbrHUd0Neg5o62Cmq4="
     }
   },
-  "version": "1.9.0"
+  "version": "1.23.1"
 }

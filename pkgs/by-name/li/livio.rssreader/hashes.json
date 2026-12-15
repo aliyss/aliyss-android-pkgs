@@ -1,18 +1,18 @@
 {
-  "apkName": "livio.rssreader_120.apk",
+  "apkName": "livio.rssreader_141.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-Se48UOCcFwn2i6BY3ZfMv3RsbgJhSf6sXfX8i0tKxUk="
+      "hash": "sha256-drO7NVUrx5IU3Hzd+UTEXtUcDmq9fXJ+uEEncuvODdg="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Se48UOCcFwn2i6BY3ZfMv3RsbgJhSf6sXfX8i0tKxUk="
+      "hash": "sha256-drO7NVUrx5IU3Hzd+UTEXtUcDmq9fXJ+uEEncuvODdg="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Se48UOCcFwn2i6BY3ZfMv3RsbgJhSf6sXfX8i0tKxUk="
+      "hash": "sha256-drO7NVUrx5IU3Hzd+UTEXtUcDmq9fXJ+uEEncuvODdg="
     }
   },
-  "version": "1.2"
+  "version": "1.4.1"
 }

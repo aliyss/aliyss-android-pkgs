@@ -1,18 +1,18 @@
 {
-  "apkName": "com.roundsalmon4.appverifier_28.apk",
+  "apkName": "com.roundsalmon4.appverifier_35.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-VoOfOVIwJqVciFZ9F/Iiu1RUoQVr9vtaBiMhqN1t0Uc="
+      "hash": "sha256-EmWzkRVApG3wq2iSnxDv7mSM9tkXjVfXGgefwx18m2Q="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-VoOfOVIwJqVciFZ9F/Iiu1RUoQVr9vtaBiMhqN1t0Uc="
+      "hash": "sha256-EmWzkRVApG3wq2iSnxDv7mSM9tkXjVfXGgefwx18m2Q="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-VoOfOVIwJqVciFZ9F/Iiu1RUoQVr9vtaBiMhqN1t0Uc="
+      "hash": "sha256-EmWzkRVApG3wq2iSnxDv7mSM9tkXjVfXGgefwx18m2Q="
     }
   },
-  "version": "0.7.0"
+  "version": "0.9.0"
 }

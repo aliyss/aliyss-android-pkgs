@@ -1,0 +1,16 @@
+{
+  "versions": [
+    {
+      "version": "0.42.0 F-Droid",
+      "versionCode": 69
+    },
+    {
+      "version": "0.41.0 F-Droid",
+      "versionCode": 68
+    },
+    {
+      "version": "0.40.2 F-Droid",
+      "versionCode": 66
+    }
+  ]
+}

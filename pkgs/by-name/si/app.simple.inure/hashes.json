@@ -1,18 +1,18 @@
 {
-  "apkName": "app.simple.inure_10720.apk",
+  "apkName": "app.simple.inure_10733.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-MRlAwHPsSoNbfJc+AaO+EpVjzT69MAwJbxVwiYWWdz4="
+      "hash": "sha256-wsL8Y/7/0NwD2e5BZqNb91wrUDrFEPyIEoPZifkajbo="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-MRlAwHPsSoNbfJc+AaO+EpVjzT69MAwJbxVwiYWWdz4="
+      "hash": "sha256-wsL8Y/7/0NwD2e5BZqNb91wrUDrFEPyIEoPZifkajbo="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-MRlAwHPsSoNbfJc+AaO+EpVjzT69MAwJbxVwiYWWdz4="
+      "hash": "sha256-wsL8Y/7/0NwD2e5BZqNb91wrUDrFEPyIEoPZifkajbo="
     }
   },
-  "version": "build107.2.0"
+  "version": "build107.3.3"
 }

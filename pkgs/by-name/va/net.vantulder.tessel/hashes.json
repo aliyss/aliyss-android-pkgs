@@ -1,18 +1,18 @@
 {
-  "apkName": "net.vantulder.tessel_10023.apk",
+  "apkName": "net.vantulder.tessel_10024.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-1s+xf8Xb7Bbr9WAihCU2E4bOTIb9mv/DRSQo3nuZ16g="
+      "hash": "sha256-cnmdTb+zRAIuyLAsCd0DtsT+w25fC9O2kfJe1poB0Yw="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-1s+xf8Xb7Bbr9WAihCU2E4bOTIb9mv/DRSQo3nuZ16g="
+      "hash": "sha256-cnmdTb+zRAIuyLAsCd0DtsT+w25fC9O2kfJe1poB0Yw="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-1s+xf8Xb7Bbr9WAihCU2E4bOTIb9mv/DRSQo3nuZ16g="
+      "hash": "sha256-cnmdTb+zRAIuyLAsCd0DtsT+w25fC9O2kfJe1poB0Yw="
     }
   },
-  "version": "1.0.23"
+  "version": "1.0.24"
 }

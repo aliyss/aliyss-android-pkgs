@@ -1,18 +1,18 @@
 {
-  "apkName": "com.openapps.fintrack_7.apk",
+  "apkName": "com.openapps.fintrack_14.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-3xHKrhBOXUw3Eeu+giw5ieJgKugPJbTOccbZYlO/60k="
+      "hash": "sha256-3Cn0TVTbW/IdXCQy7eXllK+Fk2EhSMqcBhf2EGGmK1U="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-3xHKrhBOXUw3Eeu+giw5ieJgKugPJbTOccbZYlO/60k="
+      "hash": "sha256-3Cn0TVTbW/IdXCQy7eXllK+Fk2EhSMqcBhf2EGGmK1U="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-3xHKrhBOXUw3Eeu+giw5ieJgKugPJbTOccbZYlO/60k="
+      "hash": "sha256-3Cn0TVTbW/IdXCQy7eXllK+Fk2EhSMqcBhf2EGGmK1U="
     }
   },
-  "version": "1.0.16"
+  "version": "1.0.24"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "com.berkersen.practicesuite_130.apk",
+  "apkName": "com.berkersen.practicesuite_136.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-AwtH9LDXBep/IFDOprz7WY7ufYwmV39IMDMo0YqFkIE="
+      "hash": "sha256-VvblpQnTgMOzDNcpq/Z0YfLVlE26GuNA9X6p5cjSR8M="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-AwtH9LDXBep/IFDOprz7WY7ufYwmV39IMDMo0YqFkIE="
+      "hash": "sha256-VvblpQnTgMOzDNcpq/Z0YfLVlE26GuNA9X6p5cjSR8M="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-AwtH9LDXBep/IFDOprz7WY7ufYwmV39IMDMo0YqFkIE="
+      "hash": "sha256-VvblpQnTgMOzDNcpq/Z0YfLVlE26GuNA9X6p5cjSR8M="
     }
   },
-  "version": "2.1.3"
+  "version": "2.2.0"
 }

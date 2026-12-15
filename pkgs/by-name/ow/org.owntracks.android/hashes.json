@@ -1,18 +1,18 @@
 {
-  "apkName": "org.owntracks.android_420509001.apk",
+  "apkName": "org.owntracks.android_420600069.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-sSykZQi48z5t3ANDO+VgD3/saywwrbgFY2iqLhcSnQ8="
+      "hash": "sha256-Lk4K5pxH0aqEkciSMmIZShio3t1fRw4vcY8IMjWos68="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-sSykZQi48z5t3ANDO+VgD3/saywwrbgFY2iqLhcSnQ8="
+      "hash": "sha256-Lk4K5pxH0aqEkciSMmIZShio3t1fRw4vcY8IMjWos68="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-sSykZQi48z5t3ANDO+VgD3/saywwrbgFY2iqLhcSnQ8="
+      "hash": "sha256-Lk4K5pxH0aqEkciSMmIZShio3t1fRw4vcY8IMjWos68="
     }
   },
-  "version": "2.5.9"
+  "version": "2.6.0"
 }

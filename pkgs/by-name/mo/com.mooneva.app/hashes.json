@@ -1,18 +1,18 @@
 {
-  "apkName": "com.mooneva.app_13.apk",
+  "apkName": "com.mooneva.app_28.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-0IjpsNGreWteSmY7YaqaPG0Up3dsS9Ou6xUJR1BeBYw="
+      "hash": "sha256-9ILfzQeJmyZxMvUNlF2xhfHQMGlQItRBXkw5nnVIK3k="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-0IjpsNGreWteSmY7YaqaPG0Up3dsS9Ou6xUJR1BeBYw="
+      "hash": "sha256-9ILfzQeJmyZxMvUNlF2xhfHQMGlQItRBXkw5nnVIK3k="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-0IjpsNGreWteSmY7YaqaPG0Up3dsS9Ou6xUJR1BeBYw="
+      "hash": "sha256-9ILfzQeJmyZxMvUNlF2xhfHQMGlQItRBXkw5nnVIK3k="
     }
   },
-  "version": "2.0.8"
+  "version": "3.2.0"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "m.co.rh.id.a_medic_log_25.apk",
+  "apkName": "m.co.rh.id.a_medic_log_33.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-9T3ePPHfQocbDgrORiXuFScLudXymLwwm4J0HJObVFo="
+      "hash": "sha256-mruyFgcMz+PQrBG+oHAbmje6U95ZAXvprty0ljqQKL4="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-9T3ePPHfQocbDgrORiXuFScLudXymLwwm4J0HJObVFo="
+      "hash": "sha256-mruyFgcMz+PQrBG+oHAbmje6U95ZAXvprty0ljqQKL4="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-9T3ePPHfQocbDgrORiXuFScLudXymLwwm4J0HJObVFo="
+      "hash": "sha256-mruyFgcMz+PQrBG+oHAbmje6U95ZAXvprty0ljqQKL4="
     }
   },
-  "version": "1.4.1"
+  "version": "2.5.0"
 }

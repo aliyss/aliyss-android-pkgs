@@ -1,18 +1,18 @@
 {
-  "apkName": "org.jellyfin.androidtv_190999.apk",
+  "apkName": "org.jellyfin.androidtv_200299.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-o/aS+1HRxZ5rbesHT92ONLkKpUSiVQ9F5homcFf3Nh8="
+      "hash": "sha256-x+LIT5FqQ9hAOxF9ZM/SidD6wW+oYjPpqgas35CslwE="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-o/aS+1HRxZ5rbesHT92ONLkKpUSiVQ9F5homcFf3Nh8="
+      "hash": "sha256-x+LIT5FqQ9hAOxF9ZM/SidD6wW+oYjPpqgas35CslwE="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-o/aS+1HRxZ5rbesHT92ONLkKpUSiVQ9F5homcFf3Nh8="
+      "hash": "sha256-x+LIT5FqQ9hAOxF9ZM/SidD6wW+oYjPpqgas35CslwE="
     }
   },
-  "version": "0.19.9"
+  "version": "0.20.2"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "org.gateshipone.odyssey_42.apk",
+  "apkName": "org.gateshipone.odyssey_43.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-eDAmxY2EZzyVcxUXyqk75F0wLKLzOv0MpTsKEiIe/Ic="
+      "hash": "sha256-EUxYsT8MIPgWyxRrIaklsra2NLRJEpoqtTyw5FxjA0I="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-eDAmxY2EZzyVcxUXyqk75F0wLKLzOv0MpTsKEiIe/Ic="
+      "hash": "sha256-EUxYsT8MIPgWyxRrIaklsra2NLRJEpoqtTyw5FxjA0I="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-eDAmxY2EZzyVcxUXyqk75F0wLKLzOv0MpTsKEiIe/Ic="
+      "hash": "sha256-EUxYsT8MIPgWyxRrIaklsra2NLRJEpoqtTyw5FxjA0I="
     }
   },
-  "version": "1.4.0"
+  "version": "1.5.0"
 }

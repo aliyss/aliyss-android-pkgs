@@ -1,18 +1,18 @@
 {
-  "apkName": "sh.hnet.comfychair_39.apk",
+  "apkName": "sh.hnet.comfychair_49.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-hOWT5paXHlFuPoIoDBxFD5XQmhsD8jVi9tC50TzsBPA="
+      "hash": "sha256-a2QZne0vUotCuaKOuRpEN2eAA/y76rlX59J3OEbX4j0="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-hOWT5paXHlFuPoIoDBxFD5XQmhsD8jVi9tC50TzsBPA="
+      "hash": "sha256-a2QZne0vUotCuaKOuRpEN2eAA/y76rlX59J3OEbX4j0="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-hOWT5paXHlFuPoIoDBxFD5XQmhsD8jVi9tC50TzsBPA="
+      "hash": "sha256-a2QZne0vUotCuaKOuRpEN2eAA/y76rlX59J3OEbX4j0="
     }
   },
-  "version": "v0.8.12"
+  "version": "v0.10.0"
 }

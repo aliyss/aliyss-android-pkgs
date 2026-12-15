@@ -1,18 +1,18 @@
 {
-  "apkName": "net.yukh.currency_60700.apk",
+  "apkName": "net.yukh.currency_60900.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-mCGrNGgdvQRctRiXymAiiu9dU9isFVPcgo4q5FXLuFE="
+      "hash": "sha256-rFQuw7Nmr/O6OMwU5OqnmtKs/jp/yZ0Ja1hfKJgDJAE="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-mCGrNGgdvQRctRiXymAiiu9dU9isFVPcgo4q5FXLuFE="
+      "hash": "sha256-rFQuw7Nmr/O6OMwU5OqnmtKs/jp/yZ0Ja1hfKJgDJAE="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-mCGrNGgdvQRctRiXymAiiu9dU9isFVPcgo4q5FXLuFE="
+      "hash": "sha256-rFQuw7Nmr/O6OMwU5OqnmtKs/jp/yZ0Ja1hfKJgDJAE="
     }
   },
-  "version": "0.6.7"
+  "version": "0.6.9"
 }

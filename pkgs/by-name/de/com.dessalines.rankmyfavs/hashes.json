@@ -1,18 +1,18 @@
 {
-  "apkName": "com.dessalines.rankmyfavs_44.apk",
+  "apkName": "com.dessalines.rankmyfavs_46.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-5HGDE4J1iz+0kr9Q1R5S+9AP6HfYDQBddN9KCZKEMew="
+      "hash": "sha256-5dKzT9K5mSKpMbvAx1P3BTKes7CeHEpQGu3iksynSa8="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-5HGDE4J1iz+0kr9Q1R5S+9AP6HfYDQBddN9KCZKEMew="
+      "hash": "sha256-5dKzT9K5mSKpMbvAx1P3BTKes7CeHEpQGu3iksynSa8="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-5HGDE4J1iz+0kr9Q1R5S+9AP6HfYDQBddN9KCZKEMew="
+      "hash": "sha256-5dKzT9K5mSKpMbvAx1P3BTKes7CeHEpQGu3iksynSa8="
     }
   },
-  "version": "0.6.21"
+  "version": "0.6.23"
 }

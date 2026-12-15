@@ -1,18 +1,18 @@
 {
-  "apkName": "com.rld.justlisten.android_31.apk",
+  "apkName": "com.rld.justlisten.android_34.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-PLfqHCKYEck39qah2CqgRRhs7etTpPJMEakpc4fXKpA="
+      "hash": "sha256-7hcJX5CGMBYssKq3X59EqZ1o10ZvUQeiuaFifHiU5Jg="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-PLfqHCKYEck39qah2CqgRRhs7etTpPJMEakpc4fXKpA="
+      "hash": "sha256-7hcJX5CGMBYssKq3X59EqZ1o10ZvUQeiuaFifHiU5Jg="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-PLfqHCKYEck39qah2CqgRRhs7etTpPJMEakpc4fXKpA="
+      "hash": "sha256-7hcJX5CGMBYssKq3X59EqZ1o10ZvUQeiuaFifHiU5Jg="
     }
   },
-  "version": "2.0.3"
+  "version": "2.2.1"
 }

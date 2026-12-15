@@ -1,18 +1,18 @@
 {
-  "apkName": "org.olpc_france.sugarizer_18000.apk",
+  "apkName": "org.olpc_france.sugarizer_20004.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-/EPX0zNLj7XTvb2oxtw22EucnSFac+ZhqHHxEWZrxSY="
+      "hash": "sha256-4os+aOcL7b7GsyOZqhbi4mAtccjaOtsuq1hPMYMl6Rs="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-/EPX0zNLj7XTvb2oxtw22EucnSFac+ZhqHHxEWZrxSY="
+      "hash": "sha256-4os+aOcL7b7GsyOZqhbi4mAtccjaOtsuq1hPMYMl6Rs="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-/EPX0zNLj7XTvb2oxtw22EucnSFac+ZhqHHxEWZrxSY="
+      "hash": "sha256-4os+aOcL7b7GsyOZqhbi4mAtccjaOtsuq1hPMYMl6Rs="
     }
   },
-  "version": "1.8.0"
+  "version": "2.0.0"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "com.tk.quicksearch_70.apk",
+  "apkName": "com.tk.quicksearch_113.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-RtcpuBM1/2kzdYGtZxJw/A3A4YrCcpY1r2koH/O+CaE="
+      "hash": "sha256-uIUIFsR+0hW6kzBOkDrkoCGCaNPtDDwzbc2PNmf3JgQ="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-RtcpuBM1/2kzdYGtZxJw/A3A4YrCcpY1r2koH/O+CaE="
+      "hash": "sha256-uIUIFsR+0hW6kzBOkDrkoCGCaNPtDDwzbc2PNmf3JgQ="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-RtcpuBM1/2kzdYGtZxJw/A3A4YrCcpY1r2koH/O+CaE="
+      "hash": "sha256-uIUIFsR+0hW6kzBOkDrkoCGCaNPtDDwzbc2PNmf3JgQ="
     }
   },
-  "version": "4.0"
+  "version": "5.3"
 }

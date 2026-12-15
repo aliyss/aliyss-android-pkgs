@@ -1,18 +1,18 @@
 {
-  "apkName": "com.anisync.android_19.apk",
+  "apkName": "com.anisync.android_24.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-CZXW1Iu7Lr7WyJvrIKHDU6ydhIrtS5YFZDiej0iqXeI="
+      "hash": "sha256-ixSLVyUoPfMkCYh33d3gD+UoULxp514AcVkOLDa2dhQ="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-CZXW1Iu7Lr7WyJvrIKHDU6ydhIrtS5YFZDiej0iqXeI="
+      "hash": "sha256-ixSLVyUoPfMkCYh33d3gD+UoULxp514AcVkOLDa2dhQ="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-CZXW1Iu7Lr7WyJvrIKHDU6ydhIrtS5YFZDiej0iqXeI="
+      "hash": "sha256-ixSLVyUoPfMkCYh33d3gD+UoULxp514AcVkOLDa2dhQ="
     }
   },
-  "version": "3.1.0"
+  "version": "3.5.0"
 }

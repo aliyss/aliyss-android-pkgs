@@ -1,18 +1,18 @@
 {
-  "apkName": "com.github.autodiag2.elm327emu_29.apk",
+  "apkName": "com.github.autodiag2.elm327emu_33.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-igyLnB1U6Fsu77Hmk1LbNu+HEET3YiOmga+XXV0Np2M="
+      "hash": "sha256-ArGxytAuutuz9q4w46hc0tIKRPVzmFnqw/HnOntb1Y0="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-igyLnB1U6Fsu77Hmk1LbNu+HEET3YiOmga+XXV0Np2M="
+      "hash": "sha256-ArGxytAuutuz9q4w46hc0tIKRPVzmFnqw/HnOntb1Y0="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-igyLnB1U6Fsu77Hmk1LbNu+HEET3YiOmga+XXV0Np2M="
+      "hash": "sha256-ArGxytAuutuz9q4w46hc0tIKRPVzmFnqw/HnOntb1Y0="
     }
   },
-  "version": "29"
+  "version": "33"
 }

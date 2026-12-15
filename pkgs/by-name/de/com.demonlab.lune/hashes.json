@@ -1,18 +1,18 @@
 {
-  "apkName": "com.demonlab.lune_9.apk",
+  "apkName": "com.demonlab.lune_15.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-rmZAgvVRNtfps9KVex6Swtp2DqQFvV3Q+OQkyxT8yzY="
+      "hash": "sha256-6UERiyLtbJPfbGKiLTwWSGB04ijkE5Atx5k5QxXoN5k="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-rmZAgvVRNtfps9KVex6Swtp2DqQFvV3Q+OQkyxT8yzY="
+      "hash": "sha256-6UERiyLtbJPfbGKiLTwWSGB04ijkE5Atx5k5QxXoN5k="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-rmZAgvVRNtfps9KVex6Swtp2DqQFvV3Q+OQkyxT8yzY="
+      "hash": "sha256-6UERiyLtbJPfbGKiLTwWSGB04ijkE5Atx5k5QxXoN5k="
     }
   },
-  "version": "1.5.1"
+  "version": "1.5.7"
 }

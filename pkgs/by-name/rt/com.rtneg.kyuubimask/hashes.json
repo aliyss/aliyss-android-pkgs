@@ -1,18 +1,18 @@
 {
-  "apkName": "com.rtneg.kyuubimask_24.apk",
+  "apkName": "com.rtneg.kyuubimask_29.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-MgEXZFIQBgQLkkBLjjak/Dri2pJTVQgVzdoRST0rITs="
+      "hash": "sha256-PdC6TP0iQ4B73TsNiHPjmRFVdXn/ZUlF/qFk3LVsN1E="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-MgEXZFIQBgQLkkBLjjak/Dri2pJTVQgVzdoRST0rITs="
+      "hash": "sha256-PdC6TP0iQ4B73TsNiHPjmRFVdXn/ZUlF/qFk3LVsN1E="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-MgEXZFIQBgQLkkBLjjak/Dri2pJTVQgVzdoRST0rITs="
+      "hash": "sha256-PdC6TP0iQ4B73TsNiHPjmRFVdXn/ZUlF/qFk3LVsN1E="
     }
   },
-  "version": "1.7.12"
+  "version": "1.8.1"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "eu.fliegendewurst.triliumdroid_22.apk",
+  "apkName": "eu.fliegendewurst.triliumdroid_25.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-T801J0nAkDKO57EXrGLnsNIrWdOdeAT2ZoQNxgJuQT0="
+      "hash": "sha256-Y1PaPpLwZjS18mASEjk+tukyZ2sAwv46q7QgSMMCvRI="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-T801J0nAkDKO57EXrGLnsNIrWdOdeAT2ZoQNxgJuQT0="
+      "hash": "sha256-Y1PaPpLwZjS18mASEjk+tukyZ2sAwv46q7QgSMMCvRI="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-T801J0nAkDKO57EXrGLnsNIrWdOdeAT2ZoQNxgJuQT0="
+      "hash": "sha256-Y1PaPpLwZjS18mASEjk+tukyZ2sAwv46q7QgSMMCvRI="
     }
   },
-  "version": "0.103.0-alpha17"
+  "version": "0.108.0-alpha20"
 }

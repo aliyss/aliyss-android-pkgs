@@ -1,18 +1,18 @@
 {
-  "apkName": "de.moekadu.metronomenext_15.apk",
+  "apkName": "de.moekadu.metronomenext_16.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-7SIZ0B5w9cXXWSiCxseabT9sejZfTc1BDPmlqcPZR90="
+      "hash": "sha256-nAUE+bI13sMGG6GQZs/cp7yrZBRyHxA8JfP2WjlnhfU="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-7SIZ0B5w9cXXWSiCxseabT9sejZfTc1BDPmlqcPZR90="
+      "hash": "sha256-nAUE+bI13sMGG6GQZs/cp7yrZBRyHxA8JfP2WjlnhfU="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-7SIZ0B5w9cXXWSiCxseabT9sejZfTc1BDPmlqcPZR90="
+      "hash": "sha256-nAUE+bI13sMGG6GQZs/cp7yrZBRyHxA8JfP2WjlnhfU="
     }
   },
-  "version": "6.1.1"
+  "version": "6.2.0"
 }

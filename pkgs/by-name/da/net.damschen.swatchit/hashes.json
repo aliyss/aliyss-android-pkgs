@@ -1,18 +1,18 @@
 {
-  "apkName": "net.damschen.swatchit_14.apk",
+  "apkName": "net.damschen.swatchit_15.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-anu/FAZA40RyTbAJHRsw97ZpYX/v/KI9luGhg8UIyXY="
+      "hash": "sha256-MPbgf00QJ+2Doj/JSjHG4kvb4zpzwj8H/2o6I11VV/U="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-anu/FAZA40RyTbAJHRsw97ZpYX/v/KI9luGhg8UIyXY="
+      "hash": "sha256-MPbgf00QJ+2Doj/JSjHG4kvb4zpzwj8H/2o6I11VV/U="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-anu/FAZA40RyTbAJHRsw97ZpYX/v/KI9luGhg8UIyXY="
+      "hash": "sha256-MPbgf00QJ+2Doj/JSjHG4kvb4zpzwj8H/2o6I11VV/U="
     }
   },
-  "version": "0.8.1"
+  "version": "0.8.2"
 }

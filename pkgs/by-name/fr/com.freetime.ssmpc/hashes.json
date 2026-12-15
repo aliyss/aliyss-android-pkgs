@@ -1,18 +1,18 @@
 {
-  "apkName": "com.freetime.ssmpc_19.apk",
+  "apkName": "com.freetime.ssmpc_24.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-IDv6885Mc/808RGoQ3/mfdFnF8ZyPnghl56hQuWSs2Y="
+      "hash": "sha256-BBZnmLUvx4221eryjMajxDz1ionNJ8dRr//kxdrY1y8="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-IDv6885Mc/808RGoQ3/mfdFnF8ZyPnghl56hQuWSs2Y="
+      "hash": "sha256-BBZnmLUvx4221eryjMajxDz1ionNJ8dRr//kxdrY1y8="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-IDv6885Mc/808RGoQ3/mfdFnF8ZyPnghl56hQuWSs2Y="
+      "hash": "sha256-BBZnmLUvx4221eryjMajxDz1ionNJ8dRr//kxdrY1y8="
     }
   },
-  "version": "1.5.0"
+  "version": "2.0.2"
 }

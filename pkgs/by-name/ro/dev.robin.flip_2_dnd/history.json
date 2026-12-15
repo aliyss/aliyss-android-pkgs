@@ -1,0 +1,12 @@
+{
+  "versions": [
+    {
+      "version": "12.1.2-free",
+      "versionCode": 1212
+    },
+    {
+      "version": "12.1.1-free",
+      "versionCode": 1211
+    }
+  ]
+}

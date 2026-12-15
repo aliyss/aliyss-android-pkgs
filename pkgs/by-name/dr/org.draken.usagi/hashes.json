@@ -1,18 +1,18 @@
 {
-  "apkName": "org.draken.usagi_18.apk",
+  "apkName": "org.draken.usagi_26.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-rKzMQdv2GSUtEpRoG/GqPgmtlnTcM6Mu4oGq9i89nFo="
+      "hash": "sha256-cXYQuU7+C0wUEGnCKBHasqUDse9zISInTlPEg3etc8E="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-rKzMQdv2GSUtEpRoG/GqPgmtlnTcM6Mu4oGq9i89nFo="
+      "hash": "sha256-cXYQuU7+C0wUEGnCKBHasqUDse9zISInTlPEg3etc8E="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-rKzMQdv2GSUtEpRoG/GqPgmtlnTcM6Mu4oGq9i89nFo="
+      "hash": "sha256-cXYQuU7+C0wUEGnCKBHasqUDse9zISInTlPEg3etc8E="
     }
   },
-  "version": "1.0.0-rc1"
+  "version": "2.0-beta2"
 }

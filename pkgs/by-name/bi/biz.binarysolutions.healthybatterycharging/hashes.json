@@ -1,18 +1,18 @@
 {
-  "apkName": "biz.binarysolutions.healthybatterycharging_24.apk",
+  "apkName": "biz.binarysolutions.healthybatterycharging_25.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-H79RcjJcdWVLC/+hF4lPgG/2G36PsQ0p9RHOWFA7Kmc="
+      "hash": "sha256-ukl7aHYWdSBcgvl9sy4Ov83qb8eSoQsOxCTCwokgl04="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-H79RcjJcdWVLC/+hF4lPgG/2G36PsQ0p9RHOWFA7Kmc="
+      "hash": "sha256-ukl7aHYWdSBcgvl9sy4Ov83qb8eSoQsOxCTCwokgl04="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-H79RcjJcdWVLC/+hF4lPgG/2G36PsQ0p9RHOWFA7Kmc="
+      "hash": "sha256-ukl7aHYWdSBcgvl9sy4Ov83qb8eSoQsOxCTCwokgl04="
     }
   },
-  "version": "2.1.3"
+  "version": "2.2"
 }

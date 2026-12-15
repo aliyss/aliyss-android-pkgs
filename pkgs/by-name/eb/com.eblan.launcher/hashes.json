@@ -1,18 +1,18 @@
 {
-  "apkName": "com.eblan.launcher_90.apk",
+  "apkName": "com.eblan.launcher_118.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-5iofZITCsMz6MJNAbqzWpXC6avQrBKITyBdFMI0jnvA="
+      "hash": "sha256-3P85FHydDq7Ultu6cwf486x0pFRExrcJN024aLw0U/g="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-5iofZITCsMz6MJNAbqzWpXC6avQrBKITyBdFMI0jnvA="
+      "hash": "sha256-3P85FHydDq7Ultu6cwf486x0pFRExrcJN024aLw0U/g="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-5iofZITCsMz6MJNAbqzWpXC6avQrBKITyBdFMI0jnvA="
+      "hash": "sha256-3P85FHydDq7Ultu6cwf486x0pFRExrcJN024aLw0U/g="
     }
   },
-  "version": "0.9.0-alpha"
+  "version": "1.1.8-alpha"
 }

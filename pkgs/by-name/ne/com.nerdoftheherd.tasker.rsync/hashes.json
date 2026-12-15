@@ -1,18 +1,18 @@
 {
-  "apkName": "com.nerdoftheherd.tasker.rsync_541.apk",
+  "apkName": "com.nerdoftheherd.tasker.rsync_589.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-X16wxnN9Yr+i6pndPG7D7GaEzlLhhYhrePAyUOOL3YM="
+      "hash": "sha256-BdcItaqujjcOBVnYE+yAXpgTdFqjUs2W/GMLt8Mpcxk="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-X16wxnN9Yr+i6pndPG7D7GaEzlLhhYhrePAyUOOL3YM="
+      "hash": "sha256-BdcItaqujjcOBVnYE+yAXpgTdFqjUs2W/GMLt8Mpcxk="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-X16wxnN9Yr+i6pndPG7D7GaEzlLhhYhrePAyUOOL3YM="
+      "hash": "sha256-BdcItaqujjcOBVnYE+yAXpgTdFqjUs2W/GMLt8Mpcxk="
     }
   },
-  "version": "0.19"
+  "version": "0.23"
 }

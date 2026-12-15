@@ -1,18 +1,18 @@
 {
-  "apkName": "dev.fabik.bluetoothhid_59.apk",
+  "apkName": "dev.fabik.bluetoothhid_61.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-UFRIrNUnt3NFSAWcff62QHp8Qxj2F+wpDo79d3gO+yY="
+      "hash": "sha256-8MG+ZZwA3YWLJ1Xvd/iPh3IajXWT/NqUoekd0OcZBjo="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-UFRIrNUnt3NFSAWcff62QHp8Qxj2F+wpDo79d3gO+yY="
+      "hash": "sha256-8MG+ZZwA3YWLJ1Xvd/iPh3IajXWT/NqUoekd0OcZBjo="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-UFRIrNUnt3NFSAWcff62QHp8Qxj2F+wpDo79d3gO+yY="
+      "hash": "sha256-8MG+ZZwA3YWLJ1Xvd/iPh3IajXWT/NqUoekd0OcZBjo="
     }
   },
-  "version": "2.3.1"
+  "version": "2.3.3"
 }

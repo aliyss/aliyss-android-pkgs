@@ -1,18 +1,18 @@
 {
-  "apkName": "dev.msbs.cyclauncher_8.apk",
+  "apkName": "dev.msbs.cyclauncher_30.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-9qZOB0n8QmQJgTZSgpSBMFwxNqPJ82WFcyXA/CvjMlE="
+      "hash": "sha256-YnOgodiGKuoKknlHp7BtXf5MsoFA0xpJSRZsy/JY/ls="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-9qZOB0n8QmQJgTZSgpSBMFwxNqPJ82WFcyXA/CvjMlE="
+      "hash": "sha256-YnOgodiGKuoKknlHp7BtXf5MsoFA0xpJSRZsy/JY/ls="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-9qZOB0n8QmQJgTZSgpSBMFwxNqPJ82WFcyXA/CvjMlE="
+      "hash": "sha256-YnOgodiGKuoKknlHp7BtXf5MsoFA0xpJSRZsy/JY/ls="
     }
   },
-  "version": "0.6.2 Alpha"
+  "version": "v1.2.0"
 }

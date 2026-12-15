@@ -1,18 +1,18 @@
 {
-  "apkName": "fr.netstat.locationindicatorwhitelist_2.apk",
+  "apkName": "fr.netstat.locationindicatorwhitelist_3.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-Nzv46C2BqhXH2tWnW0k82xiiluXCsl92BsA0XtcH5sM="
+      "hash": "sha256-Vja9CjUBoykF4BCkiLBoVQ7tl3UWDPWwLUOB3OyW5WA="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Nzv46C2BqhXH2tWnW0k82xiiluXCsl92BsA0XtcH5sM="
+      "hash": "sha256-Vja9CjUBoykF4BCkiLBoVQ7tl3UWDPWwLUOB3OyW5WA="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Nzv46C2BqhXH2tWnW0k82xiiluXCsl92BsA0XtcH5sM="
+      "hash": "sha256-Vja9CjUBoykF4BCkiLBoVQ7tl3UWDPWwLUOB3OyW5WA="
     }
   },
-  "version": "1.1"
+  "version": "2.0"
 }

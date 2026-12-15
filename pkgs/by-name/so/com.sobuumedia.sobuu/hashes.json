@@ -1,18 +1,18 @@
 {
-  "apkName": "com.sobuumedia.sobuu_14.apk",
+  "apkName": "com.sobuumedia.sobuu_19.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-ohTR0n/aib7vAjmitLEFkhqletJG23LYqvlVkXvJzxk="
+      "hash": "sha256-oIg10r6Tiul8W6skTeLiV/G/txvDCQ0M9GYvMMxDiw0="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ohTR0n/aib7vAjmitLEFkhqletJG23LYqvlVkXvJzxk="
+      "hash": "sha256-oIg10r6Tiul8W6skTeLiV/G/txvDCQ0M9GYvMMxDiw0="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ohTR0n/aib7vAjmitLEFkhqletJG23LYqvlVkXvJzxk="
+      "hash": "sha256-oIg10r6Tiul8W6skTeLiV/G/txvDCQ0M9GYvMMxDiw0="
     }
   },
-  "version": "1.4.4"
+  "version": "1.6.0"
 }

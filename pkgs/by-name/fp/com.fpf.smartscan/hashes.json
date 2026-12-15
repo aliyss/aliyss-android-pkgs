@@ -1,18 +1,18 @@
 {
-  "apkName": "com.fpf.smartscan_23.apk",
+  "apkName": "com.fpf.smartscan_26.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-dEao8tS9NK8hUB+onUXYTHC+ZWpIbCMQVb1FNOTVtFk="
+      "hash": "sha256-M80nmKGpqe0qZCIbD+SoBWjNiPUJcmGumfi3ciz/SXA="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-dEao8tS9NK8hUB+onUXYTHC+ZWpIbCMQVb1FNOTVtFk="
+      "hash": "sha256-M80nmKGpqe0qZCIbD+SoBWjNiPUJcmGumfi3ciz/SXA="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-dEao8tS9NK8hUB+onUXYTHC+ZWpIbCMQVb1FNOTVtFk="
+      "hash": "sha256-M80nmKGpqe0qZCIbD+SoBWjNiPUJcmGumfi3ciz/SXA="
     }
   },
-  "version": "1.3.4"
+  "version": "2.0.2"
 }

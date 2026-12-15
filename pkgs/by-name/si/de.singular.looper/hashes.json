@@ -1,18 +1,18 @@
 {
-  "apkName": "de.singular.looper_11.apk",
+  "apkName": "de.singular.looper_16.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-bS4y76Mz/OhK/BHX0WcwMgFZeZKTmTZMMK/Rm/qD70E="
+      "hash": "sha256-8o/ggslGUFVr50CgbrCK62MoA71U6AaHwpKNGfzQ0sU="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-bS4y76Mz/OhK/BHX0WcwMgFZeZKTmTZMMK/Rm/qD70E="
+      "hash": "sha256-8o/ggslGUFVr50CgbrCK62MoA71U6AaHwpKNGfzQ0sU="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-bS4y76Mz/OhK/BHX0WcwMgFZeZKTmTZMMK/Rm/qD70E="
+      "hash": "sha256-8o/ggslGUFVr50CgbrCK62MoA71U6AaHwpKNGfzQ0sU="
     }
   },
-  "version": "0.10"
+  "version": "0.15"
 }

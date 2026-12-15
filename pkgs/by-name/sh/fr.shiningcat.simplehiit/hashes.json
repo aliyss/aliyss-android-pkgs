@@ -1,18 +1,18 @@
 {
-  "apkName": "fr.shiningcat.simplehiit_23100104.apk",
+  "apkName": "fr.shiningcat.simplehiit_26100107.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-ePpNEhxO8vW3JdtxBsK9gp4sMJ4i6bnDV50u0KxRlE8="
+      "hash": "sha256-Vh1HOH6/pKhGxjsTBh6nhaA9GMtqLmj/DCb0a006Lfw="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ePpNEhxO8vW3JdtxBsK9gp4sMJ4i6bnDV50u0KxRlE8="
+      "hash": "sha256-Vh1HOH6/pKhGxjsTBh6nhaA9GMtqLmj/DCb0a006Lfw="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ePpNEhxO8vW3JdtxBsK9gp4sMJ4i6bnDV50u0KxRlE8="
+      "hash": "sha256-Vh1HOH6/pKhGxjsTBh6nhaA9GMtqLmj/DCb0a006Lfw="
     }
   },
-  "version": "1.04"
+  "version": "1.07"
 }

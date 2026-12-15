@@ -1,18 +1,18 @@
 {
-  "apkName": "ephemeralwp.safespace_54.apk",
+  "apkName": "ephemeralwp.safespace_67.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-yuCaVijsLw3ltLGIDW3/qn1AYzNcZo/DQJuYwlRB+wA="
+      "hash": "sha256-vWY0ywYlmm07Ckwasl1YzZetAdLrobcpXLMPPkB2sgs="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-yuCaVijsLw3ltLGIDW3/qn1AYzNcZo/DQJuYwlRB+wA="
+      "hash": "sha256-vWY0ywYlmm07Ckwasl1YzZetAdLrobcpXLMPPkB2sgs="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-yuCaVijsLw3ltLGIDW3/qn1AYzNcZo/DQJuYwlRB+wA="
+      "hash": "sha256-vWY0ywYlmm07Ckwasl1YzZetAdLrobcpXLMPPkB2sgs="
     }
   },
-  "version": "54.0"
+  "version": "67.0"
 }

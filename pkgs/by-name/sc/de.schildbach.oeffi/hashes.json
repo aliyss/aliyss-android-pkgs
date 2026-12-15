@@ -1,18 +1,18 @@
 {
-  "apkName": "de.schildbach.oeffi_140008.apk",
+  "apkName": "de.schildbach.oeffi_140012.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-soHKa1jwq6d6d2HR0LO8FY4h9pVvU0rbjjFov7W/YSw="
+      "hash": "sha256-6oZAZ/JjgkjRtHoOwj+zZgYMEL7BVWxGg6JxKf1xLoc="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-soHKa1jwq6d6d2HR0LO8FY4h9pVvU0rbjjFov7W/YSw="
+      "hash": "sha256-6oZAZ/JjgkjRtHoOwj+zZgYMEL7BVWxGg6JxKf1xLoc="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-soHKa1jwq6d6d2HR0LO8FY4h9pVvU0rbjjFov7W/YSw="
+      "hash": "sha256-6oZAZ/JjgkjRtHoOwj+zZgYMEL7BVWxGg6JxKf1xLoc="
     }
   },
-  "version": "14.0.8"
+  "version": "14.0.12"
 }

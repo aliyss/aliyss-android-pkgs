@@ -1,18 +1,18 @@
 {
-  "apkName": "org.strongswan.android_96.apk",
+  "apkName": "org.strongswan.android_101.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-qpS6FZx00+Zlqb6gpn3djRSgmSdAfI16R+UtT98tcWs="
+      "hash": "sha256-MzKopn4yHtk05K6I9RH1hlLx9fF+40uVSkGFJqL25FI="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-qpS6FZx00+Zlqb6gpn3djRSgmSdAfI16R+UtT98tcWs="
+      "hash": "sha256-MzKopn4yHtk05K6I9RH1hlLx9fF+40uVSkGFJqL25FI="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-qpS6FZx00+Zlqb6gpn3djRSgmSdAfI16R+UtT98tcWs="
+      "hash": "sha256-MzKopn4yHtk05K6I9RH1hlLx9fF+40uVSkGFJqL25FI="
     }
   },
-  "version": "2.6.2"
+  "version": "2.7.0"
 }

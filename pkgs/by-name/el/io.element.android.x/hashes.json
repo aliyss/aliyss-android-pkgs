@@ -1,18 +1,18 @@
 {
-  "apkName": "io.element.android.x_202608004.apk",
+  "apkName": "io.element.android.x_202612004.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-yMUGXrMYLjjCza7MxKxis306DTuNiAzGzJ9wJ1LEvB0="
+      "hash": "sha256-5RCOmmT1dG7tqxGS8kJY2vAs+BLEOYK60Gx2giG6va4="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-yMUGXrMYLjjCza7MxKxis306DTuNiAzGzJ9wJ1LEvB0="
+      "hash": "sha256-5RCOmmT1dG7tqxGS8kJY2vAs+BLEOYK60Gx2giG6va4="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-yMUGXrMYLjjCza7MxKxis306DTuNiAzGzJ9wJ1LEvB0="
+      "hash": "sha256-5RCOmmT1dG7tqxGS8kJY2vAs+BLEOYK60Gx2giG6va4="
     }
   },
-  "version": "26.08.0"
+  "version": "26.12.0"
 }

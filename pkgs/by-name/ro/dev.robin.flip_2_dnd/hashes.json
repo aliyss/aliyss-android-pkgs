@@ -1,18 +1,18 @@
 {
-  "apkName": "dev.robin.flip_2_dnd_1211.apk",
+  "apkName": "dev.robin.flip_2_dnd_1212.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-U75X4y+5jhDDXYUCA5MQ/ZEgUa0qqcYdQkglIlttcSg="
+      "hash": "sha256-Jxhnbwcc/nlP9fbqnmIUMob8dNxQ4oofnArvGn2IBas="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-U75X4y+5jhDDXYUCA5MQ/ZEgUa0qqcYdQkglIlttcSg="
+      "hash": "sha256-Jxhnbwcc/nlP9fbqnmIUMob8dNxQ4oofnArvGn2IBas="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-U75X4y+5jhDDXYUCA5MQ/ZEgUa0qqcYdQkglIlttcSg="
+      "hash": "sha256-Jxhnbwcc/nlP9fbqnmIUMob8dNxQ4oofnArvGn2IBas="
     }
   },
-  "version": "12.1.1-free"
+  "version": "12.1.2-free"
 }

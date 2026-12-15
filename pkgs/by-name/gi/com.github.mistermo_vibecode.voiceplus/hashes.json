@@ -1,18 +1,18 @@
 {
-  "apkName": "com.github.mistermo_vibecode.voiceplus_5408001.apk",
+  "apkName": "com.github.mistermo_vibecode.voiceplus_5408024.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-toXS0eKJ+j0lbTC1zVTUInbS71Mv9lDdkrI+frYZYBc="
+      "hash": "sha256-vPHmEXogeHb6uyGaMQjyhqBTjCUj8S3zHl91X72AojU="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-toXS0eKJ+j0lbTC1zVTUInbS71Mv9lDdkrI+frYZYBc="
+      "hash": "sha256-vPHmEXogeHb6uyGaMQjyhqBTjCUj8S3zHl91X72AojU="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-toXS0eKJ+j0lbTC1zVTUInbS71Mv9lDdkrI+frYZYBc="
+      "hash": "sha256-vPHmEXogeHb6uyGaMQjyhqBTjCUj8S3zHl91X72AojU="
     }
   },
-  "version": "1.24"
+  "version": "1.31"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "com.michaldrabik.showly2_923.apk",
+  "apkName": "com.michaldrabik.showly2_927.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-tWz6FBCz6EdGakA1C2zSxu8ly5faMCSnfT0+3EzkYFs="
+      "hash": "sha256-WxqZfCQ8rJWUaJ2kDZEMGlF39ToFPW3Yy0UlN5LnSk8="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-tWz6FBCz6EdGakA1C2zSxu8ly5faMCSnfT0+3EzkYFs="
+      "hash": "sha256-WxqZfCQ8rJWUaJ2kDZEMGlF39ToFPW3Yy0UlN5LnSk8="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-tWz6FBCz6EdGakA1C2zSxu8ly5faMCSnfT0+3EzkYFs="
+      "hash": "sha256-WxqZfCQ8rJWUaJ2kDZEMGlF39ToFPW3Yy0UlN5LnSk8="
     }
   },
-  "version": "3.58.1"
+  "version": "3.62.0"
 }

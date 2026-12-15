@@ -1,18 +1,18 @@
 {
-  "apkName": "com.etrisad.zenith_12.apk",
+  "apkName": "com.etrisad.zenith_20.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-FIRXd3Zx8TED/K8AkcCiyky6/aEdEJWwlElGI4yqsps="
+      "hash": "sha256-FgwmxE/uDwNdhcwXzvR7IlXCoy3r+/aaWL/IaWJE/ME="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-FIRXd3Zx8TED/K8AkcCiyky6/aEdEJWwlElGI4yqsps="
+      "hash": "sha256-FgwmxE/uDwNdhcwXzvR7IlXCoy3r+/aaWL/IaWJE/ME="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-FIRXd3Zx8TED/K8AkcCiyky6/aEdEJWwlElGI4yqsps="
+      "hash": "sha256-FgwmxE/uDwNdhcwXzvR7IlXCoy3r+/aaWL/IaWJE/ME="
     }
   },
-  "version": "1.5.8"
+  "version": "1.6.6"
 }

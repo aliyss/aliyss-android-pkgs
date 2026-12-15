@@ -1,0 +1,16 @@
+{
+  "versions": [
+    {
+      "version": "20261209-2",
+      "versionCode": 80
+    },
+    {
+      "version": "20261120-2",
+      "versionCode": 78
+    },
+    {
+      "version": "20261007-1",
+      "versionCode": 76
+    }
+  ]
+}

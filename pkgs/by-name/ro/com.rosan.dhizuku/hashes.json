@@ -1,18 +1,18 @@
 {
-  "apkName": "com.rosan.dhizuku_17.apk",
+  "apkName": "com.rosan.dhizuku_21.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-jStppCuK47kuAMN+eR24KV6CUBLFAyPKVO2a9vakwxg="
+      "hash": "sha256-5xlb5iof894m7WGs9EjHq2LJcY2i+cagZSlK0lN8w+s="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-jStppCuK47kuAMN+eR24KV6CUBLFAyPKVO2a9vakwxg="
+      "hash": "sha256-5xlb5iof894m7WGs9EjHq2LJcY2i+cagZSlK0lN8w+s="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-jStppCuK47kuAMN+eR24KV6CUBLFAyPKVO2a9vakwxg="
+      "hash": "sha256-5xlb5iof894m7WGs9EjHq2LJcY2i+cagZSlK0lN8w+s="
     }
   },
-  "version": "2.11.1"
+  "version": "2.13.1"
 }

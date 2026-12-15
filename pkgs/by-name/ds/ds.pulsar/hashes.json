@@ -1,18 +1,18 @@
 {
-  "apkName": "ds.pulsar_7.apk",
+  "apkName": "ds.pulsar_10.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-NSvxBcjMZ3AN+UzgO6YbO3nth0AF92ZuShtO8JIaJjo="
+      "hash": "sha256-ln6UFcNUGT/8Q0SnJHrYn3iaHdWpBkazHMGVZ2l6n3w="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-NSvxBcjMZ3AN+UzgO6YbO3nth0AF92ZuShtO8JIaJjo="
+      "hash": "sha256-ln6UFcNUGT/8Q0SnJHrYn3iaHdWpBkazHMGVZ2l6n3w="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-NSvxBcjMZ3AN+UzgO6YbO3nth0AF92ZuShtO8JIaJjo="
+      "hash": "sha256-ln6UFcNUGT/8Q0SnJHrYn3iaHdWpBkazHMGVZ2l6n3w="
     }
   },
-  "version": "7"
+  "version": "10"
 }
