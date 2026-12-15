@@ -35,6 +35,11 @@ fixtures="$tmp/fixtures"
 mkdir -p "$fakebin" "$fixtures"
 cp "$here"/fake/* "$fakebin/"
 chmod +x "$fakebin"/*
+# The fakes start with `#!/usr/bin/env bash`, which a Nix build sandbox does not
+# have: there the probe `su -c 'id -u'` fails and every walk reports "no working
+# su found". Point them at the bash that runs this test instead.
+interp="${BASH:-$(command -v bash)}"
+sed -i "1s|^#!.*|#!$interp|" "$fakebin"/*
 # The generated root scripts replace PATH with $AS_SYSTEM_PATH, so it has to
 # keep the real PATH *after* the fakes (the fakes are `#!/usr/bin/env bash`).
 export AS_FAKE_DIR="$fixtures"
