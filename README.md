@@ -52,7 +52,8 @@ Beyond the app packages, the flake ships three tools and a module:
 - **`android-install`** — gets a built APK onto a device. Builds the package,
   tries plain `adb install`, and falls back to root `pm install` when the device
   refuses USB installs; also runs on the device itself, with no adb at all. Apps
-  are idempotent: an already-installed app is skipped, not reinstalled.
+  are idempotent: an already-installed app is skipped, not reinstalled, and
+  `--upgrade` reinstalls it only when its pinned version moved.
 - **`android-enforce`** — makes an app *behave* as declared: runtime
   permissions, notification access, app ops and app links, applied with root and
   readable back with `--check`/`--dump`. Everything declared about an app lives
@@ -62,8 +63,8 @@ Beyond the app packages, the flake ships three tools and a module:
   index `android-enforce --recommended` reads, so a curated per-app baseline
   travels with the app instead of living in each consumer.
 - **the home-manager module** (`homeManagerModules.<system>.default`) — declares
-  the apps and their state, installs on every switch and uninstalls what left the
-  set.
+  the apps and their state, installs on every switch, upgrades an app whose pin
+  moved, and uninstalls what left the set.
 
 ## Docs
 

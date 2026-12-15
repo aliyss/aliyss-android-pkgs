@@ -49,7 +49,29 @@ $ nix run .#android-install -- -f . -u com.darkempire78.opencalculator
 (default: the current directory). An app that is **already installed is
 skipped** — no rebuild, no reinstall — so the declared list says what
 should be present rather than "install now"; pass `--reinstall` to
-force an install/update. On the device itself (the phone's `install-app`, or
+force an install/update.
+
+`-U/--upgrade` adds the one case worth the work: an already-installed app is
+reinstalled **only when its pinned version moved**. The pin is the version, so
+this never installs past it; an app whose pin did not change costs one `nix
+eval` (no build, no download) and a pin that cannot be read leaves the app
+alone. What was installed last is recorded in
+`~/.local/state/aliyss-android-pkgs.versions`, so the check needs no device
+query. The declarative module passes this flag, which makes a switch the upgrade
+path:
+
+```console
+$ scripts/install.sh -d --upgrade -f . com.jjewuz.justweather
+updating: com.jjewuz.justweather (2.7 -> 2.8)
+OK: installed
+$ scripts/install.sh -d --upgrade -f . com.jjewuz.justweather
+up to date: com.jjewuz.justweather (2.8)
+```
+
+At the moment the nix flake pins only move when you update the flake input (or
+run `scripts/update.py`) and commit it: the nightly workflow merges new pins into
+this repo, and `nix flake update` in the consuming flake is what pulls them onto
+the phone. On the device itself (the phone's `install-app`, or
 `nix run` inside Termux) the same installer builds with the local nix, stages
 the APK under `$HOME` (the Nix store only
 exists inside the chroot, while `pm` runs as root outside it),
@@ -61,8 +83,9 @@ of hanging. App-ids are accepted dotted or dashed; `-u` accepts either too.
 
 The flake also ships a home-manager module
 (`homeManagerModules.<system>.default`) that installs the declared apps on
-every switch and uninstalls the ones that left the set, so consumers need no
-activation script of their own:
+every switch, upgrades the ones whose pin moved (the installer's `--upgrade`)
+and uninstalls the ones that left the set, so consumers need no activation
+script of their own:
 
 ```nix
 # flake.nix

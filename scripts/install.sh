@@ -23,6 +23,8 @@
 #   scripts/install.sh -s <serial> <pkg-or-path>  pick a device among several
 #   scripts/install.sh -r <pkg-or-path>           force the root `pm` path
 #   scripts/install.sh -d -f <flake> <app-id>     on-device, build from a flake
+#   scripts/install.sh -d -f <flake> -U <app-id>  on-device, install only if the
+#                                                 pin moved since the last one
 #
 # <pkg-or-path> is either an app-id / flake package name (e.g.
 # com.darkempire78.opencalculator or com-darkempire78-opencalculator, built with
@@ -38,6 +40,13 @@ TARGET=""
 TARGETS=()
 # Reinstall even when the app is already present (normally it is skipped).
 REINSTALL=0
+# Install an already-installed app only when its pinned version changed. This is
+# what a home-manager switch passes: the pin is the version, so an upgrade never
+# goes past the pinned release — a pin that did not move means no work.
+UPGRADE=0
+# Last pinned version this installer put on the device, one "<app-id>\t<version>"
+# line per app. Needs no device query and no APK build to read.
+PIN_STATE="$HOME/.local/state/aliyss-android-pkgs.versions"
 SERIAL=""
 # Flake to build package names from (default: the current directory's flake).
 FLAKE="."
@@ -61,6 +70,9 @@ Options:
                            only connected device)
   -u, --uninstall <app-id>   uninstall instead of install
   -r, --root                 only use the root `pm` path (no plain adb attempt)
+  -U, --upgrade              install an already-installed app only when its
+                             pinned version changed since it was installed
+                             (the home-manager switch passes this)
       --reinstall            reinstall an app that is already installed
                              (by default an installed app is skipped)
   -h, --help                 show this help
@@ -109,6 +121,10 @@ parse_args() {
         ;;
       -r | --root)
         ROOT_ONLY=1
+        shift
+        ;;
+      -U | --upgrade)
+        UPGRADE=1
         shift
         ;;
       --reinstall)
@@ -217,6 +233,34 @@ app_installed() { # $1 = app-id
   local out
   out="$("$SU" -c "/system/bin/pm list packages '$1'" 2>/dev/null || true)"
   [[ "$out" == *"package:$1"* ]]
+}
+
+# What a flake package pins, read without building it: `nix eval` only
+# evaluates the package, so no APK is downloaded. Prints "<app-id> <version>",
+# or nothing when the package has neither (the caller then leaves the app
+# alone). The app-id comes from the package because a dashed attr name cannot be
+# reversed into it by text alone.
+pinned_info() { # $1 = flake attr
+  nix eval --raw "$FLAKE#$1" --apply 'p: p.appId + " " + p.version' 2>/dev/null || true
+}
+
+# The pinned version this installer last put on the device for an app.
+installed_pin() { # $1 = app-id
+  [[ -f "$PIN_STATE" ]] || return 0
+  awk -v id="$1" '$1 == id { print $2; exit }' "$PIN_STATE"
+}
+
+record_pin() { # $1 = app-id, $2 = version
+  local tmp
+  [[ -n "$2" ]] || return 0
+  mkdir -p "$(dirname "$PIN_STATE")" || return 0
+  tmp="$PIN_STATE.tmp"
+  {
+    if [[ -f "$PIN_STATE" ]]; then
+      awk -v id="$1" '$1 != id' "$PIN_STATE"
+    fi
+    printf '%s\t%s\n' "$1" "$2"
+  } >"$tmp" && mv "$tmp" "$PIN_STATE"
 }
 if [[ "$SU_OK" == 0 && -x "$KSUD_LINKER" && -f "$KSUD_LIB" ]]; then
   shim="$(ksud_shim)" || shim=""
@@ -463,18 +507,38 @@ main() {
       usage >&2
       exit 2
     fi
-    local target id apk
+    local target id apk pin have info
     for target in "${TARGETS[@]}"; do
       [[ -z "$target" ]] && continue
+      id="" pin="" have="" info=""
       # On the phone the declared list says which apps should be present,
       # not "install right now": an app that is already installed is left
-      # alone — no rebuild, no reinstall. --reinstall forces it (e.g. to move
-      # to a newly pinned version).
+      # alone — no rebuild, no reinstall. --upgrade adds the one case that is
+      # worth the work: the pinned version changed under it. The pin is the
+      # version, so this never moves an app past its pin. --reinstall forces
+      # an install regardless.
       if [[ "$ON_DEVICE" == 1 && "$REINSTALL" == 0 && "$target" != */* ]]; then
         id="$(to_app_id "$target")"
+        if [[ "$UPGRADE" == 1 ]]; then
+          info="$(pinned_info "$(to_attr "$target")")"
+          if [[ -n "$info" ]]; then
+            id="${info%% *}"
+            pin="${info#* }"
+          fi
+        fi
         if app_installed "$id"; then
-          echo "already installed: $id"
-          continue
+          if [[ "$UPGRADE" == 0 ]]; then
+            echo "already installed: $id"
+            continue
+          fi
+          have="$(installed_pin "$id")"
+          # An unknown pin is not a reason to reinstall: leave the app as it is
+          # rather than rebuild it on every switch.
+          if [[ -z "$pin" || "$pin" == "$have" ]]; then
+            echo "up to date: $id (${have:-pin unknown})"
+            continue
+          fi
+          echo "updating: $id (${have:-unknown} -> $pin)"
         fi
       fi
       apk="$(resolve_target "$target")" || exit $?
@@ -483,6 +547,10 @@ main() {
         exit 1
       fi
       install_apk "$apk"
+      if [[ -n "$id" ]]; then
+        [[ -n "$pin" ]] || pin="$(pinned_info "$(to_attr "$target")" | cut -d' ' -f2-)"
+        record_pin "$id" "$pin"
+      fi
     done
   fi
 }

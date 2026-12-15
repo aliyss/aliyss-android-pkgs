@@ -43,10 +43,11 @@
 #
 # On every switch (after linkGeneration):
 #   - declared apps are built from `flakePath` and pm-installed as root through
-#     install.sh -d. An app that is already installed is skipped (no rebuild),
-#     so the declaration says what should be present rather than "install now";
-#     a slow install is bounded so a Google Play Protect block is reported
-#     instead of hanging the switch;
+#     install.sh -d --upgrade. An app that is already installed and whose pin
+#     did not move is skipped (no rebuild); a pin that moved since the last
+#     install is reinstalled, so a switch is also the upgrade path. The pin is
+#     the version, so this never installs past it; a slow install is bounded so
+#     a Google Play Protect block is reported instead of hanging the switch;
 #   - apps that left `apps` are uninstalled (state tracked in
 #     ~/.local/state/aliyss-android-pkgs);
 #   - the declared per-app state is enforced by android-enforce, after the
@@ -320,7 +321,10 @@ in
 
       if [ -n "$curr" ]; then
         log "Installing declared Android apps (aliyss.androidPkgs): ${lib.concatStringsSep ", " appIds}"
-        if ! ${installerBin} -d -f "${cfg.flakePath}" $curr; then
+        # --upgrade: an app already on the phone is reinstalled only when its
+        # pin moved, so the switch carries pin bumps without rebuilding the
+        # whole set every time.
+        if ! ${installerBin} -d --upgrade -f "${cfg.flakePath}" $curr; then
           warn "one or more apps failed to install (Play Protect block? see above) — fix and re-run update-home"
           exit 1
         fi
