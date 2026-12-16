@@ -1,18 +1,18 @@
 {
-  "apkName": "dev.zwander.peertuberedirect_51.apk",
+  "apkName": "dev.zwander.peertuberedirect_52.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-V7u1peIJw2FxlLQ9q9CpqAqpdqfDK0Vq0x7kIGd3TzY="
+      "hash": "sha256-/zQRT9fYj6+hxbaHUf3wp14OK9O0pieLAccL3F3uqAo="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-V7u1peIJw2FxlLQ9q9CpqAqpdqfDK0Vq0x7kIGd3TzY="
+      "hash": "sha256-/zQRT9fYj6+hxbaHUf3wp14OK9O0pieLAccL3F3uqAo="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-V7u1peIJw2FxlLQ9q9CpqAqpdqfDK0Vq0x7kIGd3TzY="
+      "hash": "sha256-/zQRT9fYj6+hxbaHUf3wp14OK9O0pieLAccL3F3uqAo="
     }
   },
-  "version": "1.16.5"
+  "version": "1.16.6"
 }

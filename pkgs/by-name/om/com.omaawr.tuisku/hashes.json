@@ -1,18 +1,18 @@
 {
-  "apkName": "com.omaawr.tuisku_31.apk",
+  "apkName": "com.omaawr.tuisku_32.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-36iV76FSJW+E/yNGIaGLp03y5c5ceCPrG/LVpNbvG4c="
+      "hash": "sha256-3jVFHHAJlMOYH6PUKOFtQ60TZA0PlUAp6MA4RmNkfmY="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-36iV76FSJW+E/yNGIaGLp03y5c5ceCPrG/LVpNbvG4c="
+      "hash": "sha256-3jVFHHAJlMOYH6PUKOFtQ60TZA0PlUAp6MA4RmNkfmY="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-36iV76FSJW+E/yNGIaGLp03y5c5ceCPrG/LVpNbvG4c="
+      "hash": "sha256-3jVFHHAJlMOYH6PUKOFtQ60TZA0PlUAp6MA4RmNkfmY="
     }
   },
-  "version": "1.4.3"
+  "version": "1.4.3-1"
 }
