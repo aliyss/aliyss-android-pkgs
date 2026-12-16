@@ -1,18 +1,18 @@
 {
-  "apkName": "com.wardellbagby.lyricistant_71.apk",
+  "apkName": "com.wardellbagby.lyricistant_73.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-JNX7tgX3KbwvoBXwGUKHWUo+pK0awjTbY3DyNwpVots="
+      "hash": "sha256-WfLSHIPdXUgRopc48vU6mJXUcyOqZ+JuFanu0fG6rm4="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-JNX7tgX3KbwvoBXwGUKHWUo+pK0awjTbY3DyNwpVots="
+      "hash": "sha256-WfLSHIPdXUgRopc48vU6mJXUcyOqZ+JuFanu0fG6rm4="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-JNX7tgX3KbwvoBXwGUKHWUo+pK0awjTbY3DyNwpVots="
+      "hash": "sha256-WfLSHIPdXUgRopc48vU6mJXUcyOqZ+JuFanu0fG6rm4="
     }
   },
-  "version": "3.5.0"
+  "version": "3.5.2"
 }

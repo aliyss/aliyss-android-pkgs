@@ -1,18 +1,18 @@
 {
-  "apkName": "dev.zwander.mastodonredirect_51.apk",
+  "apkName": "dev.zwander.mastodonredirect_52.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-NktSC4WTpdukeH/WYWWkaEnISbsVdEpZdwraZPiiKV4="
+      "hash": "sha256-DrfTNLehbMlCosZw1HOF/POrshyeNoRymOnXAaW81wc="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-NktSC4WTpdukeH/WYWWkaEnISbsVdEpZdwraZPiiKV4="
+      "hash": "sha256-DrfTNLehbMlCosZw1HOF/POrshyeNoRymOnXAaW81wc="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-NktSC4WTpdukeH/WYWWkaEnISbsVdEpZdwraZPiiKV4="
+      "hash": "sha256-DrfTNLehbMlCosZw1HOF/POrshyeNoRymOnXAaW81wc="
     }
   },
-  "version": "1.16.5"
+  "version": "1.16.6"
 }

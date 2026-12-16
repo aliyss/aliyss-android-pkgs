@@ -1,18 +1,18 @@
 {
-  "apkName": "com.fjun.hassalarm_36.apk",
+  "apkName": "com.fjun.hassalarm_41.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-jCCqmERGhDxZ7wlMxRyRbaDKWAgJQRxBx4T0jN/OZJk="
+      "hash": "sha256-FdUvSOg6Q/8qOps+P9FzXyXWj3WpUJSr2MyZXNecXS4="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-jCCqmERGhDxZ7wlMxRyRbaDKWAgJQRxBx4T0jN/OZJk="
+      "hash": "sha256-FdUvSOg6Q/8qOps+P9FzXyXWj3WpUJSr2MyZXNecXS4="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-jCCqmERGhDxZ7wlMxRyRbaDKWAgJQRxBx4T0jN/OZJk="
+      "hash": "sha256-FdUvSOg6Q/8qOps+P9FzXyXWj3WpUJSr2MyZXNecXS4="
     }
   },
-  "version": "1.36"
+  "version": "1.41"
 }

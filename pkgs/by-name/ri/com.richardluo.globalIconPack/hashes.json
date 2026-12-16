@@ -1,18 +1,18 @@
 {
-  "apkName": "com.richardluo.globalIconPack_602.apk",
+  "apkName": "com.richardluo.globalIconPack_603.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-mzQEOxAcJiJTSonJQvDCHrbwAjWsguK1UvZbY4cewHs="
+      "hash": "sha256-eBlUlKpXYSQpwFox2wT/jPgGQ92/gz0O/QAukS8f/wM="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-mzQEOxAcJiJTSonJQvDCHrbwAjWsguK1UvZbY4cewHs="
+      "hash": "sha256-eBlUlKpXYSQpwFox2wT/jPgGQ92/gz0O/QAukS8f/wM="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-mzQEOxAcJiJTSonJQvDCHrbwAjWsguK1UvZbY4cewHs="
+      "hash": "sha256-eBlUlKpXYSQpwFox2wT/jPgGQ92/gz0O/QAukS8f/wM="
     }
   },
-  "version": "0.6.2"
+  "version": "0.6.3"
 }
