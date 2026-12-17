@@ -1,18 +1,18 @@
 {
-  "apkName": "com.dimowner.audiorecorder_951.apk",
+  "apkName": "com.dimowner.audiorecorder_953.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-tAdr+PHGStoQYUrN0ElorpXopPQ0vDdj2PVoDeaXvk4="
+      "hash": "sha256-ROp9EqwQSNMsnIf3nXFEt90s0DH1ylh9MRpPRGOoW8o="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-tAdr+PHGStoQYUrN0ElorpXopPQ0vDdj2PVoDeaXvk4="
+      "hash": "sha256-ROp9EqwQSNMsnIf3nXFEt90s0DH1ylh9MRpPRGOoW8o="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-tAdr+PHGStoQYUrN0ElorpXopPQ0vDdj2PVoDeaXvk4="
+      "hash": "sha256-ROp9EqwQSNMsnIf3nXFEt90s0DH1ylh9MRpPRGOoW8o="
     }
   },
-  "version": "2.5.0"
+  "version": "2.6.0"
 }

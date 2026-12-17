@@ -1,18 +1,18 @@
 {
-  "apkName": "de.mm20.launcher2.release_2026120600.apk",
+  "apkName": "de.mm20.launcher2.release_2026120900.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-Ory1HHC1jE0f4yu4/tgWaj2DjBoNkzwW8+ZaO+TJTHY="
+      "hash": "sha256-TlUlIryTgJTDvgAKhXAP7G9TRlkC3Mhav0VXl3mkXv8="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Ory1HHC1jE0f4yu4/tgWaj2DjBoNkzwW8+ZaO+TJTHY="
+      "hash": "sha256-TlUlIryTgJTDvgAKhXAP7G9TRlkC3Mhav0VXl3mkXv8="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Ory1HHC1jE0f4yu4/tgWaj2DjBoNkzwW8+ZaO+TJTHY="
+      "hash": "sha256-TlUlIryTgJTDvgAKhXAP7G9TRlkC3Mhav0VXl3mkXv8="
     }
   },
-  "version": "1.42.0-fdroid"
+  "version": "1.42.1-fdroid"
 }

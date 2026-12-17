@@ -1,18 +1,18 @@
 {
-  "apkName": "net.canvoki.carburoid_1060500.apk",
+  "apkName": "net.canvoki.carburoid_1060600.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-fb5obd0mWTUmt3Vi97sG3BIASkm9yVvP05miQbYYJ9Q="
+      "hash": "sha256-4QHBCrqysMDqTMC+H/bQMLFFg76pHX0qsPqedlj5IQE="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-fb5obd0mWTUmt3Vi97sG3BIASkm9yVvP05miQbYYJ9Q="
+      "hash": "sha256-4QHBCrqysMDqTMC+H/bQMLFFg76pHX0qsPqedlj5IQE="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-fb5obd0mWTUmt3Vi97sG3BIASkm9yVvP05miQbYYJ9Q="
+      "hash": "sha256-4QHBCrqysMDqTMC+H/bQMLFFg76pHX0qsPqedlj5IQE="
     }
   },
-  "version": "1.6.5"
+  "version": "1.6.6"
 }

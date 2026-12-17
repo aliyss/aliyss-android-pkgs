@@ -1,18 +1,18 @@
 {
-  "apkName": "com.illiouchine.jm_25.apk",
+  "apkName": "com.illiouchine.jm_26.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-o7x0UoQmQ04jqcj6AD5F+JVvpHeJim+vlOb3EzPcT6g="
+      "hash": "sha256-yMjXzxbJWWML2dhFU7BdFGxc3NClTu3frnHSgOvjhYs="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-o7x0UoQmQ04jqcj6AD5F+JVvpHeJim+vlOb3EzPcT6g="
+      "hash": "sha256-yMjXzxbJWWML2dhFU7BdFGxc3NClTu3frnHSgOvjhYs="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-o7x0UoQmQ04jqcj6AD5F+JVvpHeJim+vlOb3EzPcT6g="
+      "hash": "sha256-yMjXzxbJWWML2dhFU7BdFGxc3NClTu3frnHSgOvjhYs="
     }
   },
-  "version": "1.7.0"
+  "version": "1.7.1"
 }

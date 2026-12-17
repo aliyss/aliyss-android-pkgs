@@ -1,18 +1,18 @@
 {
-  "apkName": "eu.faircode.email_2343.apk",
+  "apkName": "eu.faircode.email_2344.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-pW252DRBUzjBGzc9pBk3bIcrBnnPxVOyXJ6ZOM9j9UU="
+      "hash": "sha256-aZZNAnUgfFildwp7bUw+Vj40KfFf2QEv3n4/aC78BHw="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-pW252DRBUzjBGzc9pBk3bIcrBnnPxVOyXJ6ZOM9j9UU="
+      "hash": "sha256-aZZNAnUgfFildwp7bUw+Vj40KfFf2QEv3n4/aC78BHw="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-pW252DRBUzjBGzc9pBk3bIcrBnnPxVOyXJ6ZOM9j9UU="
+      "hash": "sha256-aZZNAnUgfFildwp7bUw+Vj40KfFf2QEv3n4/aC78BHw="
     }
   },
-  "version": "1.2343"
+  "version": "1.2344"
 }

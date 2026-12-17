@@ -1,18 +1,18 @@
 {
-  "apkName": "com.rabbitcompany.passky_10003000.apk",
+  "apkName": "com.rabbitcompany.passky_10005000.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-ebAiOT2nNaxobBxgSfsszbIX4VqK71iTpfVRykfr3xg="
+      "hash": "sha256-C9jur7bC/+SWrw1Asx0AzKy5To6sb3jbgA/WWOMXW4I="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ebAiOT2nNaxobBxgSfsszbIX4VqK71iTpfVRykfr3xg="
+      "hash": "sha256-C9jur7bC/+SWrw1Asx0AzKy5To6sb3jbgA/WWOMXW4I="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ebAiOT2nNaxobBxgSfsszbIX4VqK71iTpfVRykfr3xg="
+      "hash": "sha256-C9jur7bC/+SWrw1Asx0AzKy5To6sb3jbgA/WWOMXW4I="
     }
   },
-  "version": "10.3.0"
+  "version": "10.5.0"
 }

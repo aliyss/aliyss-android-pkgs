@@ -1,18 +1,18 @@
 {
-  "apkName": "com.nicolasbrailo.vlcfreemote_15.apk",
+  "apkName": "com.nicolasbrailo.vlcfreemote_16.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-fe6TImN9Yt5FJVwjIyQ3sNb1i6r6dxwIzUc5XfX8+Ts="
+      "hash": "sha256-0/RIk2h3+vsy6FBF2iVQLmxBkhrhIOnOcqf8rQ3G3oQ="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-fe6TImN9Yt5FJVwjIyQ3sNb1i6r6dxwIzUc5XfX8+Ts="
+      "hash": "sha256-0/RIk2h3+vsy6FBF2iVQLmxBkhrhIOnOcqf8rQ3G3oQ="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-fe6TImN9Yt5FJVwjIyQ3sNb1i6r6dxwIzUc5XfX8+Ts="
+      "hash": "sha256-0/RIk2h3+vsy6FBF2iVQLmxBkhrhIOnOcqf8rQ3G3oQ="
     }
   },
-  "version": "1.15"
+  "version": "1.16"
 }

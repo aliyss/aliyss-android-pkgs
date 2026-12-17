@@ -1,18 +1,18 @@
 {
-  "apkName": "org.ntust.app.tigerduck.fdroid_31.apk",
+  "apkName": "org.ntust.app.tigerduck.fdroid_32.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-3uR4c+n0UlrjpNv4QlvplNtg2B9vdk9xQGdKtwtISQI="
+      "hash": "sha256-6zIJPuh0BGs2WKAm2XnlHYpuOEgSVg3nfqL6HHf1P9k="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-3uR4c+n0UlrjpNv4QlvplNtg2B9vdk9xQGdKtwtISQI="
+      "hash": "sha256-6zIJPuh0BGs2WKAm2XnlHYpuOEgSVg3nfqL6HHf1P9k="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-3uR4c+n0UlrjpNv4QlvplNtg2B9vdk9xQGdKtwtISQI="
+      "hash": "sha256-6zIJPuh0BGs2WKAm2XnlHYpuOEgSVg3nfqL6HHf1P9k="
     }
   },
-  "version": "4.1.0-fdroid"
+  "version": "4.1.1-fdroid"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "com.kapoue.maintask_82.apk",
+  "apkName": "com.kapoue.maintask_83.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-H+FTheAh+yCvbuUAsY1w0V9xaWez8fudRcSmgLISYaY="
+      "hash": "sha256-c44Lr5EPRgncOEJ4/0dCx7swRAiaMG+nYFbIhSwJBag="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-H+FTheAh+yCvbuUAsY1w0V9xaWez8fudRcSmgLISYaY="
+      "hash": "sha256-c44Lr5EPRgncOEJ4/0dCx7swRAiaMG+nYFbIhSwJBag="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-H+FTheAh+yCvbuUAsY1w0V9xaWez8fudRcSmgLISYaY="
+      "hash": "sha256-c44Lr5EPRgncOEJ4/0dCx7swRAiaMG+nYFbIhSwJBag="
     }
   },
-  "version": "4.7.3"
+  "version": "4.7.4"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "com.arslandaim.playtube_19.apk",
+  "apkName": "com.arslandaim.playtube_20.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-kYkq1dvdORv8WlXr3Llkv6Bfe51XE8vWxYgA2qRSA+A="
+      "hash": "sha256-f9RN9pSQx3cqFmsj5IWKbr5kTiwPzlCalzKZFoOl+30="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-kYkq1dvdORv8WlXr3Llkv6Bfe51XE8vWxYgA2qRSA+A="
+      "hash": "sha256-f9RN9pSQx3cqFmsj5IWKbr5kTiwPzlCalzKZFoOl+30="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-kYkq1dvdORv8WlXr3Llkv6Bfe51XE8vWxYgA2qRSA+A="
+      "hash": "sha256-f9RN9pSQx3cqFmsj5IWKbr5kTiwPzlCalzKZFoOl+30="
     }
   },
-  "version": "1.4.4"
+  "version": "1.5.0"
 }

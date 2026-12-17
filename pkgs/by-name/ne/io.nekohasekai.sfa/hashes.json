@@ -1,18 +1,18 @@
 {
-  "apkName": "io.nekohasekai.sfa_754.apk",
+  "apkName": "io.nekohasekai.sfa_756.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-U2SLvV0MrfUhit+PgoPzdjKQyTnFOScrJfrjPnOZ/iY="
+      "hash": "sha256-D+VZuWA7yNSGxALIvGCs4vTxBBjWyZKK9nYrkeZfZUw="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-U2SLvV0MrfUhit+PgoPzdjKQyTnFOScrJfrjPnOZ/iY="
+      "hash": "sha256-D+VZuWA7yNSGxALIvGCs4vTxBBjWyZKK9nYrkeZfZUw="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-U2SLvV0MrfUhit+PgoPzdjKQyTnFOScrJfrjPnOZ/iY="
+      "hash": "sha256-D+VZuWA7yNSGxALIvGCs4vTxBBjWyZKK9nYrkeZfZUw="
     }
   },
-  "version": "1.14.8"
+  "version": "1.14.9"
 }

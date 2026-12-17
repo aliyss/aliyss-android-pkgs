@@ -1,18 +1,18 @@
 {
-  "apkName": "com.klee.volumelockr_22.apk",
+  "apkName": "com.klee.volumelockr_23.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-T9O7JvHwEmqsXgd2XOfAhwW3hgkq3Jfz6eT3PkwfhVE="
+      "hash": "sha256-xo6XvNZerEY8glmPDgNt6tnY2dVfyg2Wnq9co7QOn7k="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-T9O7JvHwEmqsXgd2XOfAhwW3hgkq3Jfz6eT3PkwfhVE="
+      "hash": "sha256-xo6XvNZerEY8glmPDgNt6tnY2dVfyg2Wnq9co7QOn7k="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-T9O7JvHwEmqsXgd2XOfAhwW3hgkq3Jfz6eT3PkwfhVE="
+      "hash": "sha256-xo6XvNZerEY8glmPDgNt6tnY2dVfyg2Wnq9co7QOn7k="
     }
   },
-  "version": "1.9.1"
+  "version": "1.10.0"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "io.github.samolego.canta_225.apk",
+  "apkName": "io.github.samolego.canta_227.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-WmRtNmkFwL4gM6onCwCLPvef2pn7yVmIRFsPQwKDoe0="
+      "hash": "sha256-oRXC4fBp0b9c9FH98F1O6uuma/3zLu2Xdq5OH/SS56s="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-WmRtNmkFwL4gM6onCwCLPvef2pn7yVmIRFsPQwKDoe0="
+      "hash": "sha256-oRXC4fBp0b9c9FH98F1O6uuma/3zLu2Xdq5OH/SS56s="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-WmRtNmkFwL4gM6onCwCLPvef2pn7yVmIRFsPQwKDoe0="
+      "hash": "sha256-oRXC4fBp0b9c9FH98F1O6uuma/3zLu2Xdq5OH/SS56s="
     }
   },
-  "version": "3.2.2"
+  "version": "4.1.0"
 }

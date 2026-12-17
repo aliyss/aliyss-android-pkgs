@@ -1,18 +1,18 @@
 {
-  "apkName": "com.securescreen.app_9.apk",
+  "apkName": "com.securescreen.app_12.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-5CRYxRzsWGZ2Crv1N0ZUd29Df1ZgJlU7MQXofMhsROY="
+      "hash": "sha256-FvqYox1ptUJXu+i8vS5PYEz/LhyqTroTaDe1AXCDdEQ="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-5CRYxRzsWGZ2Crv1N0ZUd29Df1ZgJlU7MQXofMhsROY="
+      "hash": "sha256-FvqYox1ptUJXu+i8vS5PYEz/LhyqTroTaDe1AXCDdEQ="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-5CRYxRzsWGZ2Crv1N0ZUd29Df1ZgJlU7MQXofMhsROY="
+      "hash": "sha256-FvqYox1ptUJXu+i8vS5PYEz/LhyqTroTaDe1AXCDdEQ="
     }
   },
-  "version": "1.3.0"
+  "version": "1.3.2.1"
 }

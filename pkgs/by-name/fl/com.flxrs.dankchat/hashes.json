@@ -1,18 +1,18 @@
 {
-  "apkName": "com.flxrs.dankchat_40053.apk",
+  "apkName": "com.flxrs.dankchat_40054.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-qbfYgJ7icq8k5QfexDiKEDSZH8SmntFsseh6mO4nWFg="
+      "hash": "sha256-EyPzAk6bY2NPj55gzV4ieTtDtEtrl13ucjQh82xzpDw="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-qbfYgJ7icq8k5QfexDiKEDSZH8SmntFsseh6mO4nWFg="
+      "hash": "sha256-EyPzAk6bY2NPj55gzV4ieTtDtEtrl13ucjQh82xzpDw="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-qbfYgJ7icq8k5QfexDiKEDSZH8SmntFsseh6mO4nWFg="
+      "hash": "sha256-EyPzAk6bY2NPj55gzV4ieTtDtEtrl13ucjQh82xzpDw="
     }
   },
-  "version": "4.0.53"
+  "version": "4.0.54"
 }

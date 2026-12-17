@@ -1,18 +1,18 @@
 {
-  "apkName": "com.atharok.btremote_27.apk",
+  "apkName": "com.atharok.btremote_28.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-WAACYrtvy6sZVQHMGNP0ZoWwbw1lq7duFo3fdpuJjmo="
+      "hash": "sha256-adc6uuVTTwm7xNwm4Yq/ZzGSBn33HMccgoctiueAqXc="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-WAACYrtvy6sZVQHMGNP0ZoWwbw1lq7duFo3fdpuJjmo="
+      "hash": "sha256-adc6uuVTTwm7xNwm4Yq/ZzGSBn33HMccgoctiueAqXc="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-WAACYrtvy6sZVQHMGNP0ZoWwbw1lq7duFo3fdpuJjmo="
+      "hash": "sha256-adc6uuVTTwm7xNwm4Yq/ZzGSBn33HMccgoctiueAqXc="
     }
   },
-  "version": "1.13.0"
+  "version": "1.14.0"
 }

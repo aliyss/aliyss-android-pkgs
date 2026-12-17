@@ -1,18 +1,18 @@
 {
-  "apkName": "com.exner.tools.immichuploader_29.apk",
+  "apkName": "com.exner.tools.immichuploader_30.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-sfWbjJlGUBL6lCucJbUQ7m1ojrcJU1gln5SXvryXKrE="
+      "hash": "sha256-sNN5apyRQu73HZcIBrGXXEpMIDb8yALj3SJ7MJBcpD8="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-sfWbjJlGUBL6lCucJbUQ7m1ojrcJU1gln5SXvryXKrE="
+      "hash": "sha256-sNN5apyRQu73HZcIBrGXXEpMIDb8yALj3SJ7MJBcpD8="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-sfWbjJlGUBL6lCucJbUQ7m1ojrcJU1gln5SXvryXKrE="
+      "hash": "sha256-sNN5apyRQu73HZcIBrGXXEpMIDb8yALj3SJ7MJBcpD8="
     }
   },
-  "version": "3.3.1"
+  "version": "3.3.2"
 }

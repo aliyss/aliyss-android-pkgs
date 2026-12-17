@@ -1,18 +1,18 @@
 {
-  "apkName": "ac.stresa.uturn_26.apk",
+  "apkName": "ac.stresa.uturn_27.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-lw74DUC8eX52fA14JfZnikmS+XtbHy8te54C8rMUCL0="
+      "hash": "sha256-IecT6SkV/uV3AffiHtyutCH1dB9nde+cuFFO0Z89Lvo="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-lw74DUC8eX52fA14JfZnikmS+XtbHy8te54C8rMUCL0="
+      "hash": "sha256-IecT6SkV/uV3AffiHtyutCH1dB9nde+cuFFO0Z89Lvo="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-lw74DUC8eX52fA14JfZnikmS+XtbHy8te54C8rMUCL0="
+      "hash": "sha256-IecT6SkV/uV3AffiHtyutCH1dB9nde+cuFFO0Z89Lvo="
     }
   },
-  "version": "1.1.11"
+  "version": "1.2.0"
 }

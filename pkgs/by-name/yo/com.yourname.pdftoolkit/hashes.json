@@ -1,18 +1,18 @@
 {
-  "apkName": "com.yourname.pdftoolkit_227.apk",
+  "apkName": "com.yourname.pdftoolkit_229.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-JN5c0tJODf8rIyshlr+lH/ciR4Ijmw/bCq0LKHKixUU="
+      "hash": "sha256-1KxDVxJOVHAbTbasl7pD3RJRY7IegJyoi5OXimOg7LM="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-JN5c0tJODf8rIyshlr+lH/ciR4Ijmw/bCq0LKHKixUU="
+      "hash": "sha256-1KxDVxJOVHAbTbasl7pD3RJRY7IegJyoi5OXimOg7LM="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-JN5c0tJODf8rIyshlr+lH/ciR4Ijmw/bCq0LKHKixUU="
+      "hash": "sha256-1KxDVxJOVHAbTbasl7pD3RJRY7IegJyoi5OXimOg7LM="
     }
   },
-  "version": "1.3.227"
+  "version": "1.3.229"
 }

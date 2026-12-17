@@ -1,18 +1,18 @@
 {
-  "apkName": "de.markusfisch.android.shadereditor_94.apk",
+  "apkName": "de.markusfisch.android.shadereditor_95.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-s1ckXIRlWsDe5e3fCBWGj1yum7SMM5O+zJlhSnhSShU="
+      "hash": "sha256-hNc1/7PbcfrlLlvsM/nFWM7ZLOfO1e1jYOdsqL9oATo="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-s1ckXIRlWsDe5e3fCBWGj1yum7SMM5O+zJlhSnhSShU="
+      "hash": "sha256-hNc1/7PbcfrlLlvsM/nFWM7ZLOfO1e1jYOdsqL9oATo="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-s1ckXIRlWsDe5e3fCBWGj1yum7SMM5O+zJlhSnhSShU="
+      "hash": "sha256-hNc1/7PbcfrlLlvsM/nFWM7ZLOfO1e1jYOdsqL9oATo="
     }
   },
-  "version": "2.36.3"
+  "version": "2.37.0"
 }

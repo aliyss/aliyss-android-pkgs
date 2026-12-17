@@ -1,18 +1,18 @@
 {
-  "apkName": "com.kompact_43.apk",
+  "apkName": "com.kompact_46.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-irIc72a+iCb3FINmdAl3NM/Y0gHO5Z1K/Y3CH1Nsh34="
+      "hash": "sha256-M/EFPPmFK7hJSEPA0IieXnfCqbPbsXbfIwh0130t04g="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-irIc72a+iCb3FINmdAl3NM/Y0gHO5Z1K/Y3CH1Nsh34="
+      "hash": "sha256-M/EFPPmFK7hJSEPA0IieXnfCqbPbsXbfIwh0130t04g="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-irIc72a+iCb3FINmdAl3NM/Y0gHO5Z1K/Y3CH1Nsh34="
+      "hash": "sha256-M/EFPPmFK7hJSEPA0IieXnfCqbPbsXbfIwh0130t04g="
     }
   },
-  "version": "2.2.1"
+  "version": "2.2.4"
 }

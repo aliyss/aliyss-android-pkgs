@@ -1,18 +1,18 @@
 {
-  "apkName": "dev.leonlatsch.photok_87.apk",
+  "apkName": "dev.leonlatsch.photok_88.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-Aie4m9YcFJtdx8Dk11LrEvvxrzXDcuwTs+fAmslmCKo="
+      "hash": "sha256-5zQrZTdPK9ykF3HGc6Cq1OKtYeF3Nn9BeAyDeXvlGpM="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Aie4m9YcFJtdx8Dk11LrEvvxrzXDcuwTs+fAmslmCKo="
+      "hash": "sha256-5zQrZTdPK9ykF3HGc6Cq1OKtYeF3Nn9BeAyDeXvlGpM="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Aie4m9YcFJtdx8Dk11LrEvvxrzXDcuwTs+fAmslmCKo="
+      "hash": "sha256-5zQrZTdPK9ykF3HGc6Cq1OKtYeF3Nn9BeAyDeXvlGpM="
     }
   },
-  "version": "3.10.1"
+  "version": "3.11.0"
 }

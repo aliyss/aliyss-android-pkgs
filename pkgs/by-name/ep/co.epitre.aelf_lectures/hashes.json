@@ -1,18 +1,18 @@
 {
-  "apkName": "co.epitre.aelf_lectures_90.apk",
+  "apkName": "co.epitre.aelf_lectures_92.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-5ew/pe5/XDopjnvCxwR8cFQ3Dz3IYBusgCTBg9Z9tJY="
+      "hash": "sha256-i6Hp9zRWV66eF0S7BL9DGcdtq2DDUcERNPdr0F813ZY="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-5ew/pe5/XDopjnvCxwR8cFQ3Dz3IYBusgCTBg9Z9tJY="
+      "hash": "sha256-i6Hp9zRWV66eF0S7BL9DGcdtq2DDUcERNPdr0F813ZY="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-5ew/pe5/XDopjnvCxwR8cFQ3Dz3IYBusgCTBg9Z9tJY="
+      "hash": "sha256-i6Hp9zRWV66eF0S7BL9DGcdtq2DDUcERNPdr0F813ZY="
     }
   },
-  "version": "2.11.1"
+  "version": "2.11.3"
 }

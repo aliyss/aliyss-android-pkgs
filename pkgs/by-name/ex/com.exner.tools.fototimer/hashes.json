@@ -1,18 +1,18 @@
 {
-  "apkName": "com.exner.tools.fototimer_19.apk",
+  "apkName": "com.exner.tools.fototimer_20.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-RVytZ/cybFFfl3OlNuX8WzsAw4S7TCLVg7PwZtOTczE="
+      "hash": "sha256-eDwAAMy0mNRGmvhr1/4N1I0BGrjxIk7OF/RSp+er8vU="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-RVytZ/cybFFfl3OlNuX8WzsAw4S7TCLVg7PwZtOTczE="
+      "hash": "sha256-eDwAAMy0mNRGmvhr1/4N1I0BGrjxIk7OF/RSp+er8vU="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-RVytZ/cybFFfl3OlNuX8WzsAw4S7TCLVg7PwZtOTczE="
+      "hash": "sha256-eDwAAMy0mNRGmvhr1/4N1I0BGrjxIk7OF/RSp+er8vU="
     }
   },
-  "version": "1.4.2"
+  "version": "1.4.3"
 }

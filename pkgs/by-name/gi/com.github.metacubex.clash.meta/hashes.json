@@ -1,18 +1,18 @@
 {
-  "apkName": "com.github.metacubex.clash.meta_211036.apk",
+  "apkName": "com.github.metacubex.clash.meta_211037.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-NErkQR4iR1oJIUFoIKZoIrbfYKFfC3/U6tJmk22mBmE="
+      "hash": "sha256-Wqv5f5WCaaYFWXbfMd3yCV/tbAaQr6Y/IjJcdgZ/4eI="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-NErkQR4iR1oJIUFoIKZoIrbfYKFfC3/U6tJmk22mBmE="
+      "hash": "sha256-Wqv5f5WCaaYFWXbfMd3yCV/tbAaQr6Y/IjJcdgZ/4eI="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-NErkQR4iR1oJIUFoIKZoIrbfYKFfC3/U6tJmk22mBmE="
+      "hash": "sha256-Wqv5f5WCaaYFWXbfMd3yCV/tbAaQr6Y/IjJcdgZ/4eI="
     }
   },
-  "version": "2.11.36.Meta"
+  "version": "2.11.37.Meta"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "de.hbch.traewelling_2353.apk",
+  "apkName": "de.hbch.traewelling_2373.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-SJQS83PXdW98lAXBHteoNMK/dx32uhgdRnXYpV69tyw="
+      "hash": "sha256-Mvr1ROcRIDWihUCqIXEROkWJqK5YQdGcqC6W+hRobk0="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-SJQS83PXdW98lAXBHteoNMK/dx32uhgdRnXYpV69tyw="
+      "hash": "sha256-Mvr1ROcRIDWihUCqIXEROkWJqK5YQdGcqC6W+hRobk0="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-SJQS83PXdW98lAXBHteoNMK/dx32uhgdRnXYpV69tyw="
+      "hash": "sha256-Mvr1ROcRIDWihUCqIXEROkWJqK5YQdGcqC6W+hRobk0="
     }
   },
-  "version": "2.29.1"
+  "version": "2.30.1"
 }

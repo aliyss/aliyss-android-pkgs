@@ -1,18 +1,18 @@
 {
-  "apkName": "com.bnyro.clock_25.apk",
+  "apkName": "com.bnyro.clock_26.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-4lQ920swyPJIDrGzcy0K2QQ8arjKhnNrrrLEJwVR+H0="
+      "hash": "sha256-Dwe/79GGwz7iHND0OuP+TzpXtkMIOXnWgUa+JhpK3CM="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-4lQ920swyPJIDrGzcy0K2QQ8arjKhnNrrrLEJwVR+H0="
+      "hash": "sha256-Dwe/79GGwz7iHND0OuP+TzpXtkMIOXnWgUa+JhpK3CM="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-4lQ920swyPJIDrGzcy0K2QQ8arjKhnNrrrLEJwVR+H0="
+      "hash": "sha256-Dwe/79GGwz7iHND0OuP+TzpXtkMIOXnWgUa+JhpK3CM="
     }
   },
-  "version": "12.1"
+  "version": "13.0"
 }

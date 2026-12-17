@@ -1,18 +1,18 @@
 {
-  "apkName": "uk.co.yahoo.p1rpp.secondsclock_88.apk",
+  "apkName": "uk.co.yahoo.p1rpp.secondsclock_90.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-LBBZl/q4YszhrubMZWACOCIg22DIx4sSPRURn7QK8Cg="
+      "hash": "sha256-sLvpGjhl4WoS7s9rgH4lHOF8VuOprBeH9EVJTwBfIV8="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-LBBZl/q4YszhrubMZWACOCIg22DIx4sSPRURn7QK8Cg="
+      "hash": "sha256-sLvpGjhl4WoS7s9rgH4lHOF8VuOprBeH9EVJTwBfIV8="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-LBBZl/q4YszhrubMZWACOCIg22DIx4sSPRURn7QK8Cg="
+      "hash": "sha256-sLvpGjhl4WoS7s9rgH4lHOF8VuOprBeH9EVJTwBfIV8="
     }
   },
-  "version": "2.7.1"
+  "version": "2.9.0"
 }

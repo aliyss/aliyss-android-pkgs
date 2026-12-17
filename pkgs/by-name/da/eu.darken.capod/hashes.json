@@ -1,18 +1,18 @@
 {
-  "apkName": "eu.darken.capod_50700000.apk",
+  "apkName": "eu.darken.capod_50800010.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-4ZiWtOdGQrjeBfkSMUZqFnWNwS0dC6EvjRzRCWhJcac="
+      "hash": "sha256-FP1Pk6H6uOWF7shzlep9uac0JryIqjMUdn9rePaY5Yc="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-4ZiWtOdGQrjeBfkSMUZqFnWNwS0dC6EvjRzRCWhJcac="
+      "hash": "sha256-FP1Pk6H6uOWF7shzlep9uac0JryIqjMUdn9rePaY5Yc="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-4ZiWtOdGQrjeBfkSMUZqFnWNwS0dC6EvjRzRCWhJcac="
+      "hash": "sha256-FP1Pk6H6uOWF7shzlep9uac0JryIqjMUdn9rePaY5Yc="
     }
   },
-  "version": "5.7.0-rc0"
+  "version": "5.8.0-rc1"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "com.aipos.aipospm_20.apk",
+  "apkName": "com.aipos.aipospm_21.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-ppVJwIe4NaiBH5cSx5OKeaoG46xtvw8jQ8a020rpJ5o="
+      "hash": "sha256-xZy0AqKb4/+GbgxHwr51QSO6LKdmQChf79SHxK8OvcA="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ppVJwIe4NaiBH5cSx5OKeaoG46xtvw8jQ8a020rpJ5o="
+      "hash": "sha256-xZy0AqKb4/+GbgxHwr51QSO6LKdmQChf79SHxK8OvcA="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ppVJwIe4NaiBH5cSx5OKeaoG46xtvw8jQ8a020rpJ5o="
+      "hash": "sha256-xZy0AqKb4/+GbgxHwr51QSO6LKdmQChf79SHxK8OvcA="
     }
   },
-  "version": "1.7.0-rc.1"
+  "version": "1.7.0"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "com.health.openscale.sync_21.apk",
+  "apkName": "com.health.openscale.sync_22.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-ieTLb78xdN4sYbJt2FgJo+P3HoLpRpLFKr2nZYGQuXE="
+      "hash": "sha256-sLAdcWfnyMbD/mEOdwzTAnhGXhoy3DZH97FwfkHB8Tk="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ieTLb78xdN4sYbJt2FgJo+P3HoLpRpLFKr2nZYGQuXE="
+      "hash": "sha256-sLAdcWfnyMbD/mEOdwzTAnhGXhoy3DZH97FwfkHB8Tk="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ieTLb78xdN4sYbJt2FgJo+P3HoLpRpLFKr2nZYGQuXE="
+      "hash": "sha256-sLAdcWfnyMbD/mEOdwzTAnhGXhoy3DZH97FwfkHB8Tk="
     }
   },
-  "version": "0.6.4"
+  "version": "0.6.5"
 }

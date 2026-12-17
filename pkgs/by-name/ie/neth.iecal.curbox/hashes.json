@@ -1,18 +1,18 @@
 {
-  "apkName": "neth.iecal.curbox_7.apk",
+  "apkName": "neth.iecal.curbox_8.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-lpH65mxk32FvhVkzJQxgXYnbwVJQL1ztyxtZAxC1GzQ="
+      "hash": "sha256-3Kvd9BYTok5Gg3ibMl66UgrRqSQGT1OTmDnVFUM06nc="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-lpH65mxk32FvhVkzJQxgXYnbwVJQL1ztyxtZAxC1GzQ="
+      "hash": "sha256-3Kvd9BYTok5Gg3ibMl66UgrRqSQGT1OTmDnVFUM06nc="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-lpH65mxk32FvhVkzJQxgXYnbwVJQL1ztyxtZAxC1GzQ="
+      "hash": "sha256-3Kvd9BYTok5Gg3ibMl66UgrRqSQGT1OTmDnVFUM06nc="
     }
   },
-  "version": "7-fdroid"
+  "version": "8-fdroid"
 }

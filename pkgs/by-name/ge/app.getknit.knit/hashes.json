@@ -1,18 +1,18 @@
 {
-  "apkName": "app.getknit.knit_21300900.apk",
+  "apkName": "app.getknit.knit_21400900.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-i4LSrZ7b2Z9S83295ro8CsY+PnlTSnuuoZCRyCVo6o0="
+      "hash": "sha256-pr2noVm6GvHzf2DEn6Cn19IT0704dB7z8HB5W+GTq9k="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-i4LSrZ7b2Z9S83295ro8CsY+PnlTSnuuoZCRyCVo6o0="
+      "hash": "sha256-pr2noVm6GvHzf2DEn6Cn19IT0704dB7z8HB5W+GTq9k="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-i4LSrZ7b2Z9S83295ro8CsY+PnlTSnuuoZCRyCVo6o0="
+      "hash": "sha256-pr2noVm6GvHzf2DEn6Cn19IT0704dB7z8HB5W+GTq9k="
     }
   },
-  "version": "2.13.0"
+  "version": "2.14.0"
 }
