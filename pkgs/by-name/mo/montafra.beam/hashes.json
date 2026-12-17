@@ -1,18 +1,18 @@
 {
-  "apkName": "montafra.beam_41.apk",
+  "apkName": "montafra.beam_42.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-I9kJGyCOVoMlOLwUtycgEIhGDCcTGklhbhxp5GaN7/c="
+      "hash": "sha256-+Iz4dxoamYIpQP2t6XD537WCeycju/9BJOIPVa7A97I="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-I9kJGyCOVoMlOLwUtycgEIhGDCcTGklhbhxp5GaN7/c="
+      "hash": "sha256-+Iz4dxoamYIpQP2t6XD537WCeycju/9BJOIPVa7A97I="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-I9kJGyCOVoMlOLwUtycgEIhGDCcTGklhbhxp5GaN7/c="
+      "hash": "sha256-+Iz4dxoamYIpQP2t6XD537WCeycju/9BJOIPVa7A97I="
     }
   },
-  "version": "2.5"
+  "version": "2.6"
 }

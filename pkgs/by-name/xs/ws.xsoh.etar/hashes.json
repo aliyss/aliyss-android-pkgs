@@ -1,18 +1,18 @@
 {
-  "apkName": "ws.xsoh.etar_58.apk",
+  "apkName": "ws.xsoh.etar_59.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-tfO7kH/Y1qGqJonjTyzxa84L6K5oHPeNAtEKP4Kut3o="
+      "hash": "sha256-r7CGQH7KTZoJN2O2Vj+uLkAyNgXIfBWzG5zfRzoFKj8="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-tfO7kH/Y1qGqJonjTyzxa84L6K5oHPeNAtEKP4Kut3o="
+      "hash": "sha256-r7CGQH7KTZoJN2O2Vj+uLkAyNgXIfBWzG5zfRzoFKj8="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-tfO7kH/Y1qGqJonjTyzxa84L6K5oHPeNAtEKP4Kut3o="
+      "hash": "sha256-r7CGQH7KTZoJN2O2Vj+uLkAyNgXIfBWzG5zfRzoFKj8="
     }
   },
-  "version": "1.0.58"
+  "version": "1.0.59"
 }

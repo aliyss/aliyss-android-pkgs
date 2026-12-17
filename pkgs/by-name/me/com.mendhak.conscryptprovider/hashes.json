@@ -1,18 +1,18 @@
 {
-  "apkName": "com.mendhak.conscryptprovider_3.apk",
+  "apkName": "com.mendhak.conscryptprovider_4.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-CO8ufQvf5KqcY5mtqWtpSs46oy1s+MkP6AMgtTTsUSY="
+      "hash": "sha256-KrJwSxZrB48oEhECJ6MdaOnIB4REtRH2ntSOBJNnrVI="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-CO8ufQvf5KqcY5mtqWtpSs46oy1s+MkP6AMgtTTsUSY="
+      "hash": "sha256-KrJwSxZrB48oEhECJ6MdaOnIB4REtRH2ntSOBJNnrVI="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-CO8ufQvf5KqcY5mtqWtpSs46oy1s+MkP6AMgtTTsUSY="
+      "hash": "sha256-KrJwSxZrB48oEhECJ6MdaOnIB4REtRH2ntSOBJNnrVI="
     }
   },
-  "version": "3"
+  "version": "4"
 }

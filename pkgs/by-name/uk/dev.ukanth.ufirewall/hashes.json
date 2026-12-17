@@ -1,18 +1,18 @@
 {
-  "apkName": "dev.ukanth.ufirewall_20261004.apk",
+  "apkName": "dev.ukanth.ufirewall_20261123.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-YSxftSm4pKGDhmAPB1JGuHdHtfK5dH3DvdyMb1YJrk0="
+      "hash": "sha256-yW2jbu9TRPNol7SnW1HpfbCJ0qloTTARwmVNe3FVyPM="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-YSxftSm4pKGDhmAPB1JGuHdHtfK5dH3DvdyMb1YJrk0="
+      "hash": "sha256-yW2jbu9TRPNol7SnW1HpfbCJ0qloTTARwmVNe3FVyPM="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-YSxftSm4pKGDhmAPB1JGuHdHtfK5dH3DvdyMb1YJrk0="
+      "hash": "sha256-yW2jbu9TRPNol7SnW1HpfbCJ0qloTTARwmVNe3FVyPM="
     }
   },
-  "version": "5.0.0-BETA_1"
+  "version": "5.1.0"
 }

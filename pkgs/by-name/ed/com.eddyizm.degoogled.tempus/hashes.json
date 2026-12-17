@@ -1,18 +1,18 @@
 {
-  "apkName": "com.eddyizm.degoogled.tempus_54.apk",
+  "apkName": "com.eddyizm.degoogled.tempus_55.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-TTdw8vvgN+YpZkGbJUkCj9vYJ8zzCtk4vXxQoJvDbKM="
+      "hash": "sha256-DXAnH73ZVKtPARvaoUNoeq4Nmz6E0yHOIoJiqW0Jkos="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-TTdw8vvgN+YpZkGbJUkCj9vYJ8zzCtk4vXxQoJvDbKM="
+      "hash": "sha256-DXAnH73ZVKtPARvaoUNoeq4Nmz6E0yHOIoJiqW0Jkos="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-TTdw8vvgN+YpZkGbJUkCj9vYJ8zzCtk4vXxQoJvDbKM="
+      "hash": "sha256-DXAnH73ZVKtPARvaoUNoeq4Nmz6E0yHOIoJiqW0Jkos="
     }
   },
-  "version": "4.33.0"
+  "version": "4.34.0"
 }

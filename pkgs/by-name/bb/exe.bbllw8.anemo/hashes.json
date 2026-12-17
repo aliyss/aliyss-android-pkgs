@@ -1,18 +1,18 @@
 {
-  "apkName": "exe.bbllw8.anemo_18.apk",
+  "apkName": "exe.bbllw8.anemo_19.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-+7/05EOpzKET8P15gIkDU4CmqnImuLoHcgnjICUZW7U="
+      "hash": "sha256-0JGUUJ1AdmNCSrm7EkqOsI/kxGxLRv1EeTiZ3NJBiJY="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-+7/05EOpzKET8P15gIkDU4CmqnImuLoHcgnjICUZW7U="
+      "hash": "sha256-0JGUUJ1AdmNCSrm7EkqOsI/kxGxLRv1EeTiZ3NJBiJY="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-+7/05EOpzKET8P15gIkDU4CmqnImuLoHcgnjICUZW7U="
+      "hash": "sha256-0JGUUJ1AdmNCSrm7EkqOsI/kxGxLRv1EeTiZ3NJBiJY="
     }
   },
-  "version": "2.7.1"
+  "version": "2.7.2"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "org.hwyl.sexytopo_105.apk",
+  "apkName": "org.hwyl.sexytopo_106.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-MmSeGs434PH3MZuxiRhbIx6NSIkH3gaBrEaPRrYW6kg="
+      "hash": "sha256-dBBKLjNn7Sm/bO5uBXaiZVyc1Y8WN8qNjySxCFxiQbw="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-MmSeGs434PH3MZuxiRhbIx6NSIkH3gaBrEaPRrYW6kg="
+      "hash": "sha256-dBBKLjNn7Sm/bO5uBXaiZVyc1Y8WN8qNjySxCFxiQbw="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-MmSeGs434PH3MZuxiRhbIx6NSIkH3gaBrEaPRrYW6kg="
+      "hash": "sha256-dBBKLjNn7Sm/bO5uBXaiZVyc1Y8WN8qNjySxCFxiQbw="
     }
   },
-  "version": "1.16.2"
+  "version": "1.16.3"
 }

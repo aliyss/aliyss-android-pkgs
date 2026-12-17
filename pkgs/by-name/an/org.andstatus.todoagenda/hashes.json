@@ -1,18 +1,18 @@
 {
-  "apkName": "org.andstatus.todoagenda_719.apk",
+  "apkName": "org.andstatus.todoagenda_722.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-z3e3BqWaVhE8DtD5KzX5pyDl0HTTmyX0xsVZwxRcZ64="
+      "hash": "sha256-jlW2E+A1t95i9dH7s9m9VNoK6WseAs3z3r1XhtBRK4o="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-z3e3BqWaVhE8DtD5KzX5pyDl0HTTmyX0xsVZwxRcZ64="
+      "hash": "sha256-jlW2E+A1t95i9dH7s9m9VNoK6WseAs3z3r1XhtBRK4o="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-z3e3BqWaVhE8DtD5KzX5pyDl0HTTmyX0xsVZwxRcZ64="
+      "hash": "sha256-jlW2E+A1t95i9dH7s9m9VNoK6WseAs3z3r1XhtBRK4o="
     }
   },
-  "version": "4.14.1"
+  "version": "4.15.2"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "com.wirelessalien.android.moviedb_49.apk",
+  "apkName": "com.wirelessalien.android.moviedb_55.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-c+09wiGzasnMOKSQps1WQO07GTUH0dUp2Rw9HyIB/EI="
+      "hash": "sha256-Vtxh7N8SVCoUW2xold9lESA3eoPDdZxEFXfkrBBjuy4="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-c+09wiGzasnMOKSQps1WQO07GTUH0dUp2Rw9HyIB/EI="
+      "hash": "sha256-Vtxh7N8SVCoUW2xold9lESA3eoPDdZxEFXfkrBBjuy4="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-c+09wiGzasnMOKSQps1WQO07GTUH0dUp2Rw9HyIB/EI="
+      "hash": "sha256-Vtxh7N8SVCoUW2xold9lESA3eoPDdZxEFXfkrBBjuy4="
     }
   },
-  "version": "4.8.1"
+  "version": "4.9"
 }

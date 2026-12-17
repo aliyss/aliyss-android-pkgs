@@ -1,18 +1,18 @@
 {
-  "apkName": "com.bnyro.contacts_35.apk",
+  "apkName": "com.bnyro.contacts_36.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-ih0Y/UlTEB+DBA5v/wEaarBoCCgh2Xxqw+RbHcWFsuY="
+      "hash": "sha256-2mqnkp/K4ltB7Q6TyKovAtRxeFX6tZD00QG2ERVIBfg="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ih0Y/UlTEB+DBA5v/wEaarBoCCgh2Xxqw+RbHcWFsuY="
+      "hash": "sha256-2mqnkp/K4ltB7Q6TyKovAtRxeFX6tZD00QG2ERVIBfg="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ih0Y/UlTEB+DBA5v/wEaarBoCCgh2Xxqw+RbHcWFsuY="
+      "hash": "sha256-2mqnkp/K4ltB7Q6TyKovAtRxeFX6tZD00QG2ERVIBfg="
     }
   },
-  "version": "12.0"
+  "version": "12.1"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "org.ojrandom.paiesque_148.apk",
+  "apkName": "org.ojrandom.paiesque_149.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-hz5Zkcf7F3rRoeQ29aLnwB0hPxb0u6sI0q+xdTARUH0="
+      "hash": "sha256-ZFd8SkZOm16kVYv2cTLlw5B0EtTyIhXiBMCH9GLalrI="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-hz5Zkcf7F3rRoeQ29aLnwB0hPxb0u6sI0q+xdTARUH0="
+      "hash": "sha256-ZFd8SkZOm16kVYv2cTLlw5B0EtTyIhXiBMCH9GLalrI="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-hz5Zkcf7F3rRoeQ29aLnwB0hPxb0u6sI0q+xdTARUH0="
+      "hash": "sha256-ZFd8SkZOm16kVYv2cTLlw5B0EtTyIhXiBMCH9GLalrI="
     }
   },
-  "version": "148"
+  "version": "149"
 }

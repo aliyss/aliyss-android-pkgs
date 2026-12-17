@@ -1,18 +1,18 @@
 {
-  "apkName": "com.acutis.firewall_10014.apk",
+  "apkName": "com.acutis.firewall_10015.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-1Ux46NOTjY2XSNlmOjcFjSMkGIHpIvStyQqSJp9lQUc="
+      "hash": "sha256-0uxQKwINRUJJ+IcN9PfVQ2m59mFxInoRS+mLp7/9RUw="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-1Ux46NOTjY2XSNlmOjcFjSMkGIHpIvStyQqSJp9lQUc="
+      "hash": "sha256-0uxQKwINRUJJ+IcN9PfVQ2m59mFxInoRS+mLp7/9RUw="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-1Ux46NOTjY2XSNlmOjcFjSMkGIHpIvStyQqSJp9lQUc="
+      "hash": "sha256-0uxQKwINRUJJ+IcN9PfVQ2m59mFxInoRS+mLp7/9RUw="
     }
   },
-  "version": "1.0.14"
+  "version": "1.0.15"
 }

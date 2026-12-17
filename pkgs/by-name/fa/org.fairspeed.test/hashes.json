@@ -1,18 +1,18 @@
 {
-  "apkName": "org.fairspeed.test_14.apk",
+  "apkName": "org.fairspeed.test_15.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-Bdc48PgdeE988kdgpV1WIYCG4+QCCYDCYZMmWme7Mm8="
+      "hash": "sha256-JUenGoXhQLQZKO6FxCyomVAgBONiAnxpAGdRiMbKPdQ="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Bdc48PgdeE988kdgpV1WIYCG4+QCCYDCYZMmWme7Mm8="
+      "hash": "sha256-JUenGoXhQLQZKO6FxCyomVAgBONiAnxpAGdRiMbKPdQ="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Bdc48PgdeE988kdgpV1WIYCG4+QCCYDCYZMmWme7Mm8="
+      "hash": "sha256-JUenGoXhQLQZKO6FxCyomVAgBONiAnxpAGdRiMbKPdQ="
     }
   },
-  "version": "1.1.0"
+  "version": "1.1.1"
 }

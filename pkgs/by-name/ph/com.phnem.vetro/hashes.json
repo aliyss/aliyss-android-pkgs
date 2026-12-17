@@ -1,18 +1,18 @@
 {
-  "apkName": "com.phnem.vetro_381.apk",
+  "apkName": "com.phnem.vetro_386.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-BVtR4jfHhAAZIZVlWTh+W/gcXYW931dKfNHGB9JkQVg="
+      "hash": "sha256-lJqLL0N6QZsBfleaf0Bh+6s4yb0/c+lxUUS9jfAegNg="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-BVtR4jfHhAAZIZVlWTh+W/gcXYW931dKfNHGB9JkQVg="
+      "hash": "sha256-lJqLL0N6QZsBfleaf0Bh+6s4yb0/c+lxUUS9jfAegNg="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-BVtR4jfHhAAZIZVlWTh+W/gcXYW931dKfNHGB9JkQVg="
+      "hash": "sha256-lJqLL0N6QZsBfleaf0Bh+6s4yb0/c+lxUUS9jfAegNg="
     }
   },
-  "version": "v3.7.11-Alpha"
+  "version": "v3.8.6-Alpha"
 }

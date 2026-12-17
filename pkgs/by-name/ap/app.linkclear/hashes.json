@@ -1,18 +1,18 @@
 {
-  "apkName": "app.linkclear_10003.apk",
+  "apkName": "app.linkclear_10100.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-72/x8BwoANs6JM4r2xgWwjc1UGwHNNxYOjTnJhk8y/I="
+      "hash": "sha256-nWaUHHQ6ZbtvcnnGszPpPzgS8Hy4fq3/FAc0PlPGwLk="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-72/x8BwoANs6JM4r2xgWwjc1UGwHNNxYOjTnJhk8y/I="
+      "hash": "sha256-nWaUHHQ6ZbtvcnnGszPpPzgS8Hy4fq3/FAc0PlPGwLk="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-72/x8BwoANs6JM4r2xgWwjc1UGwHNNxYOjTnJhk8y/I="
+      "hash": "sha256-nWaUHHQ6ZbtvcnnGszPpPzgS8Hy4fq3/FAc0PlPGwLk="
     }
   },
-  "version": "1.0.3"
+  "version": "1.1.0"
 }

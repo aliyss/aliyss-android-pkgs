@@ -1,18 +1,18 @@
 {
-  "apkName": "com.novadial.phone_42.apk",
+  "apkName": "com.novadial.phone_43.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-DRjS3+1UKKwpGRV6NVkwOVIEpmo+IfCVgf95WGRddRM="
+      "hash": "sha256-r0nbgwigUHfB4q/vioXTSjoOZqhg1SlGnQUTqkE5pO0="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-DRjS3+1UKKwpGRV6NVkwOVIEpmo+IfCVgf95WGRddRM="
+      "hash": "sha256-r0nbgwigUHfB4q/vioXTSjoOZqhg1SlGnQUTqkE5pO0="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-DRjS3+1UKKwpGRV6NVkwOVIEpmo+IfCVgf95WGRddRM="
+      "hash": "sha256-r0nbgwigUHfB4q/vioXTSjoOZqhg1SlGnQUTqkE5pO0="
     }
   },
-  "version": "1.8.1"
+  "version": "1.9.0"
 }

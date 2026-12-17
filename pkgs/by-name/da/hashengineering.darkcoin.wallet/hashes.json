@@ -1,18 +1,18 @@
 {
-  "apkName": "hashengineering.darkcoin.wallet_11090205.apk",
+  "apkName": "hashengineering.darkcoin.wallet_11090301.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-7TmBTHKBjbHFP1+ndGLsk3QTNzE6D92cy/HajijXZwM="
+      "hash": "sha256-xgxeof0nv4yXGiGhqgUUnQqBkKrubhRZj/VPnLRqMPI="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-7TmBTHKBjbHFP1+ndGLsk3QTNzE6D92cy/HajijXZwM="
+      "hash": "sha256-xgxeof0nv4yXGiGhqgUUnQqBkKrubhRZj/VPnLRqMPI="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-7TmBTHKBjbHFP1+ndGLsk3QTNzE6D92cy/HajijXZwM="
+      "hash": "sha256-xgxeof0nv4yXGiGhqgUUnQqBkKrubhRZj/VPnLRqMPI="
     }
   },
-  "version": "11.9.2"
+  "version": "11.9.3"
 }

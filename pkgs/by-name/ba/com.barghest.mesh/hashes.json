@@ -1,18 +1,18 @@
 {
-  "apkName": "com.barghest.mesh_367.apk",
+  "apkName": "com.barghest.mesh_368.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-OEgq5xs7z762aS6dlehcw5vdV81zcBvoF9ZTLzVU7Ck="
+      "hash": "sha256-alkeR7ySJ32/1ggJTJxBoOMaxZ0wUOCjIYW0sm0zWOM="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-OEgq5xs7z762aS6dlehcw5vdV81zcBvoF9ZTLzVU7Ck="
+      "hash": "sha256-alkeR7ySJ32/1ggJTJxBoOMaxZ0wUOCjIYW0sm0zWOM="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-OEgq5xs7z762aS6dlehcw5vdV81zcBvoF9ZTLzVU7Ck="
+      "hash": "sha256-alkeR7ySJ32/1ggJTJxBoOMaxZ0wUOCjIYW0sm0zWOM="
     }
   },
-  "version": "1.0.3-beta"
+  "version": "1.1.0-beta"
 }

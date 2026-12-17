@@ -1,18 +1,18 @@
 {
-  "apkName": "com.appaparilla.manholer_104.apk",
+  "apkName": "com.appaparilla.manholer_112.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-LQcfdl1Rjjl4dymwqlCv2YxGjGM3nGMeTb7WM/QPWiE="
+      "hash": "sha256-JOAUU3vRttdlVwJcWRlnlUWdCQmfwZpwqOVIB69Jzr4="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-LQcfdl1Rjjl4dymwqlCv2YxGjGM3nGMeTb7WM/QPWiE="
+      "hash": "sha256-JOAUU3vRttdlVwJcWRlnlUWdCQmfwZpwqOVIB69Jzr4="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-LQcfdl1Rjjl4dymwqlCv2YxGjGM3nGMeTb7WM/QPWiE="
+      "hash": "sha256-JOAUU3vRttdlVwJcWRlnlUWdCQmfwZpwqOVIB69Jzr4="
     }
   },
-  "version": "2026-12-08-04a7d59de2"
+  "version": "2026-12-09-3b400adf13"
 }

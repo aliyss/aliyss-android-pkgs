@@ -1,18 +1,18 @@
 {
-  "apkName": "dev.kerballone.spamblocker_623.apk",
+  "apkName": "dev.kerballone.spamblocker_624.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-jrDhQL4OoHgFWe4QblYV8+W2dINKUiEuvy0q0QxY67Q="
+      "hash": "sha256-6p8tdw7Q6+yDj+c+pRoGsvxSX04wETPjX2nNyyS8wtY="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-jrDhQL4OoHgFWe4QblYV8+W2dINKUiEuvy0q0QxY67Q="
+      "hash": "sha256-6p8tdw7Q6+yDj+c+pRoGsvxSX04wETPjX2nNyyS8wtY="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-jrDhQL4OoHgFWe4QblYV8+W2dINKUiEuvy0q0QxY67Q="
+      "hash": "sha256-6p8tdw7Q6+yDj+c+pRoGsvxSX04wETPjX2nNyyS8wtY="
     }
   },
-  "version": "6.2.3"
+  "version": "6.2.4"
 }

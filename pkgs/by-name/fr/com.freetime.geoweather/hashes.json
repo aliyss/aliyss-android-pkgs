@@ -1,18 +1,18 @@
 {
-  "apkName": "com.freetime.geoweather_96.apk",
+  "apkName": "com.freetime.geoweather_97.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-3Nw1fbK3fh1R7vg4YqOvspxbbwRjcCkugNig0IHkraE="
+      "hash": "sha256-icSgJ8Rkbk8/qoIyDLGyzcM4A+mT1BnWHwWEvt84Bt8="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-3Nw1fbK3fh1R7vg4YqOvspxbbwRjcCkugNig0IHkraE="
+      "hash": "sha256-icSgJ8Rkbk8/qoIyDLGyzcM4A+mT1BnWHwWEvt84Bt8="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-3Nw1fbK3fh1R7vg4YqOvspxbbwRjcCkugNig0IHkraE="
+      "hash": "sha256-icSgJ8Rkbk8/qoIyDLGyzcM4A+mT1BnWHwWEvt84Bt8="
     }
   },
-  "version": "4.7.7"
+  "version": "4.7.8"
 }
