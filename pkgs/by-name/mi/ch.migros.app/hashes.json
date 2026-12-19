@@ -2,16 +2,16 @@
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-8Q4tCdQ7akInUg6KOOjftbpKO+e+CSdGNjreJKU+ATw="
+      "hash": "sha256-kkJvLiP1NTjPyrLqA2j6COQNGQJPXL8UpOyTf63b1PE="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-8Q4tCdQ7akInUg6KOOjftbpKO+e+CSdGNjreJKU+ATw="
+      "hash": "sha256-kkJvLiP1NTjPyrLqA2j6COQNGQJPXL8UpOyTf63b1PE="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-8Q4tCdQ7akInUg6KOOjftbpKO+e+CSdGNjreJKU+ATw="
+      "hash": "sha256-kkJvLiP1NTjPyrLqA2j6COQNGQJPXL8UpOyTf63b1PE="
     }
   },
-  "version": "2026.49.1"
+  "version": "2026.50.1"
 }
