@@ -1,18 +1,18 @@
 {
-  "apkName": "dev.robin.privacify_28.apk",
+  "apkName": "dev.robin.privacify_29.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-J0QKbpLe/yQ24KdWZSHhaecP0q+AOdU8ylJ8uEWO/eo="
+      "hash": "sha256-X4B+G13hZthMfVA9kehGuebxAY2JU3cWMpUglOl0stg="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-J0QKbpLe/yQ24KdWZSHhaecP0q+AOdU8ylJ8uEWO/eo="
+      "hash": "sha256-X4B+G13hZthMfVA9kehGuebxAY2JU3cWMpUglOl0stg="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-J0QKbpLe/yQ24KdWZSHhaecP0q+AOdU8ylJ8uEWO/eo="
+      "hash": "sha256-X4B+G13hZthMfVA9kehGuebxAY2JU3cWMpUglOl0stg="
     }
   },
-  "version": "2.8"
+  "version": "2.9"
 }
