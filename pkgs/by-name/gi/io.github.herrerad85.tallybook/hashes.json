@@ -1,18 +1,18 @@
 {
-  "apkName": "io.github.herrerad85.tallybook_99.apk",
+  "apkName": "io.github.herrerad85.tallybook_100.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-7/pfKFIkwmBGwZAoxTkv7ueGsG+T1Z4HfQGOLpGEJbc="
+      "hash": "sha256-bmCgbAsrd5jq/XoT7XJ5HEOoI+e0049sE6Suc8xEcks="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-7/pfKFIkwmBGwZAoxTkv7ueGsG+T1Z4HfQGOLpGEJbc="
+      "hash": "sha256-bmCgbAsrd5jq/XoT7XJ5HEOoI+e0049sE6Suc8xEcks="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-7/pfKFIkwmBGwZAoxTkv7ueGsG+T1Z4HfQGOLpGEJbc="
+      "hash": "sha256-bmCgbAsrd5jq/XoT7XJ5HEOoI+e0049sE6Suc8xEcks="
     }
   },
-  "version": "1.21.0"
+  "version": "1.22.0"
 }

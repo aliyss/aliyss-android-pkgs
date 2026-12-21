@@ -1,18 +1,18 @@
 {
-  "apkName": "dev.halim.shelfdroid_27.apk",
+  "apkName": "dev.halim.shelfdroid_28.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-8Zsskz+dVYLUgWzzBKqfyDjGTf8k+hyN8miEa576noo="
+      "hash": "sha256-9BBhHcnQ7XncG/7Uo+75PGd9US+w7Badpk51TXtZOw0="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-8Zsskz+dVYLUgWzzBKqfyDjGTf8k+hyN8miEa576noo="
+      "hash": "sha256-9BBhHcnQ7XncG/7Uo+75PGd9US+w7Badpk51TXtZOw0="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-8Zsskz+dVYLUgWzzBKqfyDjGTf8k+hyN8miEa576noo="
+      "hash": "sha256-9BBhHcnQ7XncG/7Uo+75PGd9US+w7Badpk51TXtZOw0="
     }
   },
-  "version": "0.6.3"
+  "version": "0.6.4"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "dev.acamol.qbit_21.apk",
+  "apkName": "dev.acamol.qbit_22.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-+rsoZhiUrtmvBQ/maxSEaIbVvyItD+lkRRiP4H8bPlE="
+      "hash": "sha256-RLAQ7MG1gHlp/oltwaWABv/NbxVA57B/BF+z5CVhEpM="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-+rsoZhiUrtmvBQ/maxSEaIbVvyItD+lkRRiP4H8bPlE="
+      "hash": "sha256-RLAQ7MG1gHlp/oltwaWABv/NbxVA57B/BF+z5CVhEpM="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-+rsoZhiUrtmvBQ/maxSEaIbVvyItD+lkRRiP4H8bPlE="
+      "hash": "sha256-RLAQ7MG1gHlp/oltwaWABv/NbxVA57B/BF+z5CVhEpM="
     }
   },
-  "version": "2.0.0"
+  "version": "2.1.0"
 }

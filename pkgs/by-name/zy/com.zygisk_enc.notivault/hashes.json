@@ -1,18 +1,18 @@
 {
-  "apkName": "com.zygisk_enc.notivault_5.apk",
+  "apkName": "com.zygisk_enc.notivault_6.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-s04urYRNavm7MW9h9pZTCy+DL8FViuTXOnP3UpZelDg="
+      "hash": "sha256-jhboCJf9TDtQM/Am1G6bMqNDIpm7zyE4d+sC7g9hhG4="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-s04urYRNavm7MW9h9pZTCy+DL8FViuTXOnP3UpZelDg="
+      "hash": "sha256-jhboCJf9TDtQM/Am1G6bMqNDIpm7zyE4d+sC7g9hhG4="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-s04urYRNavm7MW9h9pZTCy+DL8FViuTXOnP3UpZelDg="
+      "hash": "sha256-jhboCJf9TDtQM/Am1G6bMqNDIpm7zyE4d+sC7g9hhG4="
     }
   },
-  "version": "3.0.0"
+  "version": "3.1.1"
 }

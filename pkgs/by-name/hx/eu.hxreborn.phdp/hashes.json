@@ -1,18 +1,18 @@
 {
-  "apkName": "eu.hxreborn.phdp_211000.apk",
+  "apkName": "eu.hxreborn.phdp_212001.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-7IJ/CSpSOcukB9aBez5A8I9iOlu1mvRSXfaGClwhgpE="
+      "hash": "sha256-6KusY1ZOBQ2LTyOw7NWoDcnFLWQ9rE5WPuC1jGguYyA="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-7IJ/CSpSOcukB9aBez5A8I9iOlu1mvRSXfaGClwhgpE="
+      "hash": "sha256-6KusY1ZOBQ2LTyOw7NWoDcnFLWQ9rE5WPuC1jGguYyA="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-7IJ/CSpSOcukB9aBez5A8I9iOlu1mvRSXfaGClwhgpE="
+      "hash": "sha256-6KusY1ZOBQ2LTyOw7NWoDcnFLWQ9rE5WPuC1jGguYyA="
     }
   },
-  "version": "2.11.0"
+  "version": "2.12.1"
 }

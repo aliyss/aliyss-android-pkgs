@@ -1,18 +1,18 @@
 {
-  "apkName": "com.wmstein.transektcount_516.apk",
+  "apkName": "com.wmstein.transektcount_517.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-CzPLs3khpz3LmQZsRYJEaRsx1bOqDeSuVjRxPjddYlY="
+      "hash": "sha256-6McMraNh4lUsy+LYQTRWL2MPMVPtwhkEWa+rPB/GI5E="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-CzPLs3khpz3LmQZsRYJEaRsx1bOqDeSuVjRxPjddYlY="
+      "hash": "sha256-6McMraNh4lUsy+LYQTRWL2MPMVPtwhkEWa+rPB/GI5E="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-CzPLs3khpz3LmQZsRYJEaRsx1bOqDeSuVjRxPjddYlY="
+      "hash": "sha256-6McMraNh4lUsy+LYQTRWL2MPMVPtwhkEWa+rPB/GI5E="
     }
   },
-  "version": "5.1.6"
+  "version": "5.1.7"
 }

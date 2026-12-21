@@ -1,18 +1,18 @@
 {
-  "apkName": "com.nextcloud.talk2_250020090.apk",
+  "apkName": "com.nextcloud.talk2_250020190.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-ZftuijOWA6LaQ6LQtsdWoN0ioxkjSYgarEWP8vkm21Y="
+      "hash": "sha256-TYIuvCfanMV+N1eSZNFSKVOls1JqDk9DUcq/IRazM50="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ZftuijOWA6LaQ6LQtsdWoN0ioxkjSYgarEWP8vkm21Y="
+      "hash": "sha256-TYIuvCfanMV+N1eSZNFSKVOls1JqDk9DUcq/IRazM50="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ZftuijOWA6LaQ6LQtsdWoN0ioxkjSYgarEWP8vkm21Y="
+      "hash": "sha256-TYIuvCfanMV+N1eSZNFSKVOls1JqDk9DUcq/IRazM50="
     }
   },
-  "version": "25.2.0"
+  "version": "25.2.1"
 }

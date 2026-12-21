@@ -1,18 +1,18 @@
 {
-  "apkName": "net.thunderbird.android_35.apk",
+  "apkName": "net.thunderbird.android_36.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-FJoMeW2cfqyw0S1lNsFmG+T4HRkfrFF2equ39QO2rEQ="
+      "hash": "sha256-0cXoJIHPsbNQbGTaYch4ipTSVJq2r14Ae4QJMidD2GY="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-FJoMeW2cfqyw0S1lNsFmG+T4HRkfrFF2equ39QO2rEQ="
+      "hash": "sha256-0cXoJIHPsbNQbGTaYch4ipTSVJq2r14Ae4QJMidD2GY="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-FJoMeW2cfqyw0S1lNsFmG+T4HRkfrFF2equ39QO2rEQ="
+      "hash": "sha256-0cXoJIHPsbNQbGTaYch4ipTSVJq2r14Ae4QJMidD2GY="
     }
   },
-  "version": "26.0"
+  "version": "26.1"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "de.qspool.clementineremote_2359.apk",
+  "apkName": "de.qspool.clementineremote_2363.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-mmMXDHUNQyWBMiI0hcXafmJ8888A6sKw/cpV2NwQ57A="
+      "hash": "sha256-9gYDC0cFfLH3SzVNv47Mnpb45dVjwIalWMuK/G51Y2o="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-mmMXDHUNQyWBMiI0hcXafmJ8888A6sKw/cpV2NwQ57A="
+      "hash": "sha256-9gYDC0cFfLH3SzVNv47Mnpb45dVjwIalWMuK/G51Y2o="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-mmMXDHUNQyWBMiI0hcXafmJ8888A6sKw/cpV2NwQ57A="
+      "hash": "sha256-9gYDC0cFfLH3SzVNv47Mnpb45dVjwIalWMuK/G51Y2o="
     }
   },
-  "version": "13.17"
+  "version": "13.18"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "app.ladefuchs.android_432.apk",
+  "apkName": "app.ladefuchs.android_433.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-0lz+qj6DqIcbtCStQNlhY86Skyiuxxt4kWRPA5gjJtU="
+      "hash": "sha256-Ugvp9ztXZ52FqYMBW8Mim8zOWmzFyoG8NuyxSHoKzaw="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-0lz+qj6DqIcbtCStQNlhY86Skyiuxxt4kWRPA5gjJtU="
+      "hash": "sha256-Ugvp9ztXZ52FqYMBW8Mim8zOWmzFyoG8NuyxSHoKzaw="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-0lz+qj6DqIcbtCStQNlhY86Skyiuxxt4kWRPA5gjJtU="
+      "hash": "sha256-Ugvp9ztXZ52FqYMBW8Mim8zOWmzFyoG8NuyxSHoKzaw="
     }
   },
-  "version": "4.1.2"
+  "version": "4.1.3"
 }

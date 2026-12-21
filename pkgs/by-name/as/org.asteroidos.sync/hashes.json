@@ -1,18 +1,18 @@
 {
-  "apkName": "org.asteroidos.sync_29.apk",
+  "apkName": "org.asteroidos.sync_30.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-neaDUCRYN/pSrcd7zmIxYeeO7P5Kf1LIC8SzdfY2ohU="
+      "hash": "sha256-hrEwqtrxzGELRk/LmpHjnWObdxd0cG0KkkC8LLqVwK0="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-neaDUCRYN/pSrcd7zmIxYeeO7P5Kf1LIC8SzdfY2ohU="
+      "hash": "sha256-hrEwqtrxzGELRk/LmpHjnWObdxd0cG0KkkC8LLqVwK0="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-neaDUCRYN/pSrcd7zmIxYeeO7P5Kf1LIC8SzdfY2ohU="
+      "hash": "sha256-hrEwqtrxzGELRk/LmpHjnWObdxd0cG0KkkC8LLqVwK0="
     }
   },
-  "version": "0.29"
+  "version": "0.30"
 }

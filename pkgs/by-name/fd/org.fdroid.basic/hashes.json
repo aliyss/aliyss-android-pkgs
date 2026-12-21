@@ -1,18 +1,18 @@
 {
-  "apkName": "org.fdroid.basic_2000053.apk",
+  "apkName": "org.fdroid.basic_2001001.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-WcZak9WsCSVufL++JoZ2NnrXxdZazJJVrBxT972wzi0="
+      "hash": "sha256-USS4iLvCs5t7h/epY74qJrpYRTdmGdmY/n/WX1M+F3g="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-WcZak9WsCSVufL++JoZ2NnrXxdZazJJVrBxT972wzi0="
+      "hash": "sha256-USS4iLvCs5t7h/epY74qJrpYRTdmGdmY/n/WX1M+F3g="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-WcZak9WsCSVufL++JoZ2NnrXxdZazJJVrBxT972wzi0="
+      "hash": "sha256-USS4iLvCs5t7h/epY74qJrpYRTdmGdmY/n/WX1M+F3g="
     }
   },
-  "version": "2.0.3"
+  "version": "2.1.0-alpha1"
 }

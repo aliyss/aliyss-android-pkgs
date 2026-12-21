@@ -1,18 +1,18 @@
 {
-  "apkName": "com.ciphernotes.twa_9.apk",
+  "apkName": "com.ciphernotes.twa_10.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-8wwHYN4rnXgL9NBwQ5G2hHee0DIDZ9myXHMVKb09z8Y="
+      "hash": "sha256-raiyWy7q02OdMHVPwOR5wX7tuLHHjcVFqcduByHIQx4="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-8wwHYN4rnXgL9NBwQ5G2hHee0DIDZ9myXHMVKb09z8Y="
+      "hash": "sha256-raiyWy7q02OdMHVPwOR5wX7tuLHHjcVFqcduByHIQx4="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-8wwHYN4rnXgL9NBwQ5G2hHee0DIDZ9myXHMVKb09z8Y="
+      "hash": "sha256-raiyWy7q02OdMHVPwOR5wX7tuLHHjcVFqcduByHIQx4="
     }
   },
-  "version": "3.6"
+  "version": "3.7"
 }

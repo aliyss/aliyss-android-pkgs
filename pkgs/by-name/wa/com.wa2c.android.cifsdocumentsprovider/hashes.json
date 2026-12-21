@@ -1,18 +1,18 @@
 {
-  "apkName": "com.wa2c.android.cifsdocumentsprovider_31.apk",
+  "apkName": "com.wa2c.android.cifsdocumentsprovider_32.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-IV8AWZTv7UpV4QcIEyrkFUOrevSNVAnTjGNAkM+hV2g="
+      "hash": "sha256-BihSR27gGJwSdcnbtkNnVu5iv0yWdaKcGBrMmat9+EY="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-IV8AWZTv7UpV4QcIEyrkFUOrevSNVAnTjGNAkM+hV2g="
+      "hash": "sha256-BihSR27gGJwSdcnbtkNnVu5iv0yWdaKcGBrMmat9+EY="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-IV8AWZTv7UpV4QcIEyrkFUOrevSNVAnTjGNAkM+hV2g="
+      "hash": "sha256-BihSR27gGJwSdcnbtkNnVu5iv0yWdaKcGBrMmat9+EY="
     }
   },
-  "version": "2.4.0"
+  "version": "2.5.0"
 }

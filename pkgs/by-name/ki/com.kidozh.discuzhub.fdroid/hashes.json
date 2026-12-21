@@ -1,18 +1,18 @@
 {
-  "apkName": "com.kidozh.discuzhub.fdroid_48.apk",
+  "apkName": "com.kidozh.discuzhub.fdroid_55.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-Cds5woH7R6RHUWAPzmADnAxHZGevToDO/jVDkYzA3Lw="
+      "hash": "sha256-47BJIt4XsD1yF9OcaGArysvQi1DauSJaAxJhy6q97yQ="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Cds5woH7R6RHUWAPzmADnAxHZGevToDO/jVDkYzA3Lw="
+      "hash": "sha256-47BJIt4XsD1yF9OcaGArysvQi1DauSJaAxJhy6q97yQ="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Cds5woH7R6RHUWAPzmADnAxHZGevToDO/jVDkYzA3Lw="
+      "hash": "sha256-47BJIt4XsD1yF9OcaGArysvQi1DauSJaAxJhy6q97yQ="
     }
   },
-  "version": "5.5"
+  "version": "6.3.1"
 }

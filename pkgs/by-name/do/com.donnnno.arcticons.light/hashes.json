@@ -1,18 +1,18 @@
 {
-  "apkName": "com.donnnno.arcticons.light_1580.apk",
+  "apkName": "com.donnnno.arcticons.light_1590.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-PPnIKYSKUxpdaatUSeFrbEvmyqfMThGxdEzBKnnItRI="
+      "hash": "sha256-LsSVsluleEN5DUMp4Kyie7nYbj90R7SjXshttkeY2Fk="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-PPnIKYSKUxpdaatUSeFrbEvmyqfMThGxdEzBKnnItRI="
+      "hash": "sha256-LsSVsluleEN5DUMp4Kyie7nYbj90R7SjXshttkeY2Fk="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-PPnIKYSKUxpdaatUSeFrbEvmyqfMThGxdEzBKnnItRI="
+      "hash": "sha256-LsSVsluleEN5DUMp4Kyie7nYbj90R7SjXshttkeY2Fk="
     }
   },
-  "version": "15.4.7"
+  "version": "16.0.0"
 }

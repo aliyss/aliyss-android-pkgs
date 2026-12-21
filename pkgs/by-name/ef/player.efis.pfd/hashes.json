@@ -1,18 +1,18 @@
 {
-  "apkName": "player.efis.pfd_113.apk",
+  "apkName": "player.efis.pfd_114.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-0Dh4jDriwBkNkQMzk2F/UkPwhX0uTJIeIXsAlWGFYP4="
+      "hash": "sha256-ZsbhJC9Km30qyYWGLogy4WtUg2ELo73v6w/PMns14kA="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-0Dh4jDriwBkNkQMzk2F/UkPwhX0uTJIeIXsAlWGFYP4="
+      "hash": "sha256-ZsbhJC9Km30qyYWGLogy4WtUg2ELo73v6w/PMns14kA="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-0Dh4jDriwBkNkQMzk2F/UkPwhX0uTJIeIXsAlWGFYP4="
+      "hash": "sha256-ZsbhJC9Km30qyYWGLogy4WtUg2ELo73v6w/PMns14kA="
     }
   },
-  "version": "8.13"
+  "version": "8.14"
 }

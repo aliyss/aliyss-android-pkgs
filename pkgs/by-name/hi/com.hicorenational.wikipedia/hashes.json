@@ -1,18 +1,18 @@
 {
-  "apkName": "com.hicorenational.wikipedia_50622.apk",
+  "apkName": "com.hicorenational.wikipedia_50625.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-Euxe5EQI/akd2L4+n3ELeAN7bnvdfkjO5ME5Z/LDGxQ="
+      "hash": "sha256-VX31hNCylvZjbNhwcjjD7Hd71cJWYxgNDNm0eheCrTM="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Euxe5EQI/akd2L4+n3ELeAN7bnvdfkjO5ME5Z/LDGxQ="
+      "hash": "sha256-VX31hNCylvZjbNhwcjjD7Hd71cJWYxgNDNm0eheCrTM="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Euxe5EQI/akd2L4+n3ELeAN7bnvdfkjO5ME5Z/LDGxQ="
+      "hash": "sha256-VX31hNCylvZjbNhwcjjD7Hd71cJWYxgNDNm0eheCrTM="
     }
   },
-  "version": "r/50622-r-2026-12-02"
+  "version": "r/50625-r-2026-12-14"
 }

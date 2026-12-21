@@ -1,18 +1,18 @@
 {
-  "apkName": "me.kafuuneko.rpclient_20260406.apk",
+  "apkName": "me.kafuuneko.rpclient_20260407.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-rfTy0CcJ4AiKlYsR29xVOl9gej60WGVJzr6fQvmvy0E="
+      "hash": "sha256-84Cf8ubzYtvyY6LimRoZIV/OWMygQMhnUtRu3s8MO7w="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-rfTy0CcJ4AiKlYsR29xVOl9gej60WGVJzr6fQvmvy0E="
+      "hash": "sha256-84Cf8ubzYtvyY6LimRoZIV/OWMygQMhnUtRu3s8MO7w="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-rfTy0CcJ4AiKlYsR29xVOl9gej60WGVJzr6fQvmvy0E="
+      "hash": "sha256-84Cf8ubzYtvyY6LimRoZIV/OWMygQMhnUtRu3s8MO7w="
     }
   },
-  "version": "2026.4.6"
+  "version": "2026.4.7"
 }

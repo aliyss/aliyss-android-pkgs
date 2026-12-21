@@ -1,18 +1,18 @@
 {
-  "apkName": "com.tideo.autobrightness_34.apk",
+  "apkName": "com.tideo.autobrightness_35.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-1SnWlVdb6ugMDIeJWqN/ZGRQwEDTeuF8CXOHd/Me8Mo="
+      "hash": "sha256-PmUvHEv4JXYE0IHcwBXOb/UeE43075oSEK3S0dqzyQQ="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-1SnWlVdb6ugMDIeJWqN/ZGRQwEDTeuF8CXOHd/Me8Mo="
+      "hash": "sha256-PmUvHEv4JXYE0IHcwBXOb/UeE43075oSEK3S0dqzyQQ="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-1SnWlVdb6ugMDIeJWqN/ZGRQwEDTeuF8CXOHd/Me8Mo="
+      "hash": "sha256-PmUvHEv4JXYE0IHcwBXOb/UeE43075oSEK3S0dqzyQQ="
     }
   },
-  "version": "1.16.0"
+  "version": "1.17.0"
 }

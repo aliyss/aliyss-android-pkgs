@@ -1,18 +1,18 @@
 {
-  "apkName": "ru.wohlsoft.thextech.fdroid_1070401.apk",
+  "apkName": "ru.wohlsoft.thextech.fdroid_1070403.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-hS4FZmYfwJ4TnhMWth8TCxpRcOhM9PQdJB7z3AHMOGk="
+      "hash": "sha256-HoqnvAfvrtJyUuISkPpyoyJt7RlabxSujsnIp6kAEwQ="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-hS4FZmYfwJ4TnhMWth8TCxpRcOhM9PQdJB7z3AHMOGk="
+      "hash": "sha256-HoqnvAfvrtJyUuISkPpyoyJt7RlabxSujsnIp6kAEwQ="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-hS4FZmYfwJ4TnhMWth8TCxpRcOhM9PQdJB7z3AHMOGk="
+      "hash": "sha256-HoqnvAfvrtJyUuISkPpyoyJt7RlabxSujsnIp6kAEwQ="
     }
   },
-  "version": "1.7.4.1"
+  "version": "1.7.4.3"
 }

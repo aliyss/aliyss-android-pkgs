@@ -1,18 +1,18 @@
 {
-  "apkName": "org.paladyn.mediclog_25.apk",
+  "apkName": "org.paladyn.mediclog_27.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-Skjt0uKjeOo12PP6rVy7yfNn65zxF5TXXBRs0Ijc26Y="
+      "hash": "sha256-4koztuxLEgX8op/aqgkKV56rQIQoAW/jaa35MhQtf/0="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Skjt0uKjeOo12PP6rVy7yfNn65zxF5TXXBRs0Ijc26Y="
+      "hash": "sha256-4koztuxLEgX8op/aqgkKV56rQIQoAW/jaa35MhQtf/0="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Skjt0uKjeOo12PP6rVy7yfNn65zxF5TXXBRs0Ijc26Y="
+      "hash": "sha256-4koztuxLEgX8op/aqgkKV56rQIQoAW/jaa35MhQtf/0="
     }
   },
-  "version": "0.2.19"
+  "version": "0.2.21"
 }

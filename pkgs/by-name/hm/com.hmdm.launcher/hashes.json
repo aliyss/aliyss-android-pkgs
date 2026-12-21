@@ -1,18 +1,18 @@
 {
-  "apkName": "com.hmdm.launcher_16420.apk",
+  "apkName": "com.hmdm.launcher_16430.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-qOGWubroLWS/kIlhVBIC6RWbkaoJ429dM0OxfJgr/C4="
+      "hash": "sha256-p2rRArb9V6EsvKc3JlfCmO9Tl2TVTZ8zue0zC9s7HgQ="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-qOGWubroLWS/kIlhVBIC6RWbkaoJ429dM0OxfJgr/C4="
+      "hash": "sha256-p2rRArb9V6EsvKc3JlfCmO9Tl2TVTZ8zue0zC9s7HgQ="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-qOGWubroLWS/kIlhVBIC6RWbkaoJ429dM0OxfJgr/C4="
+      "hash": "sha256-p2rRArb9V6EsvKc3JlfCmO9Tl2TVTZ8zue0zC9s7HgQ="
     }
   },
-  "version": "6.42"
+  "version": "6.43"
 }

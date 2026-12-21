@@ -1,18 +1,18 @@
 {
-  "apkName": "co.adityarajput.alarmetrics_12.apk",
+  "apkName": "co.adityarajput.alarmetrics_13.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-YmrZ9kudLrhFN8WmBU/FQy5Ck/WqnO5lTRPCX/1yqBk="
+      "hash": "sha256-0H0P9eZxEf3T2NpFyg793Ha8BT57Xv5lrPz5MrR0pFU="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-YmrZ9kudLrhFN8WmBU/FQy5Ck/WqnO5lTRPCX/1yqBk="
+      "hash": "sha256-0H0P9eZxEf3T2NpFyg793Ha8BT57Xv5lrPz5MrR0pFU="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-YmrZ9kudLrhFN8WmBU/FQy5Ck/WqnO5lTRPCX/1yqBk="
+      "hash": "sha256-0H0P9eZxEf3T2NpFyg793Ha8BT57Xv5lrPz5MrR0pFU="
     }
   },
-  "version": "2.6.0"
+  "version": "2.7.0"
 }

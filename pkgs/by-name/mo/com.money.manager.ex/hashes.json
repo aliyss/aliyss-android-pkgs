@@ -1,18 +1,18 @@
 {
-  "apkName": "com.money.manager.ex_2001.apk",
+  "apkName": "com.money.manager.ex_2003.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-wkpS4hFLW1H4TudlwICYh/AEWy+lXR7/9NmQwJVMfZk="
+      "hash": "sha256-n9G3qYZFp6xpoWjTj0pHCMteYgcjd/F9WMPlvwW8OYk="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-wkpS4hFLW1H4TudlwICYh/AEWy+lXR7/9NmQwJVMfZk="
+      "hash": "sha256-n9G3qYZFp6xpoWjTj0pHCMteYgcjd/F9WMPlvwW8OYk="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-wkpS4hFLW1H4TudlwICYh/AEWy+lXR7/9NmQwJVMfZk="
+      "hash": "sha256-n9G3qYZFp6xpoWjTj0pHCMteYgcjd/F9WMPlvwW8OYk="
     }
   },
-  "version": "5.5.15-release"
+  "version": "5.6.0-release"
 }

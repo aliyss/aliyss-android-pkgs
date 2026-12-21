@@ -1,18 +1,18 @@
 {
-  "apkName": "de.benibela.videlibri_2960.apk",
+  "apkName": "de.benibela.videlibri_2963.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-4QH8glaZelWHXcjdYqw/qzy8Dh0ygi2l73Oni+qp5zU="
+      "hash": "sha256-oEI2i1a2S3hO1tmhWt1ax4TKaERhbnKDWiJzJFfHyrk="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-4QH8glaZelWHXcjdYqw/qzy8Dh0ygi2l73Oni+qp5zU="
+      "hash": "sha256-oEI2i1a2S3hO1tmhWt1ax4TKaERhbnKDWiJzJFfHyrk="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-4QH8glaZelWHXcjdYqw/qzy8Dh0ygi2l73Oni+qp5zU="
+      "hash": "sha256-oEI2i1a2S3hO1tmhWt1ax4TKaERhbnKDWiJzJFfHyrk="
     }
   },
-  "version": "2.960"
+  "version": "2.963"
 }

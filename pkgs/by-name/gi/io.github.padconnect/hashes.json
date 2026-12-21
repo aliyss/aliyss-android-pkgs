@@ -1,18 +1,18 @@
 {
-  "apkName": "io.github.padconnect_10.apk",
+  "apkName": "io.github.padconnect_11.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-ODDtrEd5a1Xo3Pfg4zOAYTKBtKG0dxjjWBCo57bcNTQ="
+      "hash": "sha256-v2Nb3s/LBEUTKHJKhh1iod4ORatwlK0/bCZIn4MMI5I="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ODDtrEd5a1Xo3Pfg4zOAYTKBtKG0dxjjWBCo57bcNTQ="
+      "hash": "sha256-v2Nb3s/LBEUTKHJKhh1iod4ORatwlK0/bCZIn4MMI5I="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ODDtrEd5a1Xo3Pfg4zOAYTKBtKG0dxjjWBCo57bcNTQ="
+      "hash": "sha256-v2Nb3s/LBEUTKHJKhh1iod4ORatwlK0/bCZIn4MMI5I="
     }
   },
-  "version": "0.7.1"
+  "version": "0.8.0"
 }

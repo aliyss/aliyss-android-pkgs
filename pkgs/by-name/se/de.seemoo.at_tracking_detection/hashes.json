@@ -1,18 +1,18 @@
 {
-  "apkName": "de.seemoo.at_tracking_detection_69.apk",
+  "apkName": "de.seemoo.at_tracking_detection_70.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-E9eL9ojM88eYRmCEF/tqdBU6Tp4dAlUszIEzFoaB9UU="
+      "hash": "sha256-hXNpoOTLHA+ECmb6X/kgrwWm0JbB/blCcgUemG++EOo="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-E9eL9ojM88eYRmCEF/tqdBU6Tp4dAlUszIEzFoaB9UU="
+      "hash": "sha256-hXNpoOTLHA+ECmb6X/kgrwWm0JbB/blCcgUemG++EOo="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-E9eL9ojM88eYRmCEF/tqdBU6Tp4dAlUszIEzFoaB9UU="
+      "hash": "sha256-hXNpoOTLHA+ECmb6X/kgrwWm0JbB/blCcgUemG++EOo="
     }
   },
-  "version": "3.1.3"
+  "version": "3.1.4"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "it.niedermann.owncloud.notes_350010051.apk",
+  "apkName": "it.niedermann.owncloud.notes_350010090.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-RUbGtoSmOU1TnTjUHJMu+GngceJpzn9Y8bQoTdxI04U="
+      "hash": "sha256-fRns+6Vo5tivoWbNeEM5ENKsb7CLpl4JQ2gAz6LqVTw="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-RUbGtoSmOU1TnTjUHJMu+GngceJpzn9Y8bQoTdxI04U="
+      "hash": "sha256-fRns+6Vo5tivoWbNeEM5ENKsb7CLpl4JQ2gAz6LqVTw="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-RUbGtoSmOU1TnTjUHJMu+GngceJpzn9Y8bQoTdxI04U="
+      "hash": "sha256-fRns+6Vo5tivoWbNeEM5ENKsb7CLpl4JQ2gAz6LqVTw="
     }
   },
-  "version": "35.1.0 RC1"
+  "version": "35.1.0"
 }

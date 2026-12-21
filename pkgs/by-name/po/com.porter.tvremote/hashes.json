@@ -1,18 +1,18 @@
 {
-  "apkName": "com.porter.tvremote_8.apk",
+  "apkName": "com.porter.tvremote_9.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-Ws1bwD+CCFUt4tRAexhcksV2XzM9h59wDy0cvBP0jAk="
+      "hash": "sha256-AF7uxpnElQTzPRmC+E+q+XxGz+1R2LdSSwb0ZIVDEp8="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Ws1bwD+CCFUt4tRAexhcksV2XzM9h59wDy0cvBP0jAk="
+      "hash": "sha256-AF7uxpnElQTzPRmC+E+q+XxGz+1R2LdSSwb0ZIVDEp8="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Ws1bwD+CCFUt4tRAexhcksV2XzM9h59wDy0cvBP0jAk="
+      "hash": "sha256-AF7uxpnElQTzPRmC+E+q+XxGz+1R2LdSSwb0ZIVDEp8="
     }
   },
-  "version": "1.7"
+  "version": "1.8"
 }

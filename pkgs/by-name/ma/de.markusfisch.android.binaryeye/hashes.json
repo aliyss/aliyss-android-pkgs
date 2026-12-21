@@ -1,18 +1,18 @@
 {
-  "apkName": "de.markusfisch.android.binaryeye_185.apk",
+  "apkName": "de.markusfisch.android.binaryeye_186.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-4ryvivV2TRQ6Dil/0F3GozwTVgGZ/eORkI/Fth/bPko="
+      "hash": "sha256-5W2/nCe1RFwr0DDRFEIfVqxmhHumI6ESGYHxcYS8ZfU="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-4ryvivV2TRQ6Dil/0F3GozwTVgGZ/eORkI/Fth/bPko="
+      "hash": "sha256-5W2/nCe1RFwr0DDRFEIfVqxmhHumI6ESGYHxcYS8ZfU="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-4ryvivV2TRQ6Dil/0F3GozwTVgGZ/eORkI/Fth/bPko="
+      "hash": "sha256-5W2/nCe1RFwr0DDRFEIfVqxmhHumI6ESGYHxcYS8ZfU="
     }
   },
-  "version": "1.77.0"
+  "version": "1.77.1"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "io.github.acidefluorhydrique.geminiassist_6.apk",
+  "apkName": "io.github.acidefluorhydrique.geminiassist_7.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-Cm+SoyXDbuuFpHb3AIGmb88RSDQVbepR/MRQkoG/psI="
+      "hash": "sha256-0eFI2OYmxijPULLZDDlJz7lidz+rwZ2GdteMKd7oUT8="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Cm+SoyXDbuuFpHb3AIGmb88RSDQVbepR/MRQkoG/psI="
+      "hash": "sha256-0eFI2OYmxijPULLZDDlJz7lidz+rwZ2GdteMKd7oUT8="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Cm+SoyXDbuuFpHb3AIGmb88RSDQVbepR/MRQkoG/psI="
+      "hash": "sha256-0eFI2OYmxijPULLZDDlJz7lidz+rwZ2GdteMKd7oUT8="
     }
   },
-  "version": "1.5"
+  "version": "1.6"
 }

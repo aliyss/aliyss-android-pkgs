@@ -1,18 +1,18 @@
 {
-  "apkName": "net.mullvad.mullvadvpn_26139000.apk",
+  "apkName": "net.mullvad.mullvadvpn_26149000.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-ElXwwwibx0oAJabPB10+5aO41IY/MtSQpdbKPtcvZV8="
+      "hash": "sha256-a+A6ruWUf/mBFJU9pFXtH9q1Bj7ruAY0IfkKO00Y0dY="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ElXwwwibx0oAJabPB10+5aO41IY/MtSQpdbKPtcvZV8="
+      "hash": "sha256-a+A6ruWUf/mBFJU9pFXtH9q1Bj7ruAY0IfkKO00Y0dY="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ElXwwwibx0oAJabPB10+5aO41IY/MtSQpdbKPtcvZV8="
+      "hash": "sha256-a+A6ruWUf/mBFJU9pFXtH9q1Bj7ruAY0IfkKO00Y0dY="
     }
   },
-  "version": "2026.13"
+  "version": "2026.14"
 }

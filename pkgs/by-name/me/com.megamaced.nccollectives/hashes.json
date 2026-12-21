@@ -1,18 +1,18 @@
 {
-  "apkName": "com.megamaced.nccollectives_46.apk",
+  "apkName": "com.megamaced.nccollectives_47.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-h5Po53Owx1eMom4AVgZ5uqqsqNpwwZ+LkzVCKTjl3jo="
+      "hash": "sha256-bpID9Hi6ssdXG6Y3ewqnjw+wr0xX+mvRFQ42Z88/pjs="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-h5Po53Owx1eMom4AVgZ5uqqsqNpwwZ+LkzVCKTjl3jo="
+      "hash": "sha256-bpID9Hi6ssdXG6Y3ewqnjw+wr0xX+mvRFQ42Z88/pjs="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-h5Po53Owx1eMom4AVgZ5uqqsqNpwwZ+LkzVCKTjl3jo="
+      "hash": "sha256-bpID9Hi6ssdXG6Y3ewqnjw+wr0xX+mvRFQ42Z88/pjs="
     }
   },
-  "version": "3.3.0"
+  "version": "3.3.1"
 }

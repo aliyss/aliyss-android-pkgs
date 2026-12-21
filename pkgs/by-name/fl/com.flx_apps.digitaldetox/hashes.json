@@ -1,18 +1,18 @@
 {
-  "apkName": "com.flx_apps.digitaldetox_30101.apk",
+  "apkName": "com.flx_apps.digitaldetox_30102.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-tnPI3ytbB/z/ZOkspA+h7zkCMDyQuOExnqBLF8+ig8M="
+      "hash": "sha256-6rXd9TrxSx7AEp2FUy2vnq6O8hmZxm3whaIUMb1mnsU="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-tnPI3ytbB/z/ZOkspA+h7zkCMDyQuOExnqBLF8+ig8M="
+      "hash": "sha256-6rXd9TrxSx7AEp2FUy2vnq6O8hmZxm3whaIUMb1mnsU="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-tnPI3ytbB/z/ZOkspA+h7zkCMDyQuOExnqBLF8+ig8M="
+      "hash": "sha256-6rXd9TrxSx7AEp2FUy2vnq6O8hmZxm3whaIUMb1mnsU="
     }
   },
-  "version": "3.1.1"
+  "version": "3.1.2"
 }

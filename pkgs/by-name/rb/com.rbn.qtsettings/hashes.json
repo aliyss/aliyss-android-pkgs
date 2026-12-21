@@ -1,18 +1,18 @@
 {
-  "apkName": "com.rbn.qtsettings_13.apk",
+  "apkName": "com.rbn.qtsettings_14.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-OpwGwYduJUaOJVMzbioct5PuGXeUUlZ4yBQvsi5qrsA="
+      "hash": "sha256-2Qe/bqneLXvwfXta8duFYKHfyoVKAmZWRctVT9mOu8Y="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-OpwGwYduJUaOJVMzbioct5PuGXeUUlZ4yBQvsi5qrsA="
+      "hash": "sha256-2Qe/bqneLXvwfXta8duFYKHfyoVKAmZWRctVT9mOu8Y="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-OpwGwYduJUaOJVMzbioct5PuGXeUUlZ4yBQvsi5qrsA="
+      "hash": "sha256-2Qe/bqneLXvwfXta8duFYKHfyoVKAmZWRctVT9mOu8Y="
     }
   },
-  "version": "1.5.1"
+  "version": "2.0.0"
 }

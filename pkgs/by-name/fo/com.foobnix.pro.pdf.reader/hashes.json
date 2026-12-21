@@ -1,18 +1,18 @@
 {
-  "apkName": "com.foobnix.pro.pdf.reader_7847.apk",
+  "apkName": "com.foobnix.pro.pdf.reader_7907.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-Hs2FWOD3JX3rAHhZHUAyKxsK1DOyGSXbBAeFxmDd86E="
+      "hash": "sha256-8nNsZz++oGkt2nXE2NzSNM7e+JiejSOVWy0V0JrXxlw="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Hs2FWOD3JX3rAHhZHUAyKxsK1DOyGSXbBAeFxmDd86E="
+      "hash": "sha256-8nNsZz++oGkt2nXE2NzSNM7e+JiejSOVWy0V0JrXxlw="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Hs2FWOD3JX3rAHhZHUAyKxsK1DOyGSXbBAeFxmDd86E="
+      "hash": "sha256-8nNsZz++oGkt2nXE2NzSNM7e+JiejSOVWy0V0JrXxlw="
     }
   },
-  "version": "10.2.36-fdroid"
+  "version": "10.3.0-fdroid"
 }

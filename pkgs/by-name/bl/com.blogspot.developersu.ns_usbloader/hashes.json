@@ -1,18 +1,18 @@
 {
-  "apkName": "com.blogspot.developersu.ns_usbloader_9.apk",
+  "apkName": "com.blogspot.developersu.ns_usbloader_10.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-z0qHGZFQ46+FDygOcM1siXN15oG4K1OYK9tG5nxC4Po="
+      "hash": "sha256-fQz9BLHhfPEk/+OAyBaHL4DPy2+2+zUEWva2jgKVzRw="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-z0qHGZFQ46+FDygOcM1siXN15oG4K1OYK9tG5nxC4Po="
+      "hash": "sha256-fQz9BLHhfPEk/+OAyBaHL4DPy2+2+zUEWva2jgKVzRw="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-z0qHGZFQ46+FDygOcM1siXN15oG4K1OYK9tG5nxC4Po="
+      "hash": "sha256-fQz9BLHhfPEk/+OAyBaHL4DPy2+2+zUEWva2jgKVzRw="
     }
   },
-  "version": "6.1"
+  "version": "7.0"
 }

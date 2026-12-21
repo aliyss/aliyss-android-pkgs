@@ -1,18 +1,18 @@
 {
-  "apkName": "org.pacien.tincapp_48.apk",
+  "apkName": "org.pacien.tincapp_49.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-BAC+qwT4AMeNC3/li655JJ7vPZ6eW4A7LmA20D4MbRw="
+      "hash": "sha256-ts6Ar5TuJwk16Y0O8Bp+41ztTyn8zxz/zAhF8CRlElQ="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-BAC+qwT4AMeNC3/li655JJ7vPZ6eW4A7LmA20D4MbRw="
+      "hash": "sha256-ts6Ar5TuJwk16Y0O8Bp+41ztTyn8zxz/zAhF8CRlElQ="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-BAC+qwT4AMeNC3/li655JJ7vPZ6eW4A7LmA20D4MbRw="
+      "hash": "sha256-ts6Ar5TuJwk16Y0O8Bp+41ztTyn8zxz/zAhF8CRlElQ="
     }
   },
-  "version": "0.48"
+  "version": "0.49"
 }

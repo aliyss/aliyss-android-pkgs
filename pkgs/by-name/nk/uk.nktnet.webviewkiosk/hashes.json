@@ -1,18 +1,18 @@
 {
-  "apkName": "uk.nktnet.webviewkiosk_144.apk",
+  "apkName": "uk.nktnet.webviewkiosk_146.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-EGoFdAoh26SPkX9UiX4rQ83gmUzQVerWtwT5jhz2Eqs="
+      "hash": "sha256-xOPRvmrQTBJsIQ+/lDlZ1txTE7xLG/n9YAl6IBd61A8="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-EGoFdAoh26SPkX9UiX4rQ83gmUzQVerWtwT5jhz2Eqs="
+      "hash": "sha256-xOPRvmrQTBJsIQ+/lDlZ1txTE7xLG/n9YAl6IBd61A8="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-EGoFdAoh26SPkX9UiX4rQ83gmUzQVerWtwT5jhz2Eqs="
+      "hash": "sha256-xOPRvmrQTBJsIQ+/lDlZ1txTE7xLG/n9YAl6IBd61A8="
     }
   },
-  "version": "0.26.29"
+  "version": "0.26.31"
 }

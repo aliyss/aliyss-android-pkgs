@@ -1,18 +1,18 @@
 {
-  "apkName": "com.zygisk_enc.RecorderX_8.apk",
+  "apkName": "com.zygisk_enc.RecorderX_11.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-rIilVsCA2EIdVsnePB92iV0ieqtlr9yZ8i63aYel6dU="
+      "hash": "sha256-OmfKIbhwd5w4IY8fKGAT0hY//GMTcxPBcrozDf/9NDY="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-rIilVsCA2EIdVsnePB92iV0ieqtlr9yZ8i63aYel6dU="
+      "hash": "sha256-OmfKIbhwd5w4IY8fKGAT0hY//GMTcxPBcrozDf/9NDY="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-rIilVsCA2EIdVsnePB92iV0ieqtlr9yZ8i63aYel6dU="
+      "hash": "sha256-OmfKIbhwd5w4IY8fKGAT0hY//GMTcxPBcrozDf/9NDY="
     }
   },
-  "version": "3.1.1"
+  "version": "3.2.2"
 }
