@@ -1,18 +1,18 @@
 {
-  "apkName": "com.pgpony.android_484.apk",
+  "apkName": "com.pgpony.android_485.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-ugjE2GZoDO7FEXb9LJG+DnY7rz+KDbxHoEJ42qnNFpc="
+      "hash": "sha256-ZMyS3KH8DcM0vQZwbNf9acF0qAYiM7gadrTBRoqIB/A="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ugjE2GZoDO7FEXb9LJG+DnY7rz+KDbxHoEJ42qnNFpc="
+      "hash": "sha256-ZMyS3KH8DcM0vQZwbNf9acF0qAYiM7gadrTBRoqIB/A="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ugjE2GZoDO7FEXb9LJG+DnY7rz+KDbxHoEJ42qnNFpc="
+      "hash": "sha256-ZMyS3KH8DcM0vQZwbNf9acF0qAYiM7gadrTBRoqIB/A="
     }
   },
-  "version": "4.8.4"
+  "version": "4.8.5"
 }

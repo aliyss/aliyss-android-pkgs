@@ -1,18 +1,18 @@
 {
-  "apkName": "xyz.metiq_38.apk",
+  "apkName": "xyz.metiq_39.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-+L3YU2ZSET69g9vU3lQI/+TNcJRPZZHqCCDEwn31tYA="
+      "hash": "sha256-kctJjRjBysxJ6y5Vo1u5lz//0SGcVxaBHubXoIm00OE="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-+L3YU2ZSET69g9vU3lQI/+TNcJRPZZHqCCDEwn31tYA="
+      "hash": "sha256-kctJjRjBysxJ6y5Vo1u5lz//0SGcVxaBHubXoIm00OE="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-+L3YU2ZSET69g9vU3lQI/+TNcJRPZZHqCCDEwn31tYA="
+      "hash": "sha256-kctJjRjBysxJ6y5Vo1u5lz//0SGcVxaBHubXoIm00OE="
     }
   },
-  "version": "1.0.0"
+  "version": "1.1.0"
 }

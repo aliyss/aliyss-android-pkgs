@@ -1,18 +1,18 @@
 {
-  "apkName": "com.droidrops.app_75.apk",
+  "apkName": "com.droidrops.app_76.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-kzTrVtFzr/UnKZ25IY8p3x1v+4/UaQToXBZgpoEp9nc="
+      "hash": "sha256-n+m7j4/hJJ74yV8Dx0EuzBwItkOJ96VCCw7z2BY0pVM="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-kzTrVtFzr/UnKZ25IY8p3x1v+4/UaQToXBZgpoEp9nc="
+      "hash": "sha256-n+m7j4/hJJ74yV8Dx0EuzBwItkOJ96VCCw7z2BY0pVM="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-kzTrVtFzr/UnKZ25IY8p3x1v+4/UaQToXBZgpoEp9nc="
+      "hash": "sha256-n+m7j4/hJJ74yV8Dx0EuzBwItkOJ96VCCw7z2BY0pVM="
     }
   },
-  "version": "2.2.54"
+  "version": "2.2.55"
 }

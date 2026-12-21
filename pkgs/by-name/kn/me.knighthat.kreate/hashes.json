@@ -1,18 +1,18 @@
 {
-  "apkName": "me.knighthat.kreate_143.apk",
+  "apkName": "me.knighthat.kreate_144.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-PDciWm5dlNEEEbwqZbZWPfGDnfDjoXTHSNY/oWwbM0k="
+      "hash": "sha256-koDsLs6pxJSAG33R4582s4fNIdYqAutYhmYdM7tkPyA="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-PDciWm5dlNEEEbwqZbZWPfGDnfDjoXTHSNY/oWwbM0k="
+      "hash": "sha256-koDsLs6pxJSAG33R4582s4fNIdYqAutYhmYdM7tkPyA="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-PDciWm5dlNEEEbwqZbZWPfGDnfDjoXTHSNY/oWwbM0k="
+      "hash": "sha256-koDsLs6pxJSAG33R4582s4fNIdYqAutYhmYdM7tkPyA="
     }
   },
-  "version": "2.2.5-fdroid"
+  "version": "2.3.0-fdroid"
 }

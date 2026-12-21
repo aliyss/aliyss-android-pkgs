@@ -1,18 +1,18 @@
 {
-  "apkName": "askanimus.arbeitszeiterfassung2_211016.apk",
+  "apkName": "askanimus.arbeitszeiterfassung2_211022.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-+g4eCZOTZmB1jctNYImfLCZM6/nQWCkTalgcryfBNWk="
+      "hash": "sha256-xzEF48YCnB7oCU/wiVuzlQnVNSO6L5b2GdNSFIovDuY="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-+g4eCZOTZmB1jctNYImfLCZM6/nQWCkTalgcryfBNWk="
+      "hash": "sha256-xzEF48YCnB7oCU/wiVuzlQnVNSO6L5b2GdNSFIovDuY="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-+g4eCZOTZmB1jctNYImfLCZM6/nQWCkTalgcryfBNWk="
+      "hash": "sha256-xzEF48YCnB7oCU/wiVuzlQnVNSO6L5b2GdNSFIovDuY="
     }
   },
-  "version": "2.11.016"
+  "version": "2.11.022"
 }

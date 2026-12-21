@@ -1,18 +1,18 @@
 {
-  "apkName": "com.david.waterreminder_7.apk",
+  "apkName": "com.david.waterreminder_8.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-XdqRvxmBu3myFUU6kceQEog38e5+5PLqvZs8BugnjoU="
+      "hash": "sha256-UOmg/wHq/WEIYGNGVaongqMzRXWzt1lDdD2OVBqrXyM="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-XdqRvxmBu3myFUU6kceQEog38e5+5PLqvZs8BugnjoU="
+      "hash": "sha256-UOmg/wHq/WEIYGNGVaongqMzRXWzt1lDdD2OVBqrXyM="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-XdqRvxmBu3myFUU6kceQEog38e5+5PLqvZs8BugnjoU="
+      "hash": "sha256-UOmg/wHq/WEIYGNGVaongqMzRXWzt1lDdD2OVBqrXyM="
     }
   },
-  "version": "1.2.1"
+  "version": "1.3.0"
 }

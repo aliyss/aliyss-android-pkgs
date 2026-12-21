@@ -1,18 +1,18 @@
 {
-  "apkName": "ch.protonvpn.android_605220300.apk",
+  "apkName": "ch.protonvpn.android_605223800.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-hmHBMVxFncQhVSwjj4OVGWwOdkVmHRjrVzsaHDHZSIw="
+      "hash": "sha256-jfunBq32stxbaUfW4O3rf17xSY49b6z0q2P+2GLo9vo="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-hmHBMVxFncQhVSwjj4OVGWwOdkVmHRjrVzsaHDHZSIw="
+      "hash": "sha256-jfunBq32stxbaUfW4O3rf17xSY49b6z0q2P+2GLo9vo="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-hmHBMVxFncQhVSwjj4OVGWwOdkVmHRjrVzsaHDHZSIw="
+      "hash": "sha256-jfunBq32stxbaUfW4O3rf17xSY49b6z0q2P+2GLo9vo="
     }
   },
-  "version": "5.22.3.0"
+  "version": "5.22.38.0"
 }

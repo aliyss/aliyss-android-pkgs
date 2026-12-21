@@ -1,18 +1,18 @@
 {
-  "apkName": "info.metadude.android.congress.schedule_121.apk",
+  "apkName": "info.metadude.android.congress.schedule_200000.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-+kXfnrjhqCCXcU8UDafBd8cdM7xaYkdvdFnpvDFEiEA="
+      "hash": "sha256-fb0wNfXQD7ScGZ8h4RNJ05KOuKtWxVIjJCUovpuianA="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-+kXfnrjhqCCXcU8UDafBd8cdM7xaYkdvdFnpvDFEiEA="
+      "hash": "sha256-fb0wNfXQD7ScGZ8h4RNJ05KOuKtWxVIjJCUovpuianA="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-+kXfnrjhqCCXcU8UDafBd8cdM7xaYkdvdFnpvDFEiEA="
+      "hash": "sha256-fb0wNfXQD7ScGZ8h4RNJ05KOuKtWxVIjJCUovpuianA="
     }
   },
-  "version": "1.77.1"
+  "version": "2.0.0"
 }

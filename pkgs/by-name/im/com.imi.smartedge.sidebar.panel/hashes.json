@@ -1,18 +1,18 @@
 {
-  "apkName": "com.imi.smartedge.sidebar.panel_17.apk",
+  "apkName": "com.imi.smartedge.sidebar.panel_18.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-BWirSizVTLAe8emDNoKYeV/C9EQi/Zu07psOgicXZ1E="
+      "hash": "sha256-gK1KJNE/O5VYHzvcRCTsESIBoPJXLehykxUmBwkP4DA="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-BWirSizVTLAe8emDNoKYeV/C9EQi/Zu07psOgicXZ1E="
+      "hash": "sha256-gK1KJNE/O5VYHzvcRCTsESIBoPJXLehykxUmBwkP4DA="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-BWirSizVTLAe8emDNoKYeV/C9EQi/Zu07psOgicXZ1E="
+      "hash": "sha256-gK1KJNE/O5VYHzvcRCTsESIBoPJXLehykxUmBwkP4DA="
     }
   },
-  "version": "1.3.9"
+  "version": "1.4.0"
 }

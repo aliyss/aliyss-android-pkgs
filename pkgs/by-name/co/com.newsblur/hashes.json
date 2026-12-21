@@ -1,18 +1,18 @@
 {
-  "apkName": "com.newsblur_306.apk",
+  "apkName": "com.newsblur_307.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-pGEfU5r9Yl3m+DzCjm/oegs2L8idiKjv0bfTqfN3hNM="
+      "hash": "sha256-ljyaYm0v2havw/fYguPHRSQTmh5NAaGBQucqi2pxe4M="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-pGEfU5r9Yl3m+DzCjm/oegs2L8idiKjv0bfTqfN3hNM="
+      "hash": "sha256-ljyaYm0v2havw/fYguPHRSQTmh5NAaGBQucqi2pxe4M="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-pGEfU5r9Yl3m+DzCjm/oegs2L8idiKjv0bfTqfN3hNM="
+      "hash": "sha256-ljyaYm0v2havw/fYguPHRSQTmh5NAaGBQucqi2pxe4M="
     }
   },
-  "version": "17.3"
+  "version": "17.4"
 }

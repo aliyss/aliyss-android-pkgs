@@ -1,18 +1,18 @@
 {
-  "apkName": "com.donnnno.arcticons.daynight_1580.apk",
+  "apkName": "com.donnnno.arcticons.daynight_1590.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-fhBkQDW4Sm0KWay38ywwrUjqlXs5lhsqalDDVGHGJyY="
+      "hash": "sha256-8Uus5+J6nZeVpjcQlGOqZ3O3pKQ6B/wbB6pmSaleTv0="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-fhBkQDW4Sm0KWay38ywwrUjqlXs5lhsqalDDVGHGJyY="
+      "hash": "sha256-8Uus5+J6nZeVpjcQlGOqZ3O3pKQ6B/wbB6pmSaleTv0="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-fhBkQDW4Sm0KWay38ywwrUjqlXs5lhsqalDDVGHGJyY="
+      "hash": "sha256-8Uus5+J6nZeVpjcQlGOqZ3O3pKQ6B/wbB6pmSaleTv0="
     }
   },
-  "version": "15.4.7"
+  "version": "16.0.0"
 }

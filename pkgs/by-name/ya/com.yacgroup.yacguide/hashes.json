@@ -1,18 +1,18 @@
 {
-  "apkName": "com.yacgroup.yacguide_9006.apk",
+  "apkName": "com.yacgroup.yacguide_9007.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-LIcURgMfiQ3RF6DKQS8o2mb2YEKnOfCdyE71h8xhVEA="
+      "hash": "sha256-ywvZ4qPc87zJ2QyBAvI+e9T3dyN4+q72FGaeggfEmtU="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-LIcURgMfiQ3RF6DKQS8o2mb2YEKnOfCdyE71h8xhVEA="
+      "hash": "sha256-ywvZ4qPc87zJ2QyBAvI+e9T3dyN4+q72FGaeggfEmtU="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-LIcURgMfiQ3RF6DKQS8o2mb2YEKnOfCdyE71h8xhVEA="
+      "hash": "sha256-ywvZ4qPc87zJ2QyBAvI+e9T3dyN4+q72FGaeggfEmtU="
     }
   },
-  "version": "0.9.6"
+  "version": "0.9.7"
 }

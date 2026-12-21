@@ -1,18 +1,18 @@
 {
-  "apkName": "it.fast4x.riplay_125.apk",
+  "apkName": "it.fast4x.riplay_127.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-dLrWogxri1PEKgpp7AAdSBqUSMSiwnAX/hfXSEKma6Y="
+      "hash": "sha256-LhO3pfXXMKseNLc14Ti5wUTDuslEEFZLIT/SZ24Rdhg="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-dLrWogxri1PEKgpp7AAdSBqUSMSiwnAX/hfXSEKma6Y="
+      "hash": "sha256-LhO3pfXXMKseNLc14Ti5wUTDuslEEFZLIT/SZ24Rdhg="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-dLrWogxri1PEKgpp7AAdSBqUSMSiwnAX/hfXSEKma6Y="
+      "hash": "sha256-LhO3pfXXMKseNLc14Ti5wUTDuslEEFZLIT/SZ24Rdhg="
     }
   },
-  "version": "0.8.10-rc.5"
+  "version": "0.8.10-rc.7"
 }

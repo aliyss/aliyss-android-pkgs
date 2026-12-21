@@ -1,18 +1,18 @@
 {
-  "apkName": "de.schliweb.sambalite_30300.apk",
+  "apkName": "de.schliweb.sambalite_30400.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-T+q6IGM5YTvQHnU/3QXK69ImcfhqIkiusxNsGUsSJQU="
+      "hash": "sha256-UwokjH9bv48NdRaSQH4GrK9IVnFXvgsqoKabKgAJiYw="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-T+q6IGM5YTvQHnU/3QXK69ImcfhqIkiusxNsGUsSJQU="
+      "hash": "sha256-UwokjH9bv48NdRaSQH4GrK9IVnFXvgsqoKabKgAJiYw="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-T+q6IGM5YTvQHnU/3QXK69ImcfhqIkiusxNsGUsSJQU="
+      "hash": "sha256-UwokjH9bv48NdRaSQH4GrK9IVnFXvgsqoKabKgAJiYw="
     }
   },
-  "version": "3.3.0"
+  "version": "3.4.0"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "org.avmedia.gshockGoogleSync_42941.apk",
+  "apkName": "org.avmedia.gshockGoogleSync_42946.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-HO2q4aXlR/9S64M57MCGwHqXKp66W2U+7/7gjIvOZ4k="
+      "hash": "sha256-YSe6iOCccKap70VaYtk6PlMLUt2+IHFzcHpVmHWoANc="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-HO2q4aXlR/9S64M57MCGwHqXKp66W2U+7/7gjIvOZ4k="
+      "hash": "sha256-YSe6iOCccKap70VaYtk6PlMLUt2+IHFzcHpVmHWoANc="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-HO2q4aXlR/9S64M57MCGwHqXKp66W2U+7/7gjIvOZ4k="
+      "hash": "sha256-YSe6iOCccKap70VaYtk6PlMLUt2+IHFzcHpVmHWoANc="
     }
   },
-  "version": "42.9.41"
+  "version": "42.9.46"
 }

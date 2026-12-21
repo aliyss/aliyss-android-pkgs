@@ -1,18 +1,18 @@
 {
-  "apkName": "com.fsck.k9_39048.apk",
+  "apkName": "com.fsck.k9_39049.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-CESvitLXeLmQ1YYmqaQ8Ye0MZLLx/R1zyDXlJz3tANw="
+      "hash": "sha256-S05T1aAVdQRLIs55g1KHLiH9x4/9VMtq7wVR3SX8umE="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-CESvitLXeLmQ1YYmqaQ8Ye0MZLLx/R1zyDXlJz3tANw="
+      "hash": "sha256-S05T1aAVdQRLIs55g1KHLiH9x4/9VMtq7wVR3SX8umE="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-CESvitLXeLmQ1YYmqaQ8Ye0MZLLx/R1zyDXlJz3tANw="
+      "hash": "sha256-S05T1aAVdQRLIs55g1KHLiH9x4/9VMtq7wVR3SX8umE="
     }
   },
-  "version": "26.0"
+  "version": "26.1"
 }

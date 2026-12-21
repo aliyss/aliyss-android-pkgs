@@ -1,18 +1,18 @@
 {
-  "apkName": "com.DartChecker_49.apk",
+  "apkName": "com.DartChecker_50.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-KO7zCmmMRCc2skNO6fzlgG7brqXpe6QkhZ4ONvGCSxU="
+      "hash": "sha256-zR2sa5Ve06qq2aTO0NpO9gwo/3/z1PCarp09p6QtwBo="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-KO7zCmmMRCc2skNO6fzlgG7brqXpe6QkhZ4ONvGCSxU="
+      "hash": "sha256-zR2sa5Ve06qq2aTO0NpO9gwo/3/z1PCarp09p6QtwBo="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-KO7zCmmMRCc2skNO6fzlgG7brqXpe6QkhZ4ONvGCSxU="
+      "hash": "sha256-zR2sa5Ve06qq2aTO0NpO9gwo/3/z1PCarp09p6QtwBo="
     }
   },
-  "version": "0.9.1"
+  "version": "0.9.2"
 }

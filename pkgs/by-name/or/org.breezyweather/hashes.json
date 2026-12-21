@@ -1,18 +1,18 @@
 {
-  "apkName": "org.breezyweather_60202.apk",
+  "apkName": "org.breezyweather_60203.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-E2nYF9QmSYcV+My2dQuv8Z2t146F9wcIjpvKQ5d1cMA="
+      "hash": "sha256-7TvHNpcE3e1zgqaOaRceuRvswQN+md9RK0JLsWgK0Sg="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-E2nYF9QmSYcV+My2dQuv8Z2t146F9wcIjpvKQ5d1cMA="
+      "hash": "sha256-7TvHNpcE3e1zgqaOaRceuRvswQN+md9RK0JLsWgK0Sg="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-E2nYF9QmSYcV+My2dQuv8Z2t146F9wcIjpvKQ5d1cMA="
+      "hash": "sha256-7TvHNpcE3e1zgqaOaRceuRvswQN+md9RK0JLsWgK0Sg="
     }
   },
-  "version": "6.2.2_freenet"
+  "version": "6.2.3_freenet"
 }

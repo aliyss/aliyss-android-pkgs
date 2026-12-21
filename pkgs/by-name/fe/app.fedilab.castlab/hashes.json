@@ -1,18 +1,18 @@
 {
-  "apkName": "app.fedilab.castlab_17.apk",
+  "apkName": "app.fedilab.castlab_18.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-9luw+PXT816cERxURT0A9F7yttjcw7nCXnVuuDgBM74="
+      "hash": "sha256-IpIjKXsdT17d9JTDSoXumfEQ/ONsZT2ZWuq+TgEie84="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-9luw+PXT816cERxURT0A9F7yttjcw7nCXnVuuDgBM74="
+      "hash": "sha256-IpIjKXsdT17d9JTDSoXumfEQ/ONsZT2ZWuq+TgEie84="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-9luw+PXT816cERxURT0A9F7yttjcw7nCXnVuuDgBM74="
+      "hash": "sha256-IpIjKXsdT17d9JTDSoXumfEQ/ONsZT2ZWuq+TgEie84="
     }
   },
-  "version": "1.8.0"
+  "version": "1.9.0"
 }

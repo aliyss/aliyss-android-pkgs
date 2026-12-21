@@ -1,18 +1,18 @@
 {
-  "apkName": "com.perol.asdpl.play.pixivez.libre_241.apk",
+  "apkName": "com.perol.asdpl.play.pixivez.libre_250.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-y2r147i2Fb1eNnRBAShsrvP4f1oKasQ4K1OQFMLh6TY="
+      "hash": "sha256-qzBSrUbF+4VQ5xDGCGSqpPGZedYS8+tjP9oZVkpbue4="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-y2r147i2Fb1eNnRBAShsrvP4f1oKasQ4K1OQFMLh6TY="
+      "hash": "sha256-qzBSrUbF+4VQ5xDGCGSqpPGZedYS8+tjP9oZVkpbue4="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-y2r147i2Fb1eNnRBAShsrvP4f1oKasQ4K1OQFMLh6TY="
+      "hash": "sha256-qzBSrUbF+4VQ5xDGCGSqpPGZedYS8+tjP9oZVkpbue4="
     }
   },
-  "version": "2.4.1"
+  "version": "2.5.0"
 }

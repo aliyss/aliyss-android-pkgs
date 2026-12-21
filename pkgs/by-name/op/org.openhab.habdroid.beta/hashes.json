@@ -1,18 +1,18 @@
 {
-  "apkName": "org.openhab.habdroid.beta_612.apk",
+  "apkName": "org.openhab.habdroid.beta_613.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-88Nkw3WzR9vFuJqFDFUzTLqxfSmKOuW0V1B3UjnvQvc="
+      "hash": "sha256-mJ5cN3x23MEJTDgtsEwu+xf19GUp8Ho9JrllPwyx4sE="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-88Nkw3WzR9vFuJqFDFUzTLqxfSmKOuW0V1B3UjnvQvc="
+      "hash": "sha256-mJ5cN3x23MEJTDgtsEwu+xf19GUp8Ho9JrllPwyx4sE="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-88Nkw3WzR9vFuJqFDFUzTLqxfSmKOuW0V1B3UjnvQvc="
+      "hash": "sha256-mJ5cN3x23MEJTDgtsEwu+xf19GUp8Ho9JrllPwyx4sE="
     }
   },
-  "version": "3.22.12-beta"
+  "version": "3.22.13-beta"
 }

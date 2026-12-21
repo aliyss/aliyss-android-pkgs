@@ -1,18 +1,18 @@
 {
-  "apkName": "com.etesync.syncadapter_20800.apk",
+  "apkName": "com.etesync.syncadapter_20801.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-SAKp1mXANRJZiTyI2qEMCz3eYtHAeZplyU/5XeqknxI="
+      "hash": "sha256-ofUSELOzB8F083q7tI6GVGKcy4teJ/0MBfcJ0mkddoc="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-SAKp1mXANRJZiTyI2qEMCz3eYtHAeZplyU/5XeqknxI="
+      "hash": "sha256-ofUSELOzB8F083q7tI6GVGKcy4teJ/0MBfcJ0mkddoc="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-SAKp1mXANRJZiTyI2qEMCz3eYtHAeZplyU/5XeqknxI="
+      "hash": "sha256-ofUSELOzB8F083q7tI6GVGKcy4teJ/0MBfcJ0mkddoc="
     }
   },
-  "version": "2.8.0"
+  "version": "2.8.1"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "com.github.catfriend1.syncthingfork_2020000.apk",
+  "apkName": "com.github.catfriend1.syncthingfork_2020002.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-1h92ijdD9L6ejPO+A0sTC6ZO0hHVL0qbxKFX3NPIpps="
+      "hash": "sha256-JZiBvI/efzeOl/W1w349ia1LPMLAoNBteWRMMAsImL4="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-1h92ijdD9L6ejPO+A0sTC6ZO0hHVL0qbxKFX3NPIpps="
+      "hash": "sha256-JZiBvI/efzeOl/W1w349ia1LPMLAoNBteWRMMAsImL4="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-1h92ijdD9L6ejPO+A0sTC6ZO0hHVL0qbxKFX3NPIpps="
+      "hash": "sha256-JZiBvI/efzeOl/W1w349ia1LPMLAoNBteWRMMAsImL4="
     }
   },
-  "version": "2.2.0.0"
+  "version": "2.2.0.2"
 }

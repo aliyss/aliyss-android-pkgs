@@ -1,18 +1,18 @@
 {
-  "apkName": "de.taz.android.app.free_20200900.apk",
+  "apkName": "de.taz.android.app.free_20202900.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-4XuDWbLnbfFf9thOMr8nvcYt1MOjHyzLLg0h/aJbE6U="
+      "hash": "sha256-bQkoQWQL/rPr8Q1MpHIl0UoCpzKcEYdO9dqfCR8hZLE="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-4XuDWbLnbfFf9thOMr8nvcYt1MOjHyzLLg0h/aJbE6U="
+      "hash": "sha256-bQkoQWQL/rPr8Q1MpHIl0UoCpzKcEYdO9dqfCR8hZLE="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-4XuDWbLnbfFf9thOMr8nvcYt1MOjHyzLLg0h/aJbE6U="
+      "hash": "sha256-bQkoQWQL/rPr8Q1MpHIl0UoCpzKcEYdO9dqfCR8hZLE="
     }
   },
-  "version": "2.2.0"
+  "version": "2.2.2"
 }

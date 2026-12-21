@@ -1,18 +1,18 @@
 {
-  "apkName": "orinasa.njarasoa.maripanatokana_198.apk",
+  "apkName": "orinasa.njarasoa.maripanatokana_199.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-O5sljz0cdFA8OdhGr3UK32eGGGB9KfeiubSPay0tv/I="
+      "hash": "sha256-obkOU29oKYbPPml7sXsljOtrd/Q/Fa3JkwilJHdlY+I="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-O5sljz0cdFA8OdhGr3UK32eGGGB9KfeiubSPay0tv/I="
+      "hash": "sha256-obkOU29oKYbPPml7sXsljOtrd/Q/Fa3JkwilJHdlY+I="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-O5sljz0cdFA8OdhGr3UK32eGGGB9KfeiubSPay0tv/I="
+      "hash": "sha256-obkOU29oKYbPPml7sXsljOtrd/Q/Fa3JkwilJHdlY+I="
     }
   },
-  "version": "2026.12.04.01"
+  "version": "2026.12.14.01"
 }

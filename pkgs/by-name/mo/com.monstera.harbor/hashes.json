@@ -1,18 +1,18 @@
 {
-  "apkName": "com.monstera.harbor_9.apk",
+  "apkName": "com.monstera.harbor_10.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-MPJuivfO6ONgObvqUZ+2whopX6ykWRNp7wgZ6ZpxTl4="
+      "hash": "sha256-zbuFmU8ySvIDKYvpAU2JmQztrNEYI1kzTUhdxMj5I9w="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-MPJuivfO6ONgObvqUZ+2whopX6ykWRNp7wgZ6ZpxTl4="
+      "hash": "sha256-zbuFmU8ySvIDKYvpAU2JmQztrNEYI1kzTUhdxMj5I9w="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-MPJuivfO6ONgObvqUZ+2whopX6ykWRNp7wgZ6ZpxTl4="
+      "hash": "sha256-zbuFmU8ySvIDKYvpAU2JmQztrNEYI1kzTUhdxMj5I9w="
     }
   },
-  "version": "0.2.0-alpha07"
+  "version": "0.2.0-alpha08"
 }

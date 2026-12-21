@@ -1,18 +1,18 @@
 {
-  "apkName": "com.mskd.flux_43.apk",
+  "apkName": "com.mskd.flux_44.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-94FoIb0W0Wi5+tprvyxg0ggFEVmKDmwweR5TIxwQgHU="
+      "hash": "sha256-+j7Xhq05woCGsWTFzGGmJr93gYS7knobB+Fkgu2fB0I="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-94FoIb0W0Wi5+tprvyxg0ggFEVmKDmwweR5TIxwQgHU="
+      "hash": "sha256-+j7Xhq05woCGsWTFzGGmJr93gYS7knobB+Fkgu2fB0I="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-94FoIb0W0Wi5+tprvyxg0ggFEVmKDmwweR5TIxwQgHU="
+      "hash": "sha256-+j7Xhq05woCGsWTFzGGmJr93gYS7knobB+Fkgu2fB0I="
     }
   },
-  "version": "1.9.4"
+  "version": "1.10.0"
 }

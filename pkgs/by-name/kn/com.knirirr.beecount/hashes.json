@@ -1,18 +1,18 @@
 {
-  "apkName": "com.knirirr.beecount_139.apk",
+  "apkName": "com.knirirr.beecount_140.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-7NZmvAMEuWvuVC9fxs1TIgladZPVk14f+SI16ytYjHE="
+      "hash": "sha256-vH8IPRaSJqG5vutt4H7391BbgQVrEG1UiEO8vTjyknw="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-7NZmvAMEuWvuVC9fxs1TIgladZPVk14f+SI16ytYjHE="
+      "hash": "sha256-vH8IPRaSJqG5vutt4H7391BbgQVrEG1UiEO8vTjyknw="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-7NZmvAMEuWvuVC9fxs1TIgladZPVk14f+SI16ytYjHE="
+      "hash": "sha256-vH8IPRaSJqG5vutt4H7391BbgQVrEG1UiEO8vTjyknw="
     }
   },
-  "version": "2.7.6"
+  "version": "2.7.7.1"
 }

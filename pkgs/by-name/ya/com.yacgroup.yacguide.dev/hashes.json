@@ -1,18 +1,18 @@
 {
-  "apkName": "com.yacgroup.yacguide.dev_20261023.apk",
+  "apkName": "com.yacgroup.yacguide.dev_20261213.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-CtbbGxhYj4YgB2UeOH//UPCzjUKmHr9dMQy5hbP5hQ8="
+      "hash": "sha256-zQifd/CD7x9UnPAKCpRjIRvXlTlU+ABjI9zxur2air0="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-CtbbGxhYj4YgB2UeOH//UPCzjUKmHr9dMQy5hbP5hQ8="
+      "hash": "sha256-zQifd/CD7x9UnPAKCpRjIRvXlTlU+ABjI9zxur2air0="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-CtbbGxhYj4YgB2UeOH//UPCzjUKmHr9dMQy5hbP5hQ8="
+      "hash": "sha256-zQifd/CD7x9UnPAKCpRjIRvXlTlU+ABjI9zxur2air0="
     }
   },
-  "version": "20261023"
+  "version": "20261213"
 }

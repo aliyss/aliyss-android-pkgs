@@ -1,18 +1,18 @@
 {
-  "apkName": "de.stephanlindauer.criticalmaps_105.apk",
+  "apkName": "de.stephanlindauer.criticalmaps_106.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-Dp8LWRhXxB8mv7ZPFZSoByBff2G1vbENCPUP6a4jepI="
+      "hash": "sha256-+w/X3G71KwGeNI+XK9S8NALjaLQhGvf3NhfxxWA3PqE="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Dp8LWRhXxB8mv7ZPFZSoByBff2G1vbENCPUP6a4jepI="
+      "hash": "sha256-+w/X3G71KwGeNI+XK9S8NALjaLQhGvf3NhfxxWA3PqE="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Dp8LWRhXxB8mv7ZPFZSoByBff2G1vbENCPUP6a4jepI="
+      "hash": "sha256-+w/X3G71KwGeNI+XK9S8NALjaLQhGvf3NhfxxWA3PqE="
     }
   },
-  "version": "3.1.3"
+  "version": "3.2.0"
 }

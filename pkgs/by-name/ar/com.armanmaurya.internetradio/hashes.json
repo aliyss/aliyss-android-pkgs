@@ -1,18 +1,18 @@
 {
-  "apkName": "com.armanmaurya.internetradio_19.apk",
+  "apkName": "com.armanmaurya.internetradio_20.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-UIhkcI0GLzfT56i0sVswadLVpSWiENw1YkUBihVFtwc="
+      "hash": "sha256-9JtnL3qf/v1wsx/LC7Tpr6VVnzDBQvUSngEx9CQrEmQ="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-UIhkcI0GLzfT56i0sVswadLVpSWiENw1YkUBihVFtwc="
+      "hash": "sha256-9JtnL3qf/v1wsx/LC7Tpr6VVnzDBQvUSngEx9CQrEmQ="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-UIhkcI0GLzfT56i0sVswadLVpSWiENw1YkUBihVFtwc="
+      "hash": "sha256-9JtnL3qf/v1wsx/LC7Tpr6VVnzDBQvUSngEx9CQrEmQ="
     }
   },
-  "version": "0.9.1"
+  "version": "0.10.0"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "com.tailscale.ipn_299504230.apk",
+  "apkName": "com.tailscale.ipn_299575270.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-vWX4QqQ0kWP0c3Oot5Bj7ZZPZ9ASAvPA63TS20tWftQ="
+      "hash": "sha256-5aKJnv0EMDrx5Nxgpim9vqgi/kMvPceQA8dcrboe5Go="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-vWX4QqQ0kWP0c3Oot5Bj7ZZPZ9ASAvPA63TS20tWftQ="
+      "hash": "sha256-5aKJnv0EMDrx5Nxgpim9vqgi/kMvPceQA8dcrboe5Go="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-vWX4QqQ0kWP0c3Oot5Bj7ZZPZ9ASAvPA63TS20tWftQ="
+      "hash": "sha256-5aKJnv0EMDrx5Nxgpim9vqgi/kMvPceQA8dcrboe5Go="
     }
   },
-  "version": "1.106.5-t051131ddb-ga2299de8f"
+  "version": "1.106.7-t6e0a772fa-gcadacfb78"
 }

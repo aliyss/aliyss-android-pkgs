@@ -1,18 +1,18 @@
 {
-  "apkName": "org.andstatus.game2048_47.apk",
+  "apkName": "org.andstatus.game2048_49.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-LWcHYkYj/ohX2icdzBlRGrUkcs4f7mrCO8fy7PLn7qk="
+      "hash": "sha256-ydvQWVFU42n3L6nvDVAi5XtwTRh1N4jDDJWyg9i/VkY="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-LWcHYkYj/ohX2icdzBlRGrUkcs4f7mrCO8fy7PLn7qk="
+      "hash": "sha256-ydvQWVFU42n3L6nvDVAi5XtwTRh1N4jDDJWyg9i/VkY="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-LWcHYkYj/ohX2icdzBlRGrUkcs4f7mrCO8fy7PLn7qk="
+      "hash": "sha256-ydvQWVFU42n3L6nvDVAi5XtwTRh1N4jDDJWyg9i/VkY="
     }
   },
-  "version": "1.16.2"
+  "version": "1.16.4"
 }

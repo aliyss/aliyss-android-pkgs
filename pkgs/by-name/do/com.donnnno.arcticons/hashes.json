@@ -1,18 +1,18 @@
 {
-  "apkName": "com.donnnno.arcticons_1580.apk",
+  "apkName": "com.donnnno.arcticons_1590.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-iof/oiCKSfEObYyuWMGQ2hL4CwncPd7PtifZEl9m87w="
+      "hash": "sha256-QieiT320wblWGbztfr5ry7gmdUQQNeIyGSEjOVcLoyM="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-iof/oiCKSfEObYyuWMGQ2hL4CwncPd7PtifZEl9m87w="
+      "hash": "sha256-QieiT320wblWGbztfr5ry7gmdUQQNeIyGSEjOVcLoyM="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-iof/oiCKSfEObYyuWMGQ2hL4CwncPd7PtifZEl9m87w="
+      "hash": "sha256-QieiT320wblWGbztfr5ry7gmdUQQNeIyGSEjOVcLoyM="
     }
   },
-  "version": "15.4.7"
+  "version": "16.0.0"
 }

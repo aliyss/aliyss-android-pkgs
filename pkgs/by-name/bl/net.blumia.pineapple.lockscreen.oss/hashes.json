@@ -1,18 +1,18 @@
 {
-  "apkName": "net.blumia.pineapple.lockscreen.oss_30.apk",
+  "apkName": "net.blumia.pineapple.lockscreen.oss_31.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-N2l1MRkKakxVsyhgQOc/ZGqW6JYyB01XryfIKQrTqxk="
+      "hash": "sha256-BR4N7EkPZqmkcvCClS9frrhqUrnn/ZI1q2wspVMcIb0="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-N2l1MRkKakxVsyhgQOc/ZGqW6JYyB01XryfIKQrTqxk="
+      "hash": "sha256-BR4N7EkPZqmkcvCClS9frrhqUrnn/ZI1q2wspVMcIb0="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-N2l1MRkKakxVsyhgQOc/ZGqW6JYyB01XryfIKQrTqxk="
+      "hash": "sha256-BR4N7EkPZqmkcvCClS9frrhqUrnn/ZI1q2wspVMcIb0="
     }
   },
-  "version": "3.2.1-oss"
+  "version": "3.2.1.1-oss"
 }

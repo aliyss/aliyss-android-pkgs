@@ -1,18 +1,18 @@
 {
-  "apkName": "de.westnordost.streetcomplete_6406.apk",
+  "apkName": "de.westnordost.streetcomplete_6501.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-gG6W9/pPV/pPQT035SkHJip5tibn1Iu5YjGRcGYBm9o="
+      "hash": "sha256-J5efkkbQaSRg3MPx5Erph5mKKZPt9eHolO0NtXU0tBE="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-gG6W9/pPV/pPQT035SkHJip5tibn1Iu5YjGRcGYBm9o="
+      "hash": "sha256-J5efkkbQaSRg3MPx5Erph5mKKZPt9eHolO0NtXU0tBE="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-gG6W9/pPV/pPQT035SkHJip5tibn1Iu5YjGRcGYBm9o="
+      "hash": "sha256-J5efkkbQaSRg3MPx5Erph5mKKZPt9eHolO0NtXU0tBE="
     }
   },
-  "version": "64.1"
+  "version": "65.1"
 }

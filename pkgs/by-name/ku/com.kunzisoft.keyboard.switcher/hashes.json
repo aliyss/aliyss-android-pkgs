@@ -1,18 +1,18 @@
 {
-  "apkName": "com.kunzisoft.keyboard.switcher_19.apk",
+  "apkName": "com.kunzisoft.keyboard.switcher_430.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-16aNCAll/+UXxKM8yxPxTszo6AyAstdtlyzAfPf4iZI="
+      "hash": "sha256-slnOhVVZvnNqd2eVgVIGvRH8N38lOa67Qkku/w/O7eQ="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-16aNCAll/+UXxKM8yxPxTszo6AyAstdtlyzAfPf4iZI="
+      "hash": "sha256-slnOhVVZvnNqd2eVgVIGvRH8N38lOa67Qkku/w/O7eQ="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-16aNCAll/+UXxKM8yxPxTszo6AyAstdtlyzAfPf4iZI="
+      "hash": "sha256-slnOhVVZvnNqd2eVgVIGvRH8N38lOa67Qkku/w/O7eQ="
     }
   },
-  "version": "4.2"
+  "version": "4.3"
 }

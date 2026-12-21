@@ -1,18 +1,18 @@
 {
-  "apkName": "de.dennisguse.opentracks.playstore_6766.apk",
+  "apkName": "de.dennisguse.opentracks.playstore_6792.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-36o0YlnxmDmpe9+KH0NMXPpJqEdyMcY0/Blav61MZN0="
+      "hash": "sha256-TIiKx9lH2px8Ze4j8Q/e98xWNdkEsYuyE0DAlMvjGq4="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-36o0YlnxmDmpe9+KH0NMXPpJqEdyMcY0/Blav61MZN0="
+      "hash": "sha256-TIiKx9lH2px8Ze4j8Q/e98xWNdkEsYuyE0DAlMvjGq4="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-36o0YlnxmDmpe9+KH0NMXPpJqEdyMcY0/Blav61MZN0="
+      "hash": "sha256-TIiKx9lH2px8Ze4j8Q/e98xWNdkEsYuyE0DAlMvjGq4="
     }
   },
-  "version": "v4.29.0"
+  "version": "v4.29.1"
 }

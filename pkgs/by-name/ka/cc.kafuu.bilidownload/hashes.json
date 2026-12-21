@@ -1,18 +1,18 @@
 {
-  "apkName": "cc.kafuu.bilidownload_20308.apk",
+  "apkName": "cc.kafuu.bilidownload_20309.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-erWhj/DiofrbqMc7PcNrW7Mh3cpPeIKVc3jKfxgNSiY="
+      "hash": "sha256-gxJbKRVDfTVJM8mglRswoxSPBXEoE+GCHZiqBcDF1RQ="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-erWhj/DiofrbqMc7PcNrW7Mh3cpPeIKVc3jKfxgNSiY="
+      "hash": "sha256-gxJbKRVDfTVJM8mglRswoxSPBXEoE+GCHZiqBcDF1RQ="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-erWhj/DiofrbqMc7PcNrW7Mh3cpPeIKVc3jKfxgNSiY="
+      "hash": "sha256-gxJbKRVDfTVJM8mglRswoxSPBXEoE+GCHZiqBcDF1RQ="
     }
   },
-  "version": "2.3.8.foss"
+  "version": "2.3.9.foss"
 }

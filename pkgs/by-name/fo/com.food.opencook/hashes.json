@@ -1,18 +1,18 @@
 {
-  "apkName": "com.food.opencook_4.apk",
+  "apkName": "com.food.opencook_5.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-bDtu36warUUIm2ttdyDsCkftG1EBSfcx/Zn/uYWeeXU="
+      "hash": "sha256-C63tBS/F+bKTbS9Z0oEO1MpGAMx5fF1jqzqOOQ4dJ5U="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-bDtu36warUUIm2ttdyDsCkftG1EBSfcx/Zn/uYWeeXU="
+      "hash": "sha256-C63tBS/F+bKTbS9Z0oEO1MpGAMx5fF1jqzqOOQ4dJ5U="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-bDtu36warUUIm2ttdyDsCkftG1EBSfcx/Zn/uYWeeXU="
+      "hash": "sha256-C63tBS/F+bKTbS9Z0oEO1MpGAMx5fF1jqzqOOQ4dJ5U="
     }
   },
-  "version": "0.4"
+  "version": "0.5"
 }

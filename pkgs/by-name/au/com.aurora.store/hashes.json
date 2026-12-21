@@ -1,18 +1,18 @@
 {
-  "apkName": "com.aurora.store_77.apk",
+  "apkName": "com.aurora.store_78.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-kl8as2LA2rkJ3xMpWZ/cvnuPEZGwfaT1snAJFBYpbB0="
+      "hash": "sha256-g+rShz8WFeSsh+r8uoDfs/jDlphJ8F+vG86+ucG+Imc="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-kl8as2LA2rkJ3xMpWZ/cvnuPEZGwfaT1snAJFBYpbB0="
+      "hash": "sha256-g+rShz8WFeSsh+r8uoDfs/jDlphJ8F+vG86+ucG+Imc="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-kl8as2LA2rkJ3xMpWZ/cvnuPEZGwfaT1snAJFBYpbB0="
+      "hash": "sha256-g+rShz8WFeSsh+r8uoDfs/jDlphJ8F+vG86+ucG+Imc="
     }
   },
-  "version": "4.8.5"
+  "version": "4.8.6"
 }

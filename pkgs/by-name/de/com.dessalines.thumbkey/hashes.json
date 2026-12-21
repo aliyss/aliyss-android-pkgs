@@ -1,18 +1,18 @@
 {
-  "apkName": "com.dessalines.thumbkey_194.apk",
+  "apkName": "com.dessalines.thumbkey_195.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-JDgECEQzqcnTmZ6MWmyKOenL6vpcT1/BnK0vKl9lnrw="
+      "hash": "sha256-roGu4h9pz2aoxOTZJvplPNYK9ND86xMmG27WK548Jjo="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-JDgECEQzqcnTmZ6MWmyKOenL6vpcT1/BnK0vKl9lnrw="
+      "hash": "sha256-roGu4h9pz2aoxOTZJvplPNYK9ND86xMmG27WK548Jjo="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-JDgECEQzqcnTmZ6MWmyKOenL6vpcT1/BnK0vKl9lnrw="
+      "hash": "sha256-roGu4h9pz2aoxOTZJvplPNYK9ND86xMmG27WK548Jjo="
     }
   },
-  "version": "6.1.0"
+  "version": "6.1.1"
 }

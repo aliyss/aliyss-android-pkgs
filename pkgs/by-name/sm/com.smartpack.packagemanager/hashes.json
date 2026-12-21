@@ -1,18 +1,18 @@
 {
-  "apkName": "com.smartpack.packagemanager_82.apk",
+  "apkName": "com.smartpack.packagemanager_83.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-4DhKCw3JlUz9f5fkqWRMHZGVbJBYQE3bsdsoBeirakU="
+      "hash": "sha256-a2nXfjqJqhMo8W1p3ilEDNBG65hCnS+AvjJNi2vdNHk="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-4DhKCw3JlUz9f5fkqWRMHZGVbJBYQE3bsdsoBeirakU="
+      "hash": "sha256-a2nXfjqJqhMo8W1p3ilEDNBG65hCnS+AvjJNi2vdNHk="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-4DhKCw3JlUz9f5fkqWRMHZGVbJBYQE3bsdsoBeirakU="
+      "hash": "sha256-a2nXfjqJqhMo8W1p3ilEDNBG65hCnS+AvjJNi2vdNHk="
     }
   },
-  "version": "v8.2"
+  "version": "v8.3"
 }
