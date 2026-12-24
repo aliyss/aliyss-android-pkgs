@@ -1,16 +1,16 @@
 {
   "versions": [
     {
+      "version": "0.8.10",
+      "versionCode": 128
+    },
+    {
       "version": "0.8.10-rc.7",
       "versionCode": 127
     },
     {
       "version": "0.8.10-rc.5",
       "versionCode": 125
-    },
-    {
-      "version": "0.8.10-rc.2",
-      "versionCode": 122
     }
   ]
 }

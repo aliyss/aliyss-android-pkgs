@@ -1,18 +1,18 @@
 {
-  "apkName": "io.github.stardomains3.oxproxion_280.apk",
+  "apkName": "io.github.stardomains3.oxproxion_286.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-wz5T0PJfD1rmmb61C6JgEs4iMV+Jf12oRSnQ23Ih/O8="
+      "hash": "sha256-L/u0DBbeAbRlmdqM2Z/UrlO2EGclGHAbdQ2rNvKk8X0="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-wz5T0PJfD1rmmb61C6JgEs4iMV+Jf12oRSnQ23Ih/O8="
+      "hash": "sha256-L/u0DBbeAbRlmdqM2Z/UrlO2EGclGHAbdQ2rNvKk8X0="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-wz5T0PJfD1rmmb61C6JgEs4iMV+Jf12oRSnQ23Ih/O8="
+      "hash": "sha256-L/u0DBbeAbRlmdqM2Z/UrlO2EGclGHAbdQ2rNvKk8X0="
     }
   },
-  "version": "2.3.19"
+  "version": "2.3.25"
 }

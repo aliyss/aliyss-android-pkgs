@@ -1,18 +1,18 @@
 {
-  "apkName": "com.Colota_56.apk",
+  "apkName": "com.Colota_57.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-cfbLsbImGbAj6n5Rapi3+o8lY8A/0QsTkVoqYQwqBgM="
+      "hash": "sha256-ReFVakZGr0jPelbQRR3H/T4VwkBxPIgY4WzzrCTq8Og="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-cfbLsbImGbAj6n5Rapi3+o8lY8A/0QsTkVoqYQwqBgM="
+      "hash": "sha256-ReFVakZGr0jPelbQRR3H/T4VwkBxPIgY4WzzrCTq8Og="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-cfbLsbImGbAj6n5Rapi3+o8lY8A/0QsTkVoqYQwqBgM="
+      "hash": "sha256-ReFVakZGr0jPelbQRR3H/T4VwkBxPIgY4WzzrCTq8Og="
     }
   },
-  "version": "1.22.1"
+  "version": "1.23.0"
 }

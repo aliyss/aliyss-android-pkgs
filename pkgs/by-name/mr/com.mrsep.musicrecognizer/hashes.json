@@ -1,18 +1,18 @@
 {
-  "apkName": "com.mrsep.musicrecognizer_53.apk",
+  "apkName": "com.mrsep.musicrecognizer_54.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-+BYkHzE4BgK2I5/1XX+EBqrjmpfrGj1BByAhwZF65p8="
+      "hash": "sha256-frJrTgO3TIaJo+A7I5U7j/WDcpUqdpDoNbGUlSFPh5A="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-+BYkHzE4BgK2I5/1XX+EBqrjmpfrGj1BByAhwZF65p8="
+      "hash": "sha256-frJrTgO3TIaJo+A7I5U7j/WDcpUqdpDoNbGUlSFPh5A="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-+BYkHzE4BgK2I5/1XX+EBqrjmpfrGj1BByAhwZF65p8="
+      "hash": "sha256-frJrTgO3TIaJo+A7I5U7j/WDcpUqdpDoNbGUlSFPh5A="
     }
   },
-  "version": "1.22.0"
+  "version": "1.22.1"
 }

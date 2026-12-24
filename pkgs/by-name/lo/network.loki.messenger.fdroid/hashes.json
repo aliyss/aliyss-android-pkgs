@@ -1,18 +1,18 @@
 {
-  "apkName": "network.loki.messenger.fdroid_4595.apk",
+  "apkName": "network.loki.messenger.fdroid_4605.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-42p9DLS/3m2rTjRjfVGukOTVuuo/Bq6FBS2lLatdjZ4="
+      "hash": "sha256-D252ucYpJwajg1bNLIGaJfWDthZ2dxxr1CDnG3cn8Vc="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-42p9DLS/3m2rTjRjfVGukOTVuuo/Bq6FBS2lLatdjZ4="
+      "hash": "sha256-D252ucYpJwajg1bNLIGaJfWDthZ2dxxr1CDnG3cn8Vc="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-42p9DLS/3m2rTjRjfVGukOTVuuo/Bq6FBS2lLatdjZ4="
+      "hash": "sha256-D252ucYpJwajg1bNLIGaJfWDthZ2dxxr1CDnG3cn8Vc="
     }
   },
-  "version": "1.33.11"
+  "version": "1.33.12"
 }

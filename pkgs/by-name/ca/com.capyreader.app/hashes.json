@@ -1,18 +1,18 @@
 {
-  "apkName": "com.capyreader.app_1217.apk",
+  "apkName": "com.capyreader.app_1219.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-lIGxPp3TBIl99h8wl09niuNTQFJXENJMdQ7Lg/dHkqQ="
+      "hash": "sha256-ssZYZDLTX2D83drNjckxAIvLozBu0v3vdHKketL30+c="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-lIGxPp3TBIl99h8wl09niuNTQFJXENJMdQ7Lg/dHkqQ="
+      "hash": "sha256-ssZYZDLTX2D83drNjckxAIvLozBu0v3vdHKketL30+c="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-lIGxPp3TBIl99h8wl09niuNTQFJXENJMdQ7Lg/dHkqQ="
+      "hash": "sha256-ssZYZDLTX2D83drNjckxAIvLozBu0v3vdHKketL30+c="
     }
   },
-  "version": "2026.11.1217"
+  "version": "2026.12.1219"
 }

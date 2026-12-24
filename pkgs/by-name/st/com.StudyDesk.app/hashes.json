@@ -1,18 +1,18 @@
 {
-  "apkName": "com.StudyDesk.app_41.apk",
+  "apkName": "com.StudyDesk.app_42.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-ZvWPR5VQUqtWkedahD0GnLm/T/9zqJU1Ui/riymHm8Q="
+      "hash": "sha256-ZQSPrlvL8YmhFI2qCfjkserbp0mdyYeP51kTMULOxcE="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ZvWPR5VQUqtWkedahD0GnLm/T/9zqJU1Ui/riymHm8Q="
+      "hash": "sha256-ZQSPrlvL8YmhFI2qCfjkserbp0mdyYeP51kTMULOxcE="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ZvWPR5VQUqtWkedahD0GnLm/T/9zqJU1Ui/riymHm8Q="
+      "hash": "sha256-ZQSPrlvL8YmhFI2qCfjkserbp0mdyYeP51kTMULOxcE="
     }
   },
-  "version": "1.23.0"
+  "version": "1.24.0"
 }

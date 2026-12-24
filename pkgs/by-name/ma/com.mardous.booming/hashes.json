@@ -1,18 +1,18 @@
 {
-  "apkName": "com.mardous.booming_1420300.apk",
+  "apkName": "com.mardous.booming_1430300.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-b+SP2pcREwGQTyoyuRF1ZCpJzJdArKivTcY+X1BsjIs="
+      "hash": "sha256-DGVOSiqDIDCRoWgi+bu3MGH91ABSpnAMsf9WNW4Mkgg="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-b+SP2pcREwGQTyoyuRF1ZCpJzJdArKivTcY+X1BsjIs="
+      "hash": "sha256-DGVOSiqDIDCRoWgi+bu3MGH91ABSpnAMsf9WNW4Mkgg="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-b+SP2pcREwGQTyoyuRF1ZCpJzJdArKivTcY+X1BsjIs="
+      "hash": "sha256-DGVOSiqDIDCRoWgi+bu3MGH91ABSpnAMsf9WNW4Mkgg="
     }
   },
-  "version": "1.4.2"
+  "version": "1.4.3"
 }

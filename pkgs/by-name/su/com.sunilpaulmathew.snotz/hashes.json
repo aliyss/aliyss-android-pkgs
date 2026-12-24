@@ -1,18 +1,18 @@
 {
-  "apkName": "com.sunilpaulmathew.snotz_34.apk",
+  "apkName": "com.sunilpaulmathew.snotz_36.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-MiPHGKGGZOQY72aTs2NhkLbFzsWtc/Rc0gU7TM+p5bU="
+      "hash": "sha256-ICzomXx8lmsaT1SKmVaFyF+hXflu5ue6jDfuQQV/vt0="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-MiPHGKGGZOQY72aTs2NhkLbFzsWtc/Rc0gU7TM+p5bU="
+      "hash": "sha256-ICzomXx8lmsaT1SKmVaFyF+hXflu5ue6jDfuQQV/vt0="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-MiPHGKGGZOQY72aTs2NhkLbFzsWtc/Rc0gU7TM+p5bU="
+      "hash": "sha256-ICzomXx8lmsaT1SKmVaFyF+hXflu5ue6jDfuQQV/vt0="
     }
   },
-  "version": "v0.34"
+  "version": "v0.36"
 }

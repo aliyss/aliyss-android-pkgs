@@ -1,18 +1,18 @@
 {
-  "apkName": "site.leos.apps.lespas_121.apk",
+  "apkName": "site.leos.apps.lespas_122.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-COepkkwCv89Mbql0vKam/UW82veclQjHhvA8aYwfjCE="
+      "hash": "sha256-UdttORM6bT479VEV/ACVj+vgsGgqTm+Xfuhq1lG1cJA="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-COepkkwCv89Mbql0vKam/UW82veclQjHhvA8aYwfjCE="
+      "hash": "sha256-UdttORM6bT479VEV/ACVj+vgsGgqTm+Xfuhq1lG1cJA="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-COepkkwCv89Mbql0vKam/UW82veclQjHhvA8aYwfjCE="
+      "hash": "sha256-UdttORM6bT479VEV/ACVj+vgsGgqTm+Xfuhq1lG1cJA="
     }
   },
-  "version": "2.11.8"
+  "version": "2.12.0"
 }

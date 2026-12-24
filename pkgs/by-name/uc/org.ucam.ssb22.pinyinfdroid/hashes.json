@@ -1,18 +1,18 @@
 {
-  "apkName": "org.ucam.ssb22.pinyinfdroid_111.apk",
+  "apkName": "org.ucam.ssb22.pinyinfdroid_112.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-ZDBl0uJxl/1mKlcnkzVyXR59XHN+uOuMpOnTbvqS1ls="
+      "hash": "sha256-vhZ7akLkojZhcGkbzRGKWKdIuUQ1AqF5h+/pIbJlHr8="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ZDBl0uJxl/1mKlcnkzVyXR59XHN+uOuMpOnTbvqS1ls="
+      "hash": "sha256-vhZ7akLkojZhcGkbzRGKWKdIuUQ1AqF5h+/pIbJlHr8="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ZDBl0uJxl/1mKlcnkzVyXR59XHN+uOuMpOnTbvqS1ls="
+      "hash": "sha256-vhZ7akLkojZhcGkbzRGKWKdIuUQ1AqF5h+/pIbJlHr8="
     }
   },
-  "version": "2.12.76"
+  "version": "2.12.77"
 }

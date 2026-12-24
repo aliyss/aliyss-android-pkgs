@@ -1,18 +1,18 @@
 {
-  "apkName": "dev.bg.bikebridge_15.apk",
+  "apkName": "dev.bg.bikebridge_16.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-/+7UYS90pOuUkB57mKrBFLNjzkE/eHMHoHCqIKoTqc0="
+      "hash": "sha256-gh0Jjds+UdvBhxvi4OvpaMIDl6vw8QAUt40AiRNpZlc="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-/+7UYS90pOuUkB57mKrBFLNjzkE/eHMHoHCqIKoTqc0="
+      "hash": "sha256-gh0Jjds+UdvBhxvi4OvpaMIDl6vw8QAUt40AiRNpZlc="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-/+7UYS90pOuUkB57mKrBFLNjzkE/eHMHoHCqIKoTqc0="
+      "hash": "sha256-gh0Jjds+UdvBhxvi4OvpaMIDl6vw8QAUt40AiRNpZlc="
     }
   },
-  "version": "0.3.3"
+  "version": "0.4.0"
 }

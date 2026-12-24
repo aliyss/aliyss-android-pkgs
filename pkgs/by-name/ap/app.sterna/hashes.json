@@ -1,18 +1,18 @@
 {
-  "apkName": "app.sterna_191.apk",
+  "apkName": "app.sterna_192.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-rpotEkOmoHvVr55KUqvn+mlk1hCIMarZEGXIPj0HI9w="
+      "hash": "sha256-NlpSq5Sq9ugSLsDYyZBkUn0/ccOtMMK3b/iNUw5wlmU="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-rpotEkOmoHvVr55KUqvn+mlk1hCIMarZEGXIPj0HI9w="
+      "hash": "sha256-NlpSq5Sq9ugSLsDYyZBkUn0/ccOtMMK3b/iNUw5wlmU="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-rpotEkOmoHvVr55KUqvn+mlk1hCIMarZEGXIPj0HI9w="
+      "hash": "sha256-NlpSq5Sq9ugSLsDYyZBkUn0/ccOtMMK3b/iNUw5wlmU="
     }
   },
-  "version": "1.6.10"
+  "version": "1.6.11"
 }

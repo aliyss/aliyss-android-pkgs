@@ -1,18 +1,18 @@
 {
-  "apkName": "io.github.quillpad_58.apk",
+  "apkName": "io.github.quillpad_60.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-KgT2k/dgCEBYiWVR98sd1rbAFJ6o3fq96KCa64lgmW0="
+      "hash": "sha256-d8Z4p9OkYz2i0NXJhrG83bVyH9O3lFIGBfGsotpH5GE="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-KgT2k/dgCEBYiWVR98sd1rbAFJ6o3fq96KCa64lgmW0="
+      "hash": "sha256-d8Z4p9OkYz2i0NXJhrG83bVyH9O3lFIGBfGsotpH5GE="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-KgT2k/dgCEBYiWVR98sd1rbAFJ6o3fq96KCa64lgmW0="
+      "hash": "sha256-d8Z4p9OkYz2i0NXJhrG83bVyH9O3lFIGBfGsotpH5GE="
     }
   },
-  "version": "1.5.16"
+  "version": "1.5.17"
 }

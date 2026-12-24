@@ -1,18 +1,18 @@
 {
-  "apkName": "btools.routingapp_57.apk",
+  "apkName": "btools.routingapp_58.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-UOclsK8eZpZ+fuwysAYYfTUxFifgnewiaEODHArsPUE="
+      "hash": "sha256-U+E6S9ETM2xHK5f+ygEqaWRvTF/9eKpq/Wtlg7cFkBA="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-UOclsK8eZpZ+fuwysAYYfTUxFifgnewiaEODHArsPUE="
+      "hash": "sha256-U+E6S9ETM2xHK5f+ygEqaWRvTF/9eKpq/Wtlg7cFkBA="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-UOclsK8eZpZ+fuwysAYYfTUxFifgnewiaEODHArsPUE="
+      "hash": "sha256-U+E6S9ETM2xHK5f+ygEqaWRvTF/9eKpq/Wtlg7cFkBA="
     }
   },
-  "version": "1.7.10"
+  "version": "1.7.11"
 }

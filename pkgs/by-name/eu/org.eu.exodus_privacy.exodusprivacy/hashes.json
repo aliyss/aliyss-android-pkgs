@@ -1,18 +1,18 @@
 {
-  "apkName": "org.eu.exodus_privacy.exodusprivacy_24.apk",
+  "apkName": "org.eu.exodus_privacy.exodusprivacy_25.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-UXqjxL5FLqhTTMsKyE2+uR/P6ptt69uFViRBnUgaplA="
+      "hash": "sha256-0BOR8KMfK1WXgyEVrfpGuIUAM+7bKkijfhr9ogkarA8="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-UXqjxL5FLqhTTMsKyE2+uR/P6ptt69uFViRBnUgaplA="
+      "hash": "sha256-0BOR8KMfK1WXgyEVrfpGuIUAM+7bKkijfhr9ogkarA8="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-UXqjxL5FLqhTTMsKyE2+uR/P6ptt69uFViRBnUgaplA="
+      "hash": "sha256-0BOR8KMfK1WXgyEVrfpGuIUAM+7bKkijfhr9ogkarA8="
     }
   },
-  "version": "3.4.0"
+  "version": "3.4.1"
 }

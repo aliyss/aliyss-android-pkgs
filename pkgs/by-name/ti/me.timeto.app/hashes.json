@@ -1,18 +1,18 @@
 {
-  "apkName": "me.timeto.app_629.apk",
+  "apkName": "me.timeto.app_630.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-DL8SKSK7bXeA7dFpFwKvBrlydXTNQSHY+2yNfftnq+8="
+      "hash": "sha256-4kdjvYqCUe1tnXbygBnJxwByB41Y3+4+XBVU3YGbqr0="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-DL8SKSK7bXeA7dFpFwKvBrlydXTNQSHY+2yNfftnq+8="
+      "hash": "sha256-4kdjvYqCUe1tnXbygBnJxwByB41Y3+4+XBVU3YGbqr0="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-DL8SKSK7bXeA7dFpFwKvBrlydXTNQSHY+2yNfftnq+8="
+      "hash": "sha256-4kdjvYqCUe1tnXbygBnJxwByB41Y3+4+XBVU3YGbqr0="
     }
   },
-  "version": "2026.12.11"
+  "version": "2026.12.17"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "de.moroway.oc_110003.apk",
+  "apkName": "de.moroway.oc_110004.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-azn6a0I1ZkoQq0WQO6TLktgyPXaAaijplPRPJIqZhwk="
+      "hash": "sha256-0fAYHur/JuM2IKFeAEb9u0a8vKkAXoZx3Cx/Iulxgx0="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-azn6a0I1ZkoQq0WQO6TLktgyPXaAaijplPRPJIqZhwk="
+      "hash": "sha256-0fAYHur/JuM2IKFeAEb9u0a8vKkAXoZx3Cx/Iulxgx0="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-azn6a0I1ZkoQq0WQO6TLktgyPXaAaijplPRPJIqZhwk="
+      "hash": "sha256-0fAYHur/JuM2IKFeAEb9u0a8vKkAXoZx3Cx/Iulxgx0="
     }
   },
-  "version": "11.0.3"
+  "version": "11.0.4"
 }

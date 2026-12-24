@@ -1,18 +1,18 @@
 {
-  "apkName": "trailence.org_20303.apk",
+  "apkName": "trailence.org_30000.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-syeB7ydTCbCoWXcmYZ06ZBUN8hSqI9OTpI0FyCAIfXc="
+      "hash": "sha256-LvmKeTzTZsDojqIo5/YuzA6ss+1rlw3JhugNUpNT2G0="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-syeB7ydTCbCoWXcmYZ06ZBUN8hSqI9OTpI0FyCAIfXc="
+      "hash": "sha256-LvmKeTzTZsDojqIo5/YuzA6ss+1rlw3JhugNUpNT2G0="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-syeB7ydTCbCoWXcmYZ06ZBUN8hSqI9OTpI0FyCAIfXc="
+      "hash": "sha256-LvmKeTzTZsDojqIo5/YuzA6ss+1rlw3JhugNUpNT2G0="
     }
   },
-  "version": "2.3.3"
+  "version": "3.0.0"
 }

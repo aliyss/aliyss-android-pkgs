@@ -1,18 +1,18 @@
 {
-  "apkName": "org.unifiedpush.distributor.sunup_24.apk",
+  "apkName": "org.unifiedpush.distributor.sunup_26.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-WZ4xFH73NXTPrAa7wHCHNj0gD3NY8wno0fhEbWqfftI="
+      "hash": "sha256-dLF4eyi3P8nAYk++KKJaXNd92z8So1qf0GBeWSgw9Ik="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-WZ4xFH73NXTPrAa7wHCHNj0gD3NY8wno0fhEbWqfftI="
+      "hash": "sha256-dLF4eyi3P8nAYk++KKJaXNd92z8So1qf0GBeWSgw9Ik="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-WZ4xFH73NXTPrAa7wHCHNj0gD3NY8wno0fhEbWqfftI="
+      "hash": "sha256-dLF4eyi3P8nAYk++KKJaXNd92z8So1qf0GBeWSgw9Ik="
     }
   },
-  "version": "1.3.3"
+  "version": "1.4.0"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "io.github.rinoprogram.audiovisualizer_21.apk",
+  "apkName": "io.github.rinoprogram.audiovisualizer_22.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-pKp+AUPtgEW+KtQlxMKXYn84DYt/GCYPyKbTWXOD7NY="
+      "hash": "sha256-osp3yjsUJ/KDMZMg2oyZS4U/teUaW1E/g8eYHVMThjM="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-pKp+AUPtgEW+KtQlxMKXYn84DYt/GCYPyKbTWXOD7NY="
+      "hash": "sha256-osp3yjsUJ/KDMZMg2oyZS4U/teUaW1E/g8eYHVMThjM="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-pKp+AUPtgEW+KtQlxMKXYn84DYt/GCYPyKbTWXOD7NY="
+      "hash": "sha256-osp3yjsUJ/KDMZMg2oyZS4U/teUaW1E/g8eYHVMThjM="
     }
   },
-  "version": "1.2.2"
+  "version": "1.3.0"
 }

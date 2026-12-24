@@ -1,18 +1,18 @@
 {
-  "apkName": "com.agepony.app_23.apk",
+  "apkName": "com.agepony.app_24.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-He3yK7UT4c+3OzZXe132359UzoPHcIXY3hKXIMt9sv4="
+      "hash": "sha256-c49vz3lll3a7AHIYzztwtWMChduPH6TppD5uzQt4CV8="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-He3yK7UT4c+3OzZXe132359UzoPHcIXY3hKXIMt9sv4="
+      "hash": "sha256-c49vz3lll3a7AHIYzztwtWMChduPH6TppD5uzQt4CV8="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-He3yK7UT4c+3OzZXe132359UzoPHcIXY3hKXIMt9sv4="
+      "hash": "sha256-c49vz3lll3a7AHIYzztwtWMChduPH6TppD5uzQt4CV8="
     }
   },
-  "version": "5.3.1"
+  "version": "5.4.0"
 }

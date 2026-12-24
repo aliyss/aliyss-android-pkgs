@@ -1,18 +1,18 @@
 {
-  "apkName": "com.corphish.quicktools_38.apk",
+  "apkName": "com.corphish.quicktools_39.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-waq0tnMdW3qrNbUDTnDAcAZmSLD/64/mJGfAgxxhYbw="
+      "hash": "sha256-wg30r+IxIFHr2nKBgc1z0WysagrYfnntEYeq5S2RCX0="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-waq0tnMdW3qrNbUDTnDAcAZmSLD/64/mJGfAgxxhYbw="
+      "hash": "sha256-wg30r+IxIFHr2nKBgc1z0WysagrYfnntEYeq5S2RCX0="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-waq0tnMdW3qrNbUDTnDAcAZmSLD/64/mJGfAgxxhYbw="
+      "hash": "sha256-wg30r+IxIFHr2nKBgc1z0WysagrYfnntEYeq5S2RCX0="
     }
   },
-  "version": "3.0.0"
+  "version": "3.1.0"
 }

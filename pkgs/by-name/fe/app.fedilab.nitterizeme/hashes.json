@@ -1,18 +1,18 @@
 {
-  "apkName": "app.fedilab.nitterizeme_37.apk",
+  "apkName": "app.fedilab.nitterizeme_38.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-HfXiGa35bet5eZLBIW5wU98bCA4Yxog3sQTCXclJBn4="
+      "hash": "sha256-0v8KMjgWX/mDZLVsSjB5pV44pnTxOdDvtppam51eIdU="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-HfXiGa35bet5eZLBIW5wU98bCA4Yxog3sQTCXclJBn4="
+      "hash": "sha256-0v8KMjgWX/mDZLVsSjB5pV44pnTxOdDvtppam51eIdU="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-HfXiGa35bet5eZLBIW5wU98bCA4Yxog3sQTCXclJBn4="
+      "hash": "sha256-0v8KMjgWX/mDZLVsSjB5pV44pnTxOdDvtppam51eIdU="
     }
   },
-  "version": "2.2.0"
+  "version": "2.3.0"
 }

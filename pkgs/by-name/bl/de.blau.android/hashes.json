@@ -1,18 +1,18 @@
 {
-  "apkName": "de.blau.android_3601.apk",
+  "apkName": "de.blau.android_3602.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-zSgz0EWQ9HYfQsJ6mLeVid6wLGSj/ngpJ/9pMTM5g0w="
+      "hash": "sha256-IFAQOfP7ANgaKNmTdGxPNs6iEmkmX+Kad5uFIsZ5BDM="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-zSgz0EWQ9HYfQsJ6mLeVid6wLGSj/ngpJ/9pMTM5g0w="
+      "hash": "sha256-IFAQOfP7ANgaKNmTdGxPNs6iEmkmX+Kad5uFIsZ5BDM="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-zSgz0EWQ9HYfQsJ6mLeVid6wLGSj/ngpJ/9pMTM5g0w="
+      "hash": "sha256-IFAQOfP7ANgaKNmTdGxPNs6iEmkmX+Kad5uFIsZ5BDM="
     }
   },
-  "version": "22.2.0.0"
+  "version": "22.2.1.0"
 }

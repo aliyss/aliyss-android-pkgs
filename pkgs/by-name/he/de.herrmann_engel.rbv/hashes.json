@@ -1,18 +1,18 @@
 {
-  "apkName": "de.herrmann_engel.rbv_87.apk",
+  "apkName": "de.herrmann_engel.rbv_89.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-7n7Kcqvh0HGmHj69UxG5RDOjGBncv1BuPp5lMPbjNiE="
+      "hash": "sha256-oxgnfLB0kjsLpJgYGHh0FyWjXEEu3q3n1vup8Ffr5IA="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-7n7Kcqvh0HGmHj69UxG5RDOjGBncv1BuPp5lMPbjNiE="
+      "hash": "sha256-oxgnfLB0kjsLpJgYGHh0FyWjXEEu3q3n1vup8Ffr5IA="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-7n7Kcqvh0HGmHj69UxG5RDOjGBncv1BuPp5lMPbjNiE="
+      "hash": "sha256-oxgnfLB0kjsLpJgYGHh0FyWjXEEu3q3n1vup8Ffr5IA="
     }
   },
-  "version": "4.1.0"
+  "version": "4.2.0"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "it.niedermann.nextcloud.deck_1026003.apk",
+  "apkName": "it.niedermann.nextcloud.deck_1028000.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-5xUrMGJlgIL1q99739u5DBcBVfVX9ZinmdDJln36ptU="
+      "hash": "sha256-CamCwSCI2KjcRaBmO7IkXEPPmdopwoyiXlYGGqQZh2Q="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-5xUrMGJlgIL1q99739u5DBcBVfVX9ZinmdDJln36ptU="
+      "hash": "sha256-CamCwSCI2KjcRaBmO7IkXEPPmdopwoyiXlYGGqQZh2Q="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-5xUrMGJlgIL1q99739u5DBcBVfVX9ZinmdDJln36ptU="
+      "hash": "sha256-CamCwSCI2KjcRaBmO7IkXEPPmdopwoyiXlYGGqQZh2Q="
     }
   },
-  "version": "1.26.3"
+  "version": "1.28.0"
 }

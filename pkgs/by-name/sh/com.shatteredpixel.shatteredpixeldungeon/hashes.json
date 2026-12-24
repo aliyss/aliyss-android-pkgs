@@ -1,18 +1,18 @@
 {
-  "apkName": "com.shatteredpixel.shatteredpixeldungeon_932.apk",
+  "apkName": "com.shatteredpixel.shatteredpixeldungeon_937.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-rP3GGqvWnOAtdbIcWwfrFRn2oAHxxlsT6HbmzlrClh0="
+      "hash": "sha256-BGYECMJ+m8uNMPIJ0IwY2DCuoXK2Ojgq1IZHZYwufro="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-rP3GGqvWnOAtdbIcWwfrFRn2oAHxxlsT6HbmzlrClh0="
+      "hash": "sha256-BGYECMJ+m8uNMPIJ0IwY2DCuoXK2Ojgq1IZHZYwufro="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-rP3GGqvWnOAtdbIcWwfrFRn2oAHxxlsT6HbmzlrClh0="
+      "hash": "sha256-BGYECMJ+m8uNMPIJ0IwY2DCuoXK2Ojgq1IZHZYwufro="
     }
   },
-  "version": "4.0.3"
+  "version": "4.0.4"
 }
