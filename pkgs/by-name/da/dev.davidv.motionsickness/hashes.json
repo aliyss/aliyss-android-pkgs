@@ -1,18 +1,18 @@
 {
-  "apkName": "dev.davidv.motionsickness_3.apk",
+  "apkName": "dev.davidv.motionsickness_4.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-aD76zJKqOXPoYaK4byVk920ATdnTMdQ+jZ/utoL6JwA="
+      "hash": "sha256-kMl1R3Yiibq447NzBZCF4cAxCpIXghfe/shLS2TJeYE="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-aD76zJKqOXPoYaK4byVk920ATdnTMdQ+jZ/utoL6JwA="
+      "hash": "sha256-kMl1R3Yiibq447NzBZCF4cAxCpIXghfe/shLS2TJeYE="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-aD76zJKqOXPoYaK4byVk920ATdnTMdQ+jZ/utoL6JwA="
+      "hash": "sha256-kMl1R3Yiibq447NzBZCF4cAxCpIXghfe/shLS2TJeYE="
     }
   },
-  "version": "0.0.3"
+  "version": "0.0.4"
 }

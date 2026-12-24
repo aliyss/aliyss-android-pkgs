@@ -1,18 +1,18 @@
 {
-  "apkName": "net.ivpn.client_143.apk",
+  "apkName": "net.ivpn.client_145.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-o/wqdDhhQi/NZ7vLUAoUIt0fFDWboR1JB8jXTnnO58g="
+      "hash": "sha256-CCBvde6nm+LzWlK3sKklZPz3HOZbAPhxFfTSvN0OyTI="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-o/wqdDhhQi/NZ7vLUAoUIt0fFDWboR1JB8jXTnnO58g="
+      "hash": "sha256-CCBvde6nm+LzWlK3sKklZPz3HOZbAPhxFfTSvN0OyTI="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-o/wqdDhhQi/NZ7vLUAoUIt0fFDWboR1JB8jXTnnO58g="
+      "hash": "sha256-CCBvde6nm+LzWlK3sKklZPz3HOZbAPhxFfTSvN0OyTI="
     }
   },
-  "version": "2.13.1"
+  "version": "2.13.3"
 }

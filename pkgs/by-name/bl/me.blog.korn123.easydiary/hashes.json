@@ -1,18 +1,18 @@
 {
-  "apkName": "me.blog.korn123.easydiary_360.apk",
+  "apkName": "me.blog.korn123.easydiary_361.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-pBktetHzU4VhL2/VEyEb4O7zYoNmNzOxmQW+aTuNon0="
+      "hash": "sha256-kPeEdiDsB6pfRrr4UBWAZun6mTutVf4hvmAcY6qKGzs="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-pBktetHzU4VhL2/VEyEb4O7zYoNmNzOxmQW+aTuNon0="
+      "hash": "sha256-kPeEdiDsB6pfRrr4UBWAZun6mTutVf4hvmAcY6qKGzs="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-pBktetHzU4VhL2/VEyEb4O7zYoNmNzOxmQW+aTuNon0="
+      "hash": "sha256-kPeEdiDsB6pfRrr4UBWAZun6mTutVf4hvmAcY6qKGzs="
     }
   },
-  "version": "1.4.360.202612150"
+  "version": "1.4.361.202612180"
 }

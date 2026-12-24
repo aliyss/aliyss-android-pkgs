@@ -1,18 +1,18 @@
 {
-  "apkName": "org.nitri.opentopo_88.apk",
+  "apkName": "org.nitri.opentopo_89.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-vWJ4xhojeMMsjAwyx9vG7jzsZb2nJ69eWDA/qv9vWD8="
+      "hash": "sha256-fsmqCCqI1pOYCXVROhiQ3rZjhVjzSEOOQi8r9+W26xI="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-vWJ4xhojeMMsjAwyx9vG7jzsZb2nJ69eWDA/qv9vWD8="
+      "hash": "sha256-fsmqCCqI1pOYCXVROhiQ3rZjhVjzSEOOQi8r9+W26xI="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-vWJ4xhojeMMsjAwyx9vG7jzsZb2nJ69eWDA/qv9vWD8="
+      "hash": "sha256-fsmqCCqI1pOYCXVROhiQ3rZjhVjzSEOOQi8r9+W26xI="
     }
   },
-  "version": "1.43.1"
+  "version": "1.44"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "com.antoinelabpixel.boxingclock_4.apk",
+  "apkName": "com.antoinelabpixel.boxingclock_8.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-SAA3YCNwwodc9FityHD9m4P/wEpxfWOkEHxzlcFWoH4="
+      "hash": "sha256-if9UgvInNiKFlaAxAsJxHLMIy2hwUal01h0soHfazbM="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-SAA3YCNwwodc9FityHD9m4P/wEpxfWOkEHxzlcFWoH4="
+      "hash": "sha256-if9UgvInNiKFlaAxAsJxHLMIy2hwUal01h0soHfazbM="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-SAA3YCNwwodc9FityHD9m4P/wEpxfWOkEHxzlcFWoH4="
+      "hash": "sha256-if9UgvInNiKFlaAxAsJxHLMIy2hwUal01h0soHfazbM="
     }
   },
-  "version": "1.0.4"
+  "version": "1.0.8"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "io.github.probably_oxy.drift_17.apk",
+  "apkName": "io.github.probably_oxy.drift_18.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-iEVjwYPO3OxApUnlIvm6fiGuTvyYz42sPYr+fIugUN4="
+      "hash": "sha256-ptCgPqSXLtBrytphkbiPyKBazJ1NF8l8C2x71hySmog="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-iEVjwYPO3OxApUnlIvm6fiGuTvyYz42sPYr+fIugUN4="
+      "hash": "sha256-ptCgPqSXLtBrytphkbiPyKBazJ1NF8l8C2x71hySmog="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-iEVjwYPO3OxApUnlIvm6fiGuTvyYz42sPYr+fIugUN4="
+      "hash": "sha256-ptCgPqSXLtBrytphkbiPyKBazJ1NF8l8C2x71hySmog="
     }
   },
-  "version": "0.6.0"
+  "version": "0.7.0"
 }

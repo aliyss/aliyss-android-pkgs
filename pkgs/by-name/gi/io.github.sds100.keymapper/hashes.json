@@ -1,18 +1,18 @@
 {
-  "apkName": "io.github.sds100.keymapper_297.apk",
+  "apkName": "io.github.sds100.keymapper_301.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-sipeiH2Q3tFmKswBt2Rs5Km5oSLkjLyhoVsnhAfMnGQ="
+      "hash": "sha256-QMdjhveS5KKyGTXOzaSQBT3ruPTt29Mr27c0gPq1czo="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-sipeiH2Q3tFmKswBt2Rs5Km5oSLkjLyhoVsnhAfMnGQ="
+      "hash": "sha256-QMdjhveS5KKyGTXOzaSQBT3ruPTt29Mr27c0gPq1czo="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-sipeiH2Q3tFmKswBt2Rs5Km5oSLkjLyhoVsnhAfMnGQ="
+      "hash": "sha256-QMdjhveS5KKyGTXOzaSQBT3ruPTt29Mr27c0gPq1czo="
     }
   },
-  "version": "4.7.2-foss"
+  "version": "4.7.3-foss"
 }

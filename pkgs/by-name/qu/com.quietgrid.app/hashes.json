@@ -1,18 +1,18 @@
 {
-  "apkName": "com.quietgrid.app_47.apk",
+  "apkName": "com.quietgrid.app_48.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-7KGXykSgWFWycfnr18exo3fuO9PLIESnV17E3elGSQc="
+      "hash": "sha256-y8UW3AqowDjvbMWcxGci+6InTE2Xgqay7h1s8bpJqXU="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-7KGXykSgWFWycfnr18exo3fuO9PLIESnV17E3elGSQc="
+      "hash": "sha256-y8UW3AqowDjvbMWcxGci+6InTE2Xgqay7h1s8bpJqXU="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-7KGXykSgWFWycfnr18exo3fuO9PLIESnV17E3elGSQc="
+      "hash": "sha256-y8UW3AqowDjvbMWcxGci+6InTE2Xgqay7h1s8bpJqXU="
     }
   },
-  "version": "1.17.0"
+  "version": "1.18.0"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "at.tomtasche.reader_42800.apk",
+  "apkName": "at.tomtasche.reader_43000.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-QSZsz7Pj04tudttfc4cuCUeLk9+s283vNmD0NVuiBes="
+      "hash": "sha256-2EwmQX1K9qilxqCu/iHTgOzNIL5Z+Je4iHJkhb8tnnc="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-QSZsz7Pj04tudttfc4cuCUeLk9+s283vNmD0NVuiBes="
+      "hash": "sha256-2EwmQX1K9qilxqCu/iHTgOzNIL5Z+Je4iHJkhb8tnnc="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-QSZsz7Pj04tudttfc4cuCUeLk9+s283vNmD0NVuiBes="
+      "hash": "sha256-2EwmQX1K9qilxqCu/iHTgOzNIL5Z+Je4iHJkhb8tnnc="
     }
   },
-  "version": "4.28.0"
+  "version": "4.30.0"
 }

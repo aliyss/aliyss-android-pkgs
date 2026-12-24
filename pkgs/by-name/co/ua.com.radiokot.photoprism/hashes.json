@@ -1,18 +1,18 @@
 {
-  "apkName": "ua.com.radiokot.photoprism_73.apk",
+  "apkName": "ua.com.radiokot.photoprism_74.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-i5OPPBbvBYxeSvmTxlVTNDyXapP1GfM69sgDDd/Nd1k="
+      "hash": "sha256-lreVxB8de4E6ImNi68iYX/ueIJ2Vb0DpEb79c9+LWYs="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-i5OPPBbvBYxeSvmTxlVTNDyXapP1GfM69sgDDd/Nd1k="
+      "hash": "sha256-lreVxB8de4E6ImNi68iYX/ueIJ2Vb0DpEb79c9+LWYs="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-i5OPPBbvBYxeSvmTxlVTNDyXapP1GfM69sgDDd/Nd1k="
+      "hash": "sha256-lreVxB8de4E6ImNi68iYX/ueIJ2Vb0DpEb79c9+LWYs="
     }
   },
-  "version": "1.47.1"
+  "version": "1.47.2"
 }

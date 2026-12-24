@@ -1,18 +1,18 @@
 {
-  "apkName": "dev.dettmer.simplenotes_74.apk",
+  "apkName": "dev.dettmer.simplenotes_75.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-9dQ+DkgFcq/6AO4KyU4tRoMjcNKifgYfFrFIq6AvEtQ="
+      "hash": "sha256-80bxrBd0OlBUtMK4q9qrv8RgjYg5Fvf+nv0XFyyhLok="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-9dQ+DkgFcq/6AO4KyU4tRoMjcNKifgYfFrFIq6AvEtQ="
+      "hash": "sha256-80bxrBd0OlBUtMK4q9qrv8RgjYg5Fvf+nv0XFyyhLok="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-9dQ+DkgFcq/6AO4KyU4tRoMjcNKifgYfFrFIq6AvEtQ="
+      "hash": "sha256-80bxrBd0OlBUtMK4q9qrv8RgjYg5Fvf+nv0XFyyhLok="
     }
   },
-  "version": "2.26.0"
+  "version": "2.27.0"
 }

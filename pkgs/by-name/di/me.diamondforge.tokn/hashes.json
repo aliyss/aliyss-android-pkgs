@@ -1,18 +1,18 @@
 {
-  "apkName": "me.diamondforge.tokn_23.apk",
+  "apkName": "me.diamondforge.tokn_24.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-HtpsfU87uCZE7THxpOiy5BjpTTPbekWfOCza64eGkV4="
+      "hash": "sha256-JQOKhUychGcQwPABUXtZWd665idCapeIRnk5xnyrEqU="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-HtpsfU87uCZE7THxpOiy5BjpTTPbekWfOCza64eGkV4="
+      "hash": "sha256-JQOKhUychGcQwPABUXtZWd665idCapeIRnk5xnyrEqU="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-HtpsfU87uCZE7THxpOiy5BjpTTPbekWfOCza64eGkV4="
+      "hash": "sha256-JQOKhUychGcQwPABUXtZWd665idCapeIRnk5xnyrEqU="
     }
   },
-  "version": "1.8.3"
+  "version": "1.9.0"
 }

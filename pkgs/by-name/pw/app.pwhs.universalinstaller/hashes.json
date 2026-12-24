@@ -1,18 +1,18 @@
 {
-  "apkName": "app.pwhs.universalinstaller_56.apk",
+  "apkName": "app.pwhs.universalinstaller_57.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-YQrv5WMJwck4ethY0cQWcpQfBzRja//7hg5jhbVEZjM="
+      "hash": "sha256-mwnvN6M8zdRntZ7CODw8qE+Mc2ACoHhA/iCYF8msneg="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-YQrv5WMJwck4ethY0cQWcpQfBzRja//7hg5jhbVEZjM="
+      "hash": "sha256-mwnvN6M8zdRntZ7CODw8qE+Mc2ACoHhA/iCYF8msneg="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-YQrv5WMJwck4ethY0cQWcpQfBzRja//7hg5jhbVEZjM="
+      "hash": "sha256-mwnvN6M8zdRntZ7CODw8qE+Mc2ACoHhA/iCYF8msneg="
     }
   },
-  "version": "2.2.4"
+  "version": "2.2.5"
 }

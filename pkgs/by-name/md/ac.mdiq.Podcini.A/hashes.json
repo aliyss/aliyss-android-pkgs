@@ -1,18 +1,18 @@
 {
-  "apkName": "ac.mdiq.Podcini.A_170.apk",
+  "apkName": "ac.mdiq.Podcini.A_173.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-EJLLcManS6OkEXZTYkyEq7j34R+xouVr9fVxgRNaZwY="
+      "hash": "sha256-ENMg7lVpTMrFr6wHy20rsAQBx1NuZRJM+0yVGDRM7QQ="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-EJLLcManS6OkEXZTYkyEq7j34R+xouVr9fVxgRNaZwY="
+      "hash": "sha256-ENMg7lVpTMrFr6wHy20rsAQBx1NuZRJM+0yVGDRM7QQ="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-EJLLcManS6OkEXZTYkyEq7j34R+xouVr9fVxgRNaZwY="
+      "hash": "sha256-ENMg7lVpTMrFr6wHy20rsAQBx1NuZRJM+0yVGDRM7QQ="
     }
   },
-  "version": "12.27.0"
+  "version": "12.29.0"
 }

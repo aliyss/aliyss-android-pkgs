@@ -1,18 +1,18 @@
 {
-  "apkName": "com.fontstylr_3.apk",
+  "apkName": "com.fontstylr_4.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-HoeZd1hXlDT7F7t6IZzkMhWV6BV2r2cW/5DwiCuh+ns="
+      "hash": "sha256-URepAkzZJ19682Ih3jEo0wLvRK3P6g8e5RfBzXyOIiI="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-HoeZd1hXlDT7F7t6IZzkMhWV6BV2r2cW/5DwiCuh+ns="
+      "hash": "sha256-URepAkzZJ19682Ih3jEo0wLvRK3P6g8e5RfBzXyOIiI="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-HoeZd1hXlDT7F7t6IZzkMhWV6BV2r2cW/5DwiCuh+ns="
+      "hash": "sha256-URepAkzZJ19682Ih3jEo0wLvRK3P6g8e5RfBzXyOIiI="
     }
   },
-  "version": "v1.2"
+  "version": "v1.3"
 }

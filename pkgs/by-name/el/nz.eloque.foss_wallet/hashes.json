@@ -1,18 +1,18 @@
 {
-  "apkName": "nz.eloque.foss_wallet_122.apk",
+  "apkName": "nz.eloque.foss_wallet_123.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-GbHCVdSzzpNMxeqhHaLbXWPOmwwfgmX3Tzt3EffgJ9w="
+      "hash": "sha256-0ayyL3zc1DWBP6O4EKIIMwvnAQAbKDakB+3A3OfK6kI="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-GbHCVdSzzpNMxeqhHaLbXWPOmwwfgmX3Tzt3EffgJ9w="
+      "hash": "sha256-0ayyL3zc1DWBP6O4EKIIMwvnAQAbKDakB+3A3OfK6kI="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-GbHCVdSzzpNMxeqhHaLbXWPOmwwfgmX3Tzt3EffgJ9w="
+      "hash": "sha256-0ayyL3zc1DWBP6O4EKIIMwvnAQAbKDakB+3A3OfK6kI="
     }
   },
-  "version": "0.52.0"
+  "version": "0.52.1"
 }

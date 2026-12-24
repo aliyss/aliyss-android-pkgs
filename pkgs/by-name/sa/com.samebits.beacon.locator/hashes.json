@@ -1,18 +1,18 @@
 {
-  "apkName": "com.samebits.beacon.locator_124.apk",
+  "apkName": "com.samebits.beacon.locator_126.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-LlA80aUNqvUjhrgFG30e4O3RaG16hViezhbXN/Ajy+w="
+      "hash": "sha256-3aNLhmO3sqZeWTxFcnI6T0zbGzgW5s7coqix7Wmb0/I="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-LlA80aUNqvUjhrgFG30e4O3RaG16hViezhbXN/Ajy+w="
+      "hash": "sha256-3aNLhmO3sqZeWTxFcnI6T0zbGzgW5s7coqix7Wmb0/I="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-LlA80aUNqvUjhrgFG30e4O3RaG16hViezhbXN/Ajy+w="
+      "hash": "sha256-3aNLhmO3sqZeWTxFcnI6T0zbGzgW5s7coqix7Wmb0/I="
     }
   },
-  "version": "1.3.1"
+  "version": "1.3.2"
 }

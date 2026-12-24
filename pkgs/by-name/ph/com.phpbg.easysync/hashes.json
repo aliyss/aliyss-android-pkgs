@@ -1,18 +1,18 @@
 {
-  "apkName": "com.phpbg.easysync_28.apk",
+  "apkName": "com.phpbg.easysync_29.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-IpbwVtTj11C80/rt2k1Ua6uzpog4fbFS68OS6iMPjFw="
+      "hash": "sha256-ERn5Lk10RI178JqEKbbKOq6960OEwa2lHyiTaz+EEfk="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-IpbwVtTj11C80/rt2k1Ua6uzpog4fbFS68OS6iMPjFw="
+      "hash": "sha256-ERn5Lk10RI178JqEKbbKOq6960OEwa2lHyiTaz+EEfk="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-IpbwVtTj11C80/rt2k1Ua6uzpog4fbFS68OS6iMPjFw="
+      "hash": "sha256-ERn5Lk10RI178JqEKbbKOq6960OEwa2lHyiTaz+EEfk="
     }
   },
-  "version": "1.28"
+  "version": "1.29"
 }

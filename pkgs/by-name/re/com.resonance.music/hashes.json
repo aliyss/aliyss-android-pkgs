@@ -1,18 +1,18 @@
 {
-  "apkName": "com.resonance.music_16.apk",
+  "apkName": "com.resonance.music_17.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-/pF2uL8N5IxV62rJlle1YFZhhWhjuu2wk3dEYBjhNeQ="
+      "hash": "sha256-+gUi9uGTZwwMQdqaeFQIYQiLnpRu5yn5h5ZHB7j9ZoU="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-/pF2uL8N5IxV62rJlle1YFZhhWhjuu2wk3dEYBjhNeQ="
+      "hash": "sha256-+gUi9uGTZwwMQdqaeFQIYQiLnpRu5yn5h5ZHB7j9ZoU="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-/pF2uL8N5IxV62rJlle1YFZhhWhjuu2wk3dEYBjhNeQ="
+      "hash": "sha256-+gUi9uGTZwwMQdqaeFQIYQiLnpRu5yn5h5ZHB7j9ZoU="
     }
   },
-  "version": "0.8.4"
+  "version": "0.8.5"
 }

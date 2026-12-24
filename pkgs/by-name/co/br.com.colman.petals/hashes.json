@@ -1,18 +1,18 @@
 {
-  "apkName": "br.com.colman.petals_3047001.apk",
+  "apkName": "br.com.colman.petals_3047002.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-xbBTLI8lT9Qal/SPHPzgYcQkeHR4N1luw7iEuiUQR/A="
+      "hash": "sha256-WYWhtFlErrKKCrbgiYlKvN1rWnB+v8C/vF7JEJAa3h0="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-xbBTLI8lT9Qal/SPHPzgYcQkeHR4N1luw7iEuiUQR/A="
+      "hash": "sha256-WYWhtFlErrKKCrbgiYlKvN1rWnB+v8C/vF7JEJAa3h0="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-xbBTLI8lT9Qal/SPHPzgYcQkeHR4N1luw7iEuiUQR/A="
+      "hash": "sha256-WYWhtFlErrKKCrbgiYlKvN1rWnB+v8C/vF7JEJAa3h0="
     }
   },
-  "version": "3.47.1"
+  "version": "3.47.2"
 }

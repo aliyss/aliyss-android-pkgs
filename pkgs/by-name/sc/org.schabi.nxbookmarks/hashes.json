@@ -1,18 +1,18 @@
 {
-  "apkName": "org.schabi.nxbookmarks_24.apk",
+  "apkName": "org.schabi.nxbookmarks_27.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-YZj4Z/ap/x8J1NlVd+bD7b6KtTKDFbc3nh9XS27bw7U="
+      "hash": "sha256-cS/laOFXDiyby17wISR/gWgvNHfQ8t+CpacNrb+cgjI="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-YZj4Z/ap/x8J1NlVd+bD7b6KtTKDFbc3nh9XS27bw7U="
+      "hash": "sha256-cS/laOFXDiyby17wISR/gWgvNHfQ8t+CpacNrb+cgjI="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-YZj4Z/ap/x8J1NlVd+bD7b6KtTKDFbc3nh9XS27bw7U="
+      "hash": "sha256-cS/laOFXDiyby17wISR/gWgvNHfQ8t+CpacNrb+cgjI="
     }
   },
-  "version": "1.24"
+  "version": "1.27"
 }

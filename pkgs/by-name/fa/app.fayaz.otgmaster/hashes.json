@@ -1,18 +1,18 @@
 {
-  "apkName": "app.fayaz.otgmaster_53.apk",
+  "apkName": "app.fayaz.otgmaster_54.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-aqBbnSV7iyJFuvfOhJLO0jVQDBdFH0Ele+X8ru6llek="
+      "hash": "sha256-rjVvdG0HVxL99At5TKO6TDHKyLeko1aTv8NYMHVNtXE="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-aqBbnSV7iyJFuvfOhJLO0jVQDBdFH0Ele+X8ru6llek="
+      "hash": "sha256-rjVvdG0HVxL99At5TKO6TDHKyLeko1aTv8NYMHVNtXE="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-aqBbnSV7iyJFuvfOhJLO0jVQDBdFH0Ele+X8ru6llek="
+      "hash": "sha256-rjVvdG0HVxL99At5TKO6TDHKyLeko1aTv8NYMHVNtXE="
     }
   },
-  "version": "0.5.4"
+  "version": "0.5.5"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "org.glpi.inventory.agent_39497.apk",
+  "apkName": "org.glpi.inventory.agent_39501.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-WTExwlvWutGLZL6Kj4hubTt3YzKqCIqncgOpsswwJ8M="
+      "hash": "sha256-rLY9BG6cIRIh1EVzbFmqedp657fzOvTZZEVKZlPCWOI="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-WTExwlvWutGLZL6Kj4hubTt3YzKqCIqncgOpsswwJ8M="
+      "hash": "sha256-rLY9BG6cIRIh1EVzbFmqedp657fzOvTZZEVKZlPCWOI="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-WTExwlvWutGLZL6Kj4hubTt3YzKqCIqncgOpsswwJ8M="
+      "hash": "sha256-rLY9BG6cIRIh1EVzbFmqedp657fzOvTZZEVKZlPCWOI="
     }
   },
-  "version": "1.9.1"
+  "version": "1.9.2"
 }

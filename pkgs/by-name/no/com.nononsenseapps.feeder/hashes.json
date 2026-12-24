@@ -1,18 +1,18 @@
 {
-  "apkName": "com.nononsenseapps.feeder_4191.apk",
+  "apkName": "com.nononsenseapps.feeder_4243.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-b1LBETiyMNgcyvKnP/odj88DbmvpC+hiLfo64tiu4vg="
+      "hash": "sha256-VlJAVuSIjDvbi6ykkz0kG9OpawkMf9cS+dcdNKie1bc="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-b1LBETiyMNgcyvKnP/odj88DbmvpC+hiLfo64tiu4vg="
+      "hash": "sha256-VlJAVuSIjDvbi6ykkz0kG9OpawkMf9cS+dcdNKie1bc="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-b1LBETiyMNgcyvKnP/odj88DbmvpC+hiLfo64tiu4vg="
+      "hash": "sha256-VlJAVuSIjDvbi6ykkz0kG9OpawkMf9cS+dcdNKie1bc="
     }
   },
-  "version": "2.25.0"
+  "version": "2.26.0"
 }

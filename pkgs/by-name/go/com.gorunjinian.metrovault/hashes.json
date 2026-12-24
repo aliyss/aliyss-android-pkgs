@@ -1,18 +1,18 @@
 {
-  "apkName": "com.gorunjinian.metrovault_9.apk",
+  "apkName": "com.gorunjinian.metrovault_10.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-oP8HStjIsDH4UJrOESS2gD3CnD7H8pkb73XJuHah0r0="
+      "hash": "sha256-8UlLBiazY0wQfK1i2tq2k5csQGq+iW8vyPdTStHh2IE="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-oP8HStjIsDH4UJrOESS2gD3CnD7H8pkb73XJuHah0r0="
+      "hash": "sha256-8UlLBiazY0wQfK1i2tq2k5csQGq+iW8vyPdTStHh2IE="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-oP8HStjIsDH4UJrOESS2gD3CnD7H8pkb73XJuHah0r0="
+      "hash": "sha256-8UlLBiazY0wQfK1i2tq2k5csQGq+iW8vyPdTStHh2IE="
     }
   },
-  "version": "4.0.0"
+  "version": "4.1.0"
 }

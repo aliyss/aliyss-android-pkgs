@@ -1,16 +1,16 @@
 {
   "versions": [
     {
+      "version": "4.7.5 (T\u00eatard)",
+      "versionCode": 84
+    },
+    {
       "version": "4.7.4 (T\u00eatard)",
       "versionCode": 83
     },
     {
       "version": "4.7.2 (T\u00eatard)",
       "versionCode": 81
-    },
-    {
-      "version": "4.7.1 (T\u00eatard)",
-      "versionCode": 79
     }
   ]
 }

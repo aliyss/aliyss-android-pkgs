@@ -1,18 +1,18 @@
 {
-  "apkName": "itkach.aard2_61.apk",
+  "apkName": "itkach.aard2_62.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-TY/P4ze4NB+zDECJqOxNrS8HACu1QHGY7c4m2FBho0w="
+      "hash": "sha256-s+2CXvIWXaXe/Q7RoQiaEYf6p+/gITPOUuo+laRLtFI="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-TY/P4ze4NB+zDECJqOxNrS8HACu1QHGY7c4m2FBho0w="
+      "hash": "sha256-s+2CXvIWXaXe/Q7RoQiaEYf6p+/gITPOUuo+laRLtFI="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-TY/P4ze4NB+zDECJqOxNrS8HACu1QHGY7c4m2FBho0w="
+      "hash": "sha256-s+2CXvIWXaXe/Q7RoQiaEYf6p+/gITPOUuo+laRLtFI="
     }
   },
-  "version": "0.61"
+  "version": "0.62"
 }

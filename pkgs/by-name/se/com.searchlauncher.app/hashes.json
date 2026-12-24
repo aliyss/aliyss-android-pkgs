@@ -1,18 +1,18 @@
 {
-  "apkName": "com.searchlauncher.app_315.apk",
+  "apkName": "com.searchlauncher.app_317.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-keV3z/iXIR438aPs9ihDLWrymExaP72spd3fUyfHLjE="
+      "hash": "sha256-NK6w3A3Lc3AMV/7s/f8deP84QcDKnqCmfD9LROpWNIQ="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-keV3z/iXIR438aPs9ihDLWrymExaP72spd3fUyfHLjE="
+      "hash": "sha256-NK6w3A3Lc3AMV/7s/f8deP84QcDKnqCmfD9LROpWNIQ="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-keV3z/iXIR438aPs9ihDLWrymExaP72spd3fUyfHLjE="
+      "hash": "sha256-NK6w3A3Lc3AMV/7s/f8deP84QcDKnqCmfD9LROpWNIQ="
     }
   },
-  "version": "0.1.12"
+  "version": "0.1.14"
 }

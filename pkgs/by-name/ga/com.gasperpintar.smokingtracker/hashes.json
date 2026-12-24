@@ -1,18 +1,18 @@
 {
-  "apkName": "com.gasperpintar.smokingtracker_17.apk",
+  "apkName": "com.gasperpintar.smokingtracker_18.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-wj/zQO+2HNqAA5YIdrSilBWashlfMNIGf6kkvJJsFGY="
+      "hash": "sha256-MJAZ60/S51rZE8HI++xpSQeoZIWgF7LfdMXfA7++k4s="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-wj/zQO+2HNqAA5YIdrSilBWashlfMNIGf6kkvJJsFGY="
+      "hash": "sha256-MJAZ60/S51rZE8HI++xpSQeoZIWgF7LfdMXfA7++k4s="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-wj/zQO+2HNqAA5YIdrSilBWashlfMNIGf6kkvJJsFGY="
+      "hash": "sha256-MJAZ60/S51rZE8HI++xpSQeoZIWgF7LfdMXfA7++k4s="
     }
   },
-  "version": "1.9.2"
+  "version": "2.0.0"
 }

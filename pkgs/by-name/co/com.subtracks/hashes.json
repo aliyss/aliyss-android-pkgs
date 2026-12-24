@@ -1,18 +1,18 @@
 {
-  "apkName": "com.subtracks_16.apk",
+  "apkName": "com.subtracks_17.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-2ehD3vMwFYKcB1tQOXzBtD1eHrq0yuG23AOa/U2efIo="
+      "hash": "sha256-+xHLXolI/huTAR/KxUkFwrv9EC9t5DQE7tXpkZSlehc="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-2ehD3vMwFYKcB1tQOXzBtD1eHrq0yuG23AOa/U2efIo="
+      "hash": "sha256-+xHLXolI/huTAR/KxUkFwrv9EC9t5DQE7tXpkZSlehc="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-2ehD3vMwFYKcB1tQOXzBtD1eHrq0yuG23AOa/U2efIo="
+      "hash": "sha256-+xHLXolI/huTAR/KxUkFwrv9EC9t5DQE7tXpkZSlehc="
     }
   },
-  "version": "3.2.1"
+  "version": "3.2.2"
 }

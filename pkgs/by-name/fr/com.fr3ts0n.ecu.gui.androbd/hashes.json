@@ -1,18 +1,18 @@
 {
-  "apkName": "com.fr3ts0n.ecu.gui.androbd_20710.apk",
+  "apkName": "com.fr3ts0n.ecu.gui.androbd_30002.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-cdPOzWm2RNqBaC2V/QAwyq1M6QInhZI2SGJQ2IXy1n4="
+      "hash": "sha256-kVfU54oQuLbGHgTO2hPAD+SLbiR1t0V8nAATXMtdNhg="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-cdPOzWm2RNqBaC2V/QAwyq1M6QInhZI2SGJQ2IXy1n4="
+      "hash": "sha256-kVfU54oQuLbGHgTO2hPAD+SLbiR1t0V8nAATXMtdNhg="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-cdPOzWm2RNqBaC2V/QAwyq1M6QInhZI2SGJQ2IXy1n4="
+      "hash": "sha256-kVfU54oQuLbGHgTO2hPAD+SLbiR1t0V8nAATXMtdNhg="
     }
   },
-  "version": "V2.7.10"
+  "version": "V3.0.2"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "com.ferlagod.rocinante_64.apk",
+  "apkName": "com.ferlagod.rocinante_65.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-fGudaQ1n5+WGDDIZIW8UT2ovGCejv1Xp3ANQpKDR2BY="
+      "hash": "sha256-aqFP4y510JybaacRTfUXUvgPUfePGRnEj08KVRT12MU="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-fGudaQ1n5+WGDDIZIW8UT2ovGCejv1Xp3ANQpKDR2BY="
+      "hash": "sha256-aqFP4y510JybaacRTfUXUvgPUfePGRnEj08KVRT12MU="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-fGudaQ1n5+WGDDIZIW8UT2ovGCejv1Xp3ANQpKDR2BY="
+      "hash": "sha256-aqFP4y510JybaacRTfUXUvgPUfePGRnEj08KVRT12MU="
     }
   },
-  "version": "1.4.4"
+  "version": "1.4.5"
 }

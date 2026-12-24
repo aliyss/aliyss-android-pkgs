@@ -1,18 +1,18 @@
 {
-  "apkName": "com.qfs.pagan_185.apk",
+  "apkName": "com.qfs.pagan_186.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-69HafvCfy2oHZM1bwRQD03OPgsbPmJtyjBHzxEe6kjA="
+      "hash": "sha256-TnrnG+Fw3xsiU3ZO0a9u5W5XzCIIaMo//nX0f599CKk="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-69HafvCfy2oHZM1bwRQD03OPgsbPmJtyjBHzxEe6kjA="
+      "hash": "sha256-TnrnG+Fw3xsiU3ZO0a9u5W5XzCIIaMo//nX0f599CKk="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-69HafvCfy2oHZM1bwRQD03OPgsbPmJtyjBHzxEe6kjA="
+      "hash": "sha256-TnrnG+Fw3xsiU3ZO0a9u5W5XzCIIaMo//nX0f599CKk="
     }
   },
-  "version": "1.8.40"
+  "version": "1.8.41"
 }

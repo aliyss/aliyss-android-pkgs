@@ -1,18 +1,18 @@
 {
-  "apkName": "org.handmadeideas.floccus_5014000.apk",
+  "apkName": "org.handmadeideas.floccus_5015000.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-qGaM0O8ykKEnbJF3rgVIq67NNWLI1xeBQ4siJh47riQ="
+      "hash": "sha256-ixLSnLERsnPOK3ACIXpiiGhDlzrzOIUSNBNRswLOqyk="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-qGaM0O8ykKEnbJF3rgVIq67NNWLI1xeBQ4siJh47riQ="
+      "hash": "sha256-ixLSnLERsnPOK3ACIXpiiGhDlzrzOIUSNBNRswLOqyk="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-qGaM0O8ykKEnbJF3rgVIq67NNWLI1xeBQ4siJh47riQ="
+      "hash": "sha256-ixLSnLERsnPOK3ACIXpiiGhDlzrzOIUSNBNRswLOqyk="
     }
   },
-  "version": "5.14.0"
+  "version": "5.15.0"
 }

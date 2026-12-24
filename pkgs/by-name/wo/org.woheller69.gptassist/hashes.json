@@ -1,18 +1,18 @@
 {
-  "apkName": "org.woheller69.gptassist_240.apk",
+  "apkName": "org.woheller69.gptassist_250.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-ufYBFR7Z/5n+XHp29yE7LAdLIVXwMAlBacoIGe+nL4I="
+      "hash": "sha256-vBKdrVKt6DUZJ/4zayVz+FaS8jhQTcJccVAX1OmGS3M="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ufYBFR7Z/5n+XHp29yE7LAdLIVXwMAlBacoIGe+nL4I="
+      "hash": "sha256-vBKdrVKt6DUZJ/4zayVz+FaS8jhQTcJccVAX1OmGS3M="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ufYBFR7Z/5n+XHp29yE7LAdLIVXwMAlBacoIGe+nL4I="
+      "hash": "sha256-vBKdrVKt6DUZJ/4zayVz+FaS8jhQTcJccVAX1OmGS3M="
     }
   },
-  "version": "2.40"
+  "version": "2.50"
 }

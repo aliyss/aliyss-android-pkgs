@@ -1,18 +1,18 @@
 {
-  "apkName": "com.owncloud.android_48000401.apk",
+  "apkName": "com.owncloud.android_50000000.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-BXsB9l6vIRxFIYM7L4AZnwDcuX5YdtaTTP1o9wrTSrw="
+      "hash": "sha256-w/5f1EQzQ6pA3C8rQXj3TqBETXFpSEP6rfmAY7JvlDw="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-BXsB9l6vIRxFIYM7L4AZnwDcuX5YdtaTTP1o9wrTSrw="
+      "hash": "sha256-w/5f1EQzQ6pA3C8rQXj3TqBETXFpSEP6rfmAY7JvlDw="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-BXsB9l6vIRxFIYM7L4AZnwDcuX5YdtaTTP1o9wrTSrw="
+      "hash": "sha256-w/5f1EQzQ6pA3C8rQXj3TqBETXFpSEP6rfmAY7JvlDw="
     }
   },
-  "version": "5.0.0-beta.1"
+  "version": "5.0.0"
 }
