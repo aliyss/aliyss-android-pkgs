@@ -1,18 +1,18 @@
 {
-  "apkName": "app.lawnchair_1500020300.apk",
+  "apkName": "app.lawnchair_1600020100.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-1CANCYUWn9ebob0iXWU/Ki/ntQqgfLDQXKZMdiP4YFk="
+      "hash": "sha256-5cRKZJkz4/ZdqJmWiFv4GuCEtcmqd+3SXUNqlBZTsHg="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-1CANCYUWn9ebob0iXWU/Ki/ntQqgfLDQXKZMdiP4YFk="
+      "hash": "sha256-5cRKZJkz4/ZdqJmWiFv4GuCEtcmqd+3SXUNqlBZTsHg="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-1CANCYUWn9ebob0iXWU/Ki/ntQqgfLDQXKZMdiP4YFk="
+      "hash": "sha256-5cRKZJkz4/ZdqJmWiFv4GuCEtcmqd+3SXUNqlBZTsHg="
     }
   },
-  "version": "15.Beta 3"
+  "version": "16.Beta 1"
 }

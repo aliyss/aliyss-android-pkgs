@@ -1,18 +1,18 @@
 {
-  "apkName": "org.cryptomator_3263.apk",
+  "apkName": "org.cryptomator_3293.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-iYoo06ZbCENlBD+t7544wmcZ8yR2bHmIfSZ97nBRuXA="
+      "hash": "sha256-s1zwQ5VxEQ0KYYKQeyYYN9Y9I64nQ2LAZONvzNySos8="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-iYoo06ZbCENlBD+t7544wmcZ8yR2bHmIfSZ97nBRuXA="
+      "hash": "sha256-s1zwQ5VxEQ0KYYKQeyYYN9Y9I64nQ2LAZONvzNySos8="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-iYoo06ZbCENlBD+t7544wmcZ8yR2bHmIfSZ97nBRuXA="
+      "hash": "sha256-s1zwQ5VxEQ0KYYKQeyYYN9Y9I64nQ2LAZONvzNySos8="
     }
   },
-  "version": "3.1.0"
+  "version": "3.2.0"
 }
