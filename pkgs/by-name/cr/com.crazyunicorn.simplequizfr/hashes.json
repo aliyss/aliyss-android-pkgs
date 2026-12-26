@@ -1,18 +1,18 @@
 {
-  "apkName": "com.crazyunicorn.simplequizfr_22.apk",
+  "apkName": "com.crazyunicorn.simplequizfr_23.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-Wt5o1hqpWfOox0Dfowf3T8vBonNv6y2iMsG6D9+CxtA="
+      "hash": "sha256-lv/sXDK1dNuqEnyGO6cjZHLHtzROQUj9Uf6v5pBk95c="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Wt5o1hqpWfOox0Dfowf3T8vBonNv6y2iMsG6D9+CxtA="
+      "hash": "sha256-lv/sXDK1dNuqEnyGO6cjZHLHtzROQUj9Uf6v5pBk95c="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Wt5o1hqpWfOox0Dfowf3T8vBonNv6y2iMsG6D9+CxtA="
+      "hash": "sha256-lv/sXDK1dNuqEnyGO6cjZHLHtzROQUj9Uf6v5pBk95c="
     }
   },
-  "version": "2026.12.12"
+  "version": "2026.12.19"
 }

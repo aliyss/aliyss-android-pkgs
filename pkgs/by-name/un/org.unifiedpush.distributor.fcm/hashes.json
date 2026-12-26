@@ -1,18 +1,18 @@
 {
-  "apkName": "org.unifiedpush.distributor.fcm_27.apk",
+  "apkName": "org.unifiedpush.distributor.fcm_29.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-NHeni+MIoSyztViDrlaGlyRyhR73VielQTcsCC/zSL4="
+      "hash": "sha256-QlcLwv1P2PwRQwO9U36YykJJ5CYT4nDMy+Dp314MatU="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-NHeni+MIoSyztViDrlaGlyRyhR73VielQTcsCC/zSL4="
+      "hash": "sha256-QlcLwv1P2PwRQwO9U36YykJJ5CYT4nDMy+Dp314MatU="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-NHeni+MIoSyztViDrlaGlyRyhR73VielQTcsCC/zSL4="
+      "hash": "sha256-QlcLwv1P2PwRQwO9U36YykJJ5CYT4nDMy+Dp314MatU="
     }
   },
-  "version": "2.1.2"
+  "version": "2.2.0"
 }
