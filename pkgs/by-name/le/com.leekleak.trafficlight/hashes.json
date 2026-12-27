@@ -1,18 +1,18 @@
 {
-  "apkName": "com.leekleak.trafficlight_59.apk",
+  "apkName": "com.leekleak.trafficlight_60.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-b2jtd5ML4RRGNkxPc6DddFZKDQPOSBs3t0LtNqOGoOs="
+      "hash": "sha256-3FG1COxtLQ5ITpA5tJgbu/tK4LmypncFlCQN6PAcDi8="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-b2jtd5ML4RRGNkxPc6DddFZKDQPOSBs3t0LtNqOGoOs="
+      "hash": "sha256-3FG1COxtLQ5ITpA5tJgbu/tK4LmypncFlCQN6PAcDi8="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-b2jtd5ML4RRGNkxPc6DddFZKDQPOSBs3t0LtNqOGoOs="
+      "hash": "sha256-3FG1COxtLQ5ITpA5tJgbu/tK4LmypncFlCQN6PAcDi8="
     }
   },
-  "version": "3.4.5"
+  "version": "4.0"
 }

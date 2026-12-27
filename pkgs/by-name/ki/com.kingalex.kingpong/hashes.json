@@ -1,18 +1,18 @@
 {
-  "apkName": "com.kingalex.kingpong_8.apk",
+  "apkName": "com.kingalex.kingpong_9.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-zrqx5O1S38VL7QVYQPttZlm4eHd2+iFNnLFgoRpU2cQ="
+      "hash": "sha256-Q9X6nt+F0FSUVOSsIFPuyd77MPaO3ykIQPn0KB3N/uQ="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-zrqx5O1S38VL7QVYQPttZlm4eHd2+iFNnLFgoRpU2cQ="
+      "hash": "sha256-Q9X6nt+F0FSUVOSsIFPuyd77MPaO3ykIQPn0KB3N/uQ="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-zrqx5O1S38VL7QVYQPttZlm4eHd2+iFNnLFgoRpU2cQ="
+      "hash": "sha256-Q9X6nt+F0FSUVOSsIFPuyd77MPaO3ykIQPn0KB3N/uQ="
     }
   },
-  "version": "2.0.0"
+  "version": "2.0.1"
 }

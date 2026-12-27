@@ -1,18 +1,18 @@
 {
-  "apkName": "com.samyak.iptvminepro_14.apk",
+  "apkName": "com.samyak.iptvminepro_20.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-FIc2L8ejBcwiK4a1F8bLA3Euasf2Mo3zSci5lKwToVs="
+      "hash": "sha256-ne0h79VKj1cnIZrPd+e/dVuBPtYrlpRs1WxgAmNy+Uo="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-FIc2L8ejBcwiK4a1F8bLA3Euasf2Mo3zSci5lKwToVs="
+      "hash": "sha256-ne0h79VKj1cnIZrPd+e/dVuBPtYrlpRs1WxgAmNy+Uo="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-FIc2L8ejBcwiK4a1F8bLA3Euasf2Mo3zSci5lKwToVs="
+      "hash": "sha256-ne0h79VKj1cnIZrPd+e/dVuBPtYrlpRs1WxgAmNy+Uo="
     }
   },
-  "version": "1.1.4"
+  "version": "1.2.0"
 }

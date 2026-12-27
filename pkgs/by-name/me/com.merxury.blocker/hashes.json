@@ -1,18 +1,18 @@
 {
-  "apkName": "com.merxury.blocker_7105.apk",
+  "apkName": "com.merxury.blocker_7108.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-rL18t/co4pYcPsamo8rOKtY+292VVGSrKHauOZGxhhA="
+      "hash": "sha256-gRrgY7eXQ4IBLw9IWwE1Gh7P/5sqNbBL4B0eCNpqK8Q="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-rL18t/co4pYcPsamo8rOKtY+292VVGSrKHauOZGxhhA="
+      "hash": "sha256-gRrgY7eXQ4IBLw9IWwE1Gh7P/5sqNbBL4B0eCNpqK8Q="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-rL18t/co4pYcPsamo8rOKtY+292VVGSrKHauOZGxhhA="
+      "hash": "sha256-gRrgY7eXQ4IBLw9IWwE1Gh7P/5sqNbBL4B0eCNpqK8Q="
     }
   },
-  "version": "3.0.7105"
+  "version": "3.0.7108"
 }

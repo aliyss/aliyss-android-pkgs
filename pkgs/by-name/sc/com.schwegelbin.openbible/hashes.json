@@ -1,18 +1,18 @@
 {
-  "apkName": "com.schwegelbin.openbible_49.apk",
+  "apkName": "com.schwegelbin.openbible_50.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-g2WSGOh9OgO9kXOHrqwXhlWSfrPXz5phDg+LkVUuBLg="
+      "hash": "sha256-yHDrii6suTWlLteBiOfvlC0+IJ78nNu/f4weSCdjyFc="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-g2WSGOh9OgO9kXOHrqwXhlWSfrPXz5phDg+LkVUuBLg="
+      "hash": "sha256-yHDrii6suTWlLteBiOfvlC0+IJ78nNu/f4weSCdjyFc="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-g2WSGOh9OgO9kXOHrqwXhlWSfrPXz5phDg+LkVUuBLg="
+      "hash": "sha256-yHDrii6suTWlLteBiOfvlC0+IJ78nNu/f4weSCdjyFc="
     }
   },
-  "version": "3.5.0"
+  "version": "3.5.1"
 }

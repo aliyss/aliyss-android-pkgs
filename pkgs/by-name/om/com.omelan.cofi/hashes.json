@@ -1,18 +1,18 @@
 {
-  "apkName": "com.omelan.cofi_176.apk",
+  "apkName": "com.omelan.cofi_212.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-Y9Ua89KDF2uoTB6qKkSoQpLTPMsPbBO1qs1CmEG1PQ0="
+      "hash": "sha256-V1run3XFqcpAEqZ2Gqr69DieSYTgGO1gf4IXGDEPbPM="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Y9Ua89KDF2uoTB6qKkSoQpLTPMsPbBO1qs1CmEG1PQ0="
+      "hash": "sha256-V1run3XFqcpAEqZ2Gqr69DieSYTgGO1gf4IXGDEPbPM="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Y9Ua89KDF2uoTB6qKkSoQpLTPMsPbBO1qs1CmEG1PQ0="
+      "hash": "sha256-V1run3XFqcpAEqZ2Gqr69DieSYTgGO1gf4IXGDEPbPM="
     }
   },
-  "version": "1.21.5"
+  "version": "1.22.3"
 }

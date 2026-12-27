@@ -1,18 +1,18 @@
 {
-  "apkName": "com.starry.myne_510.apk",
+  "apkName": "com.starry.myne_520.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-tJSaL/lTD5rBxk+eXqc4Q5EKAyhqG7VASWw8+OHGMMs="
+      "hash": "sha256-dCb4dCfYaEgkc/6VUJYMzhCKsdVou6ye6mnOw6pW27I="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-tJSaL/lTD5rBxk+eXqc4Q5EKAyhqG7VASWw8+OHGMMs="
+      "hash": "sha256-dCb4dCfYaEgkc/6VUJYMzhCKsdVou6ye6mnOw6pW27I="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-tJSaL/lTD5rBxk+eXqc4Q5EKAyhqG7VASWw8+OHGMMs="
+      "hash": "sha256-dCb4dCfYaEgkc/6VUJYMzhCKsdVou6ye6mnOw6pW27I="
     }
   },
-  "version": "5.1.0"
+  "version": "5.2.0"
 }

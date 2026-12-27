@@ -1,18 +1,18 @@
 {
-  "apkName": "com.kitsumed.shizucallrecorder_20.apk",
+  "apkName": "com.kitsumed.shizucallrecorder_21.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-s2AIrx0KAyiHHF5tVdY17jzJyj/tfn6kkg8yQ5d38uU="
+      "hash": "sha256-lLhN8Ms0fFC4h/9UmRgEc6RJ4pce25ItSQA3mGx1zH4="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-s2AIrx0KAyiHHF5tVdY17jzJyj/tfn6kkg8yQ5d38uU="
+      "hash": "sha256-lLhN8Ms0fFC4h/9UmRgEc6RJ4pce25ItSQA3mGx1zH4="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-s2AIrx0KAyiHHF5tVdY17jzJyj/tfn6kkg8yQ5d38uU="
+      "hash": "sha256-lLhN8Ms0fFC4h/9UmRgEc6RJ4pce25ItSQA3mGx1zH4="
     }
   },
-  "version": "2.0.0"
+  "version": "2.1.0"
 }

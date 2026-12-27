@@ -1,18 +1,18 @@
 {
-  "apkName": "com.popovicialinc.gama_13.apk",
+  "apkName": "com.popovicialinc.gama_14.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-glpvCuX/EbpN3pcw/+VvOycJa4YnRAqDYCnc9PW7nIk="
+      "hash": "sha256-b6MQba0beR15LmQpHWfygNm4EY8tFKTBqD2hWUEAO1w="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-glpvCuX/EbpN3pcw/+VvOycJa4YnRAqDYCnc9PW7nIk="
+      "hash": "sha256-b6MQba0beR15LmQpHWfygNm4EY8tFKTBqD2hWUEAO1w="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-glpvCuX/EbpN3pcw/+VvOycJa4YnRAqDYCnc9PW7nIk="
+      "hash": "sha256-b6MQba0beR15LmQpHWfygNm4EY8tFKTBqD2hWUEAO1w="
     }
   },
-  "version": "1.4"
+  "version": "1.4.1"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "org.kde.kdeconnect_tp_13706.apk",
+  "apkName": "org.kde.kdeconnect_tp_13708.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-qSIFkBEw+GymaqrR0B7+QQ8rhmKCElpWCuLqIkwF31Q="
+      "hash": "sha256-D9AOH+0IG4DlVC7PcTIHI36Ep3w37RJTkpssnDyw8z0="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-qSIFkBEw+GymaqrR0B7+QQ8rhmKCElpWCuLqIkwF31Q="
+      "hash": "sha256-D9AOH+0IG4DlVC7PcTIHI36Ep3w37RJTkpssnDyw8z0="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-qSIFkBEw+GymaqrR0B7+QQ8rhmKCElpWCuLqIkwF31Q="
+      "hash": "sha256-D9AOH+0IG4DlVC7PcTIHI36Ep3w37RJTkpssnDyw8z0="
     }
   },
-  "version": "1.37.6"
+  "version": "1.37.8"
 }

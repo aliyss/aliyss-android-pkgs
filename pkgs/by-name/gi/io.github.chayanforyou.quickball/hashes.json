@@ -1,18 +1,18 @@
 {
-  "apkName": "io.github.chayanforyou.quickball_26.apk",
+  "apkName": "io.github.chayanforyou.quickball_27.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-U8JDMjaZQLaLbVHQP1Li0FiM0nz/yTOx6xmhzoUzCOU="
+      "hash": "sha256-+jswOdE9ODwQTsyzr0Jywlz+SPqT17b14Los1V2QlJc="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-U8JDMjaZQLaLbVHQP1Li0FiM0nz/yTOx6xmhzoUzCOU="
+      "hash": "sha256-+jswOdE9ODwQTsyzr0Jywlz+SPqT17b14Los1V2QlJc="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-U8JDMjaZQLaLbVHQP1Li0FiM0nz/yTOx6xmhzoUzCOU="
+      "hash": "sha256-+jswOdE9ODwQTsyzr0Jywlz+SPqT17b14Los1V2QlJc="
     }
   },
-  "version": "6.2.0"
+  "version": "6.3.0"
 }

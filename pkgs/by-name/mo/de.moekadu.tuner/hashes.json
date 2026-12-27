@@ -1,18 +1,18 @@
 {
-  "apkName": "de.moekadu.tuner_53.apk",
+  "apkName": "de.moekadu.tuner_54.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-XQszYDwx4Ff+wKfiDUEjWZ75/e58pW4OJG4E6cvHG/Y="
+      "hash": "sha256-5rvw6NvFPZjx7Tz6jsT+yDqRwyUZ8Owc/fd8h2jSYoU="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-XQszYDwx4Ff+wKfiDUEjWZ75/e58pW4OJG4E6cvHG/Y="
+      "hash": "sha256-5rvw6NvFPZjx7Tz6jsT+yDqRwyUZ8Owc/fd8h2jSYoU="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-XQszYDwx4Ff+wKfiDUEjWZ75/e58pW4OJG4E6cvHG/Y="
+      "hash": "sha256-5rvw6NvFPZjx7Tz6jsT+yDqRwyUZ8Owc/fd8h2jSYoU="
     }
   },
-  "version": "10.1.0"
+  "version": "10.1.1"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "com.cointrend_10305.apk",
+  "apkName": "com.cointrend_10400.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-7xCgWtT+Tn60nGzPi1l4opqenO9X83Pws6HMTedGHFw="
+      "hash": "sha256-6q6woMSlOedmHk6NpH8YMX8b+9gKKGW06LtVCRASgOw="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-7xCgWtT+Tn60nGzPi1l4opqenO9X83Pws6HMTedGHFw="
+      "hash": "sha256-6q6woMSlOedmHk6NpH8YMX8b+9gKKGW06LtVCRASgOw="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-7xCgWtT+Tn60nGzPi1l4opqenO9X83Pws6HMTedGHFw="
+      "hash": "sha256-6q6woMSlOedmHk6NpH8YMX8b+9gKKGW06LtVCRASgOw="
     }
   },
-  "version": "1.3.5"
+  "version": "1.4.0"
 }

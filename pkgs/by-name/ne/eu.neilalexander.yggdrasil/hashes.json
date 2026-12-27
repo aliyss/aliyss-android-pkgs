@@ -1,18 +1,18 @@
 {
-  "apkName": "eu.neilalexander.yggdrasil_22.apk",
+  "apkName": "eu.neilalexander.yggdrasil_23.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-eY6nvT6Ip2cCIFr3Amy2PSqoKcSDf4MCZzUbfuGisk0="
+      "hash": "sha256-xAOt9fan8BVuvGMJ8OQruWop8zwEJ2wyCwVTT7+di8I="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-eY6nvT6Ip2cCIFr3Amy2PSqoKcSDf4MCZzUbfuGisk0="
+      "hash": "sha256-xAOt9fan8BVuvGMJ8OQruWop8zwEJ2wyCwVTT7+di8I="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-eY6nvT6Ip2cCIFr3Amy2PSqoKcSDf4MCZzUbfuGisk0="
+      "hash": "sha256-xAOt9fan8BVuvGMJ8OQruWop8zwEJ2wyCwVTT7+di8I="
     }
   },
-  "version": "0.1-022"
+  "version": "0.1-023"
 }

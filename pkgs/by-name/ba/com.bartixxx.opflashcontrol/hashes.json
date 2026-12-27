@@ -1,18 +1,18 @@
 {
-  "apkName": "com.bartixxx.opflashcontrol_51.apk",
+  "apkName": "com.bartixxx.opflashcontrol_53.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-ron0JOcqVmTBSNqUk/i8o4KW5DUmIJ1DyToqbmDo37w="
+      "hash": "sha256-QuK9EzJYe8/wsb4AHF91lrhPKLSg7mcdMaHwpkBB2vc="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ron0JOcqVmTBSNqUk/i8o4KW5DUmIJ1DyToqbmDo37w="
+      "hash": "sha256-QuK9EzJYe8/wsb4AHF91lrhPKLSg7mcdMaHwpkBB2vc="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ron0JOcqVmTBSNqUk/i8o4KW5DUmIJ1DyToqbmDo37w="
+      "hash": "sha256-QuK9EzJYe8/wsb4AHF91lrhPKLSg7mcdMaHwpkBB2vc="
     }
   },
-  "version": "1.6.3"
+  "version": "1.6.5"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "com.ghostsq.commander_480.apk",
+  "apkName": "com.ghostsq.commander_481.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-1LES3kv+WVtgy6zIIRVkBqUCoQJ03hhbsbi6Ytebl3U="
+      "hash": "sha256-EvhyhOI+CWuh1GUUyXXIlphxbX2dqR0r0HR+3OF9e2g="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-1LES3kv+WVtgy6zIIRVkBqUCoQJ03hhbsbi6Ytebl3U="
+      "hash": "sha256-EvhyhOI+CWuh1GUUyXXIlphxbX2dqR0r0HR+3OF9e2g="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-1LES3kv+WVtgy6zIIRVkBqUCoQJ03hhbsbi6Ytebl3U="
+      "hash": "sha256-EvhyhOI+CWuh1GUUyXXIlphxbX2dqR0r0HR+3OF9e2g="
     }
   },
-  "version": "1.64.2b5"
+  "version": "1.64.2b6"
 }

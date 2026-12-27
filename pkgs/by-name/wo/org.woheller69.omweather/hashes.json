@@ -1,18 +1,18 @@
 {
-  "apkName": "org.woheller69.omweather_50.apk",
+  "apkName": "org.woheller69.omweather_51.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-BbypgO3LeANa/YySWX3fvxSb80Qbnyx5foLk9Ut+q8c="
+      "hash": "sha256-5gmL/Lh2oS1FAQbwjsmwgpNzi6GTUhD9U+0OM2C5raU="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-BbypgO3LeANa/YySWX3fvxSb80Qbnyx5foLk9Ut+q8c="
+      "hash": "sha256-5gmL/Lh2oS1FAQbwjsmwgpNzi6GTUhD9U+0OM2C5raU="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-BbypgO3LeANa/YySWX3fvxSb80Qbnyx5foLk9Ut+q8c="
+      "hash": "sha256-5gmL/Lh2oS1FAQbwjsmwgpNzi6GTUhD9U+0OM2C5raU="
     }
   },
-  "version": "5.0"
+  "version": "5.1"
 }

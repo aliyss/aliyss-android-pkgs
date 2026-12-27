@@ -1,18 +1,18 @@
 {
-  "apkName": "org.tasks_151414.apk",
+  "apkName": "org.tasks_151504.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-/dQhhnZkcUAnVwYBil6PfvlAR9c71AolxNt1z8ChFhE="
+      "hash": "sha256-WNkR7wAg4zb9m41coJ8PP9Pk7w4ltc91SkGH5vJVpts="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-/dQhhnZkcUAnVwYBil6PfvlAR9c71AolxNt1z8ChFhE="
+      "hash": "sha256-WNkR7wAg4zb9m41coJ8PP9Pk7w4ltc91SkGH5vJVpts="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-/dQhhnZkcUAnVwYBil6PfvlAR9c71AolxNt1z8ChFhE="
+      "hash": "sha256-WNkR7wAg4zb9m41coJ8PP9Pk7w4ltc91SkGH5vJVpts="
     }
   },
-  "version": "15.14.2"
+  "version": "15.15"
 }

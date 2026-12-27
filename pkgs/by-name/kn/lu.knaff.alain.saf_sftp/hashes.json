@@ -1,18 +1,18 @@
 {
-  "apkName": "lu.knaff.alain.saf_sftp_229.apk",
+  "apkName": "lu.knaff.alain.saf_sftp_230.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-uYyaxiZLShLXWKAtOrwTmqmSNe8BUxcvxkdIzlU2H3w="
+      "hash": "sha256-EvxL+W5tL3Z5SbgspGYpTIVCoqrRRC/gAwU6dmTnDcw="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-uYyaxiZLShLXWKAtOrwTmqmSNe8BUxcvxkdIzlU2H3w="
+      "hash": "sha256-EvxL+W5tL3Z5SbgspGYpTIVCoqrRRC/gAwU6dmTnDcw="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-uYyaxiZLShLXWKAtOrwTmqmSNe8BUxcvxkdIzlU2H3w="
+      "hash": "sha256-EvxL+W5tL3Z5SbgspGYpTIVCoqrRRC/gAwU6dmTnDcw="
     }
   },
-  "version": "0.2.29"
+  "version": "0.2.30"
 }

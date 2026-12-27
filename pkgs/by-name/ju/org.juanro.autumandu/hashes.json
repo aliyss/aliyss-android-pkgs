@@ -1,18 +1,18 @@
 {
-  "apkName": "org.juanro.autumandu_610.apk",
+  "apkName": "org.juanro.autumandu_611.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-c0/SQLLwJgB/xPRDTyx1IHRW9dKTTUmTCUfrTAJGQYw="
+      "hash": "sha256-OL0cEktj2IV/A6tZ4VFs+dd4K/t7hjEBqwkax8JQecg="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-c0/SQLLwJgB/xPRDTyx1IHRW9dKTTUmTCUfrTAJGQYw="
+      "hash": "sha256-OL0cEktj2IV/A6tZ4VFs+dd4K/t7hjEBqwkax8JQecg="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-c0/SQLLwJgB/xPRDTyx1IHRW9dKTTUmTCUfrTAJGQYw="
+      "hash": "sha256-OL0cEktj2IV/A6tZ4VFs+dd4K/t7hjEBqwkax8JQecg="
     }
   },
-  "version": "6.1.0"
+  "version": "6.1.1"
 }

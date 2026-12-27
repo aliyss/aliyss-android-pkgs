@@ -1,18 +1,18 @@
 {
-  "apkName": "com.freerdp.afreerdp_3340109.apk",
+  "apkName": "com.freerdp.afreerdp_3350009.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-6epLEt8Y2assCzPC+5sJHjmOxND37oO74v806MnuqGk="
+      "hash": "sha256-ESK7nFfCalCTUo9hHAuDwcRQ0Of56Nat6z1/JkWRsaQ="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-6epLEt8Y2assCzPC+5sJHjmOxND37oO74v806MnuqGk="
+      "hash": "sha256-ESK7nFfCalCTUo9hHAuDwcRQ0Of56Nat6z1/JkWRsaQ="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-6epLEt8Y2assCzPC+5sJHjmOxND37oO74v806MnuqGk="
+      "hash": "sha256-ESK7nFfCalCTUo9hHAuDwcRQ0Of56Nat6z1/JkWRsaQ="
     }
   },
-  "version": "3.34.1"
+  "version": "3.35.0"
 }

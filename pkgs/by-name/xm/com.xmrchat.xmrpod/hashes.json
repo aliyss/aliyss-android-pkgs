@@ -1,18 +1,18 @@
 {
-  "apkName": "com.xmrchat.xmrpod_25.apk",
+  "apkName": "com.xmrchat.xmrpod_26.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-xiWQbGr1dHWYVG8uucpu4rjqTob+08mce7ipKYFW6Tk="
+      "hash": "sha256-SkDN2ScxeLl4+4kaCpg559xZsTXkYmqnVVIXB1zoJXs="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-xiWQbGr1dHWYVG8uucpu4rjqTob+08mce7ipKYFW6Tk="
+      "hash": "sha256-SkDN2ScxeLl4+4kaCpg559xZsTXkYmqnVVIXB1zoJXs="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-xiWQbGr1dHWYVG8uucpu4rjqTob+08mce7ipKYFW6Tk="
+      "hash": "sha256-SkDN2ScxeLl4+4kaCpg559xZsTXkYmqnVVIXB1zoJXs="
     }
   },
-  "version": "0.1.24"
+  "version": "0.1.25"
 }

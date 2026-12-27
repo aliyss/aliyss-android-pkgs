@@ -1,18 +1,18 @@
 {
-  "apkName": "com.chooloo.www.koler_82.apk",
+  "apkName": "com.chooloo.www.koler_83.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-PDV2bBuYiyr0hcOgP/CNHjBC/rdrQLLc21RIGq+cWhE="
+      "hash": "sha256-7k8fXmvX7j106CC+dUgGnMKNu23b+9JDvBZNHtYtrl4="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-PDV2bBuYiyr0hcOgP/CNHjBC/rdrQLLc21RIGq+cWhE="
+      "hash": "sha256-7k8fXmvX7j106CC+dUgGnMKNu23b+9JDvBZNHtYtrl4="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-PDV2bBuYiyr0hcOgP/CNHjBC/rdrQLLc21RIGq+cWhE="
+      "hash": "sha256-7k8fXmvX7j106CC+dUgGnMKNu23b+9JDvBZNHtYtrl4="
     }
   },
-  "version": "v1.6.1"
+  "version": "v1.7.0"
 }

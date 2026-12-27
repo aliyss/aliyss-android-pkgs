@@ -1,18 +1,18 @@
 {
-  "apkName": "com.tunefriend.app_64.apk",
+  "apkName": "com.tunefriend.app_66.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-nUeYgzHCm09b09DzAIf+9lilE3lOgl2HkzQkDQFBv8A="
+      "hash": "sha256-bPjflKSmQ4E4QqoN12VEJGHRSJ5EQ+sFCAOBS3tEH/w="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-nUeYgzHCm09b09DzAIf+9lilE3lOgl2HkzQkDQFBv8A="
+      "hash": "sha256-bPjflKSmQ4E4QqoN12VEJGHRSJ5EQ+sFCAOBS3tEH/w="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-nUeYgzHCm09b09DzAIf+9lilE3lOgl2HkzQkDQFBv8A="
+      "hash": "sha256-bPjflKSmQ4E4QqoN12VEJGHRSJ5EQ+sFCAOBS3tEH/w="
     }
   },
-  "version": "2.47"
+  "version": "2.49"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "io.ente.auth_1118.apk",
+  "apkName": "io.ente.auth_1158.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-sNFMJJ1lY3HbqUVqnIjMyrqcloArHaZ9aUG6EkmEadk="
+      "hash": "sha256-nrM8xJVDsSCD3LrKNeSalprzbjrWXVIlnQCAyMWySro="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-sNFMJJ1lY3HbqUVqnIjMyrqcloArHaZ9aUG6EkmEadk="
+      "hash": "sha256-nrM8xJVDsSCD3LrKNeSalprzbjrWXVIlnQCAyMWySro="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-sNFMJJ1lY3HbqUVqnIjMyrqcloArHaZ9aUG6EkmEadk="
+      "hash": "sha256-nrM8xJVDsSCD3LrKNeSalprzbjrWXVIlnQCAyMWySro="
     }
   },
-  "version": "4.4.26"
+  "version": "4.4.27"
 }

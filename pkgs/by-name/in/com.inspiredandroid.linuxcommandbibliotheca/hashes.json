@@ -1,18 +1,18 @@
 {
-  "apkName": "com.inspiredandroid.linuxcommandbibliotheca_176.apk",
+  "apkName": "com.inspiredandroid.linuxcommandbibliotheca_177.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-j4w3tonsz/tb3NTqlhK/o7qu9UOuN88C+zvd3DkjYHI="
+      "hash": "sha256-DfLzSmFgrkpzt0qj4FaivasmhRjccgDZ8mcd+6YA42g="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-j4w3tonsz/tb3NTqlhK/o7qu9UOuN88C+zvd3DkjYHI="
+      "hash": "sha256-DfLzSmFgrkpzt0qj4FaivasmhRjccgDZ8mcd+6YA42g="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-j4w3tonsz/tb3NTqlhK/o7qu9UOuN88C+zvd3DkjYHI="
+      "hash": "sha256-DfLzSmFgrkpzt0qj4FaivasmhRjccgDZ8mcd+6YA42g="
     }
   },
-  "version": "4.9.2"
+  "version": "4.9.3"
 }

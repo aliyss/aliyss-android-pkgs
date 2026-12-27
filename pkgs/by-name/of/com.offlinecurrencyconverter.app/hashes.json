@@ -1,18 +1,18 @@
 {
-  "apkName": "com.offlinecurrencyconverter.app_12.apk",
+  "apkName": "com.offlinecurrencyconverter.app_13.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-bfe8doz2ZRyoE2TCqI2oZCrH4V7gJDeKOGpq+zAmUeE="
+      "hash": "sha256-/MMMAONj2A2IDwlajdi6C7D2Q2uClS8SeoLjxprDXhs="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-bfe8doz2ZRyoE2TCqI2oZCrH4V7gJDeKOGpq+zAmUeE="
+      "hash": "sha256-/MMMAONj2A2IDwlajdi6C7D2Q2uClS8SeoLjxprDXhs="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-bfe8doz2ZRyoE2TCqI2oZCrH4V7gJDeKOGpq+zAmUeE="
+      "hash": "sha256-/MMMAONj2A2IDwlajdi6C7D2Q2uClS8SeoLjxprDXhs="
     }
   },
-  "version": "0.8.3"
+  "version": "0.8.4"
 }
