@@ -1,6 +1,22 @@
 {
   "versions": [
     {
+      "version": "1.0.89",
+      "versionCode": 8904
+    },
+    {
+      "version": "1.0.89",
+      "versionCode": 8903
+    },
+    {
+      "version": "1.0.89",
+      "versionCode": 8902
+    },
+    {
+      "version": "1.0.89",
+      "versionCode": 8901
+    },
+    {
       "version": "1.0.88",
       "versionCode": 8804
     },
@@ -31,22 +47,6 @@
     {
       "version": "1.0.87",
       "versionCode": 8701
-    },
-    {
-      "version": "1.0.86",
-      "versionCode": 8604
-    },
-    {
-      "version": "1.0.86",
-      "versionCode": 8603
-    },
-    {
-      "version": "1.0.86",
-      "versionCode": 8602
-    },
-    {
-      "version": "1.0.86",
-      "versionCode": 8601
     }
   ]
 }

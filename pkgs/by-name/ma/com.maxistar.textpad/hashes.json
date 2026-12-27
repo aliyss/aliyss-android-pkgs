@@ -1,18 +1,18 @@
 {
-  "apkName": "com.maxistar.textpad_65.apk",
+  "apkName": "com.maxistar.textpad_66.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-lrQ93Hv9d9rzBpcK7TI4wZiu7WztGZPnFy3nnY2Xjgs="
+      "hash": "sha256-0Rz20b3EOT9BSiAkphwpHax7oXdf/hKanPOj3j+R2Jo="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-lrQ93Hv9d9rzBpcK7TI4wZiu7WztGZPnFy3nnY2Xjgs="
+      "hash": "sha256-0Rz20b3EOT9BSiAkphwpHax7oXdf/hKanPOj3j+R2Jo="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-lrQ93Hv9d9rzBpcK7TI4wZiu7WztGZPnFy3nnY2Xjgs="
+      "hash": "sha256-0Rz20b3EOT9BSiAkphwpHax7oXdf/hKanPOj3j+R2Jo="
     }
   },
-  "version": "1.31.4"
+  "version": "1.31.5"
 }

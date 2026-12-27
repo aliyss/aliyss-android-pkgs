@@ -1,18 +1,18 @@
 {
-  "apkName": "com.aryan.reader.oss_67.apk",
+  "apkName": "com.aryan.reader.oss_68.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-Vr0E6xZdAb11OF7xq9qv9dlznRH/M2KDPGqtWKBW5mM="
+      "hash": "sha256-sdia5OF5sAflFJss8OWzBMIsMS3ppu92jN6rEl0ZjGM="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Vr0E6xZdAb11OF7xq9qv9dlznRH/M2KDPGqtWKBW5mM="
+      "hash": "sha256-sdia5OF5sAflFJss8OWzBMIsMS3ppu92jN6rEl0ZjGM="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Vr0E6xZdAb11OF7xq9qv9dlznRH/M2KDPGqtWKBW5mM="
+      "hash": "sha256-sdia5OF5sAflFJss8OWzBMIsMS3ppu92jN6rEl0ZjGM="
     }
   },
-  "version": "1.0.61-oss"
+  "version": "1.0.62-oss"
 }

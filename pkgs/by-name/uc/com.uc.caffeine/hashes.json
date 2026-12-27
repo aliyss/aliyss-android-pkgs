@@ -1,18 +1,18 @@
 {
-  "apkName": "com.uc.caffeine_18.apk",
+  "apkName": "com.uc.caffeine_22.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-zN6TqPzSAamMEz7LpKF5N/yPW9rvpRYNNZm/YpiLIqg="
+      "hash": "sha256-4d9ZDcYESZspAlRUT1yoX2czj3qkZluQXt1lCGRf/Ug="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-zN6TqPzSAamMEz7LpKF5N/yPW9rvpRYNNZm/YpiLIqg="
+      "hash": "sha256-4d9ZDcYESZspAlRUT1yoX2czj3qkZluQXt1lCGRf/Ug="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-zN6TqPzSAamMEz7LpKF5N/yPW9rvpRYNNZm/YpiLIqg="
+      "hash": "sha256-4d9ZDcYESZspAlRUT1yoX2czj3qkZluQXt1lCGRf/Ug="
     }
   },
-  "version": "2.6.0"
+  "version": "3.0.0"
 }

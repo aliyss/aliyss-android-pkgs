@@ -1,18 +1,18 @@
 {
-  "apkName": "com.tristinbaker.idlefantasy_237000.apk",
+  "apkName": "com.tristinbaker.idlefantasy_238000.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-GaUaQSwydWpaCA1MutAVc9nA/WgrhxKhvAMaiTurPDI="
+      "hash": "sha256-wXDXe4PL5kVVvYQQLdzLgmK87sKRV/ePKPfmXCBlqYk="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-GaUaQSwydWpaCA1MutAVc9nA/WgrhxKhvAMaiTurPDI="
+      "hash": "sha256-wXDXe4PL5kVVvYQQLdzLgmK87sKRV/ePKPfmXCBlqYk="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-GaUaQSwydWpaCA1MutAVc9nA/WgrhxKhvAMaiTurPDI="
+      "hash": "sha256-wXDXe4PL5kVVvYQQLdzLgmK87sKRV/ePKPfmXCBlqYk="
     }
   },
-  "version": "2.3.7"
+  "version": "2.3.8"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "com.dking.crocapp_11.apk",
+  "apkName": "com.dking.crocapp_12.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-6IEWMVrxKeGjJiVfIyAtF/gjAxOSguSmYlWA9V7WeQk="
+      "hash": "sha256-0iMLbXHkTdiJQAL9s+tKDkQV1uD7KBP/OCSlx3Lclqw="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-6IEWMVrxKeGjJiVfIyAtF/gjAxOSguSmYlWA9V7WeQk="
+      "hash": "sha256-0iMLbXHkTdiJQAL9s+tKDkQV1uD7KBP/OCSlx3Lclqw="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-6IEWMVrxKeGjJiVfIyAtF/gjAxOSguSmYlWA9V7WeQk="
+      "hash": "sha256-0iMLbXHkTdiJQAL9s+tKDkQV1uD7KBP/OCSlx3Lclqw="
     }
   },
-  "version": "6.1.0"
+  "version": "6.7.0"
 }

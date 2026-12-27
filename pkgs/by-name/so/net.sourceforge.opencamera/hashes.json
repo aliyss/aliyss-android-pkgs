@@ -1,18 +1,18 @@
 {
-  "apkName": "net.sourceforge.opencamera_97.apk",
+  "apkName": "net.sourceforge.opencamera_98.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-SpxtjJjVNuiFi7FcFapAUSTkGQoj/mQeblPL6zWpMNk="
+      "hash": "sha256-ebvZAZ/9VL6IOEFEfkbO6pFuTk7OmCrdXduBtPs0y1Y="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-SpxtjJjVNuiFi7FcFapAUSTkGQoj/mQeblPL6zWpMNk="
+      "hash": "sha256-ebvZAZ/9VL6IOEFEfkbO6pFuTk7OmCrdXduBtPs0y1Y="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-SpxtjJjVNuiFi7FcFapAUSTkGQoj/mQeblPL6zWpMNk="
+      "hash": "sha256-ebvZAZ/9VL6IOEFEfkbO6pFuTk7OmCrdXduBtPs0y1Y="
     }
   },
-  "version": "1.57"
+  "version": "1.57.1"
 }

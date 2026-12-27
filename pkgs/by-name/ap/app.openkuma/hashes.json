@@ -1,18 +1,18 @@
 {
-  "apkName": "app.openkuma_14.apk",
+  "apkName": "app.openkuma_15.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-Hp/rWDx6P6Th8juEcP7nmpg8UFyB7sq2e5xtDDpAfRY="
+      "hash": "sha256-beUduH8yeomXSjM+PAGkE/wEhh8ZqOUnI0p0RJ0LFg8="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Hp/rWDx6P6Th8juEcP7nmpg8UFyB7sq2e5xtDDpAfRY="
+      "hash": "sha256-beUduH8yeomXSjM+PAGkE/wEhh8ZqOUnI0p0RJ0LFg8="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Hp/rWDx6P6Th8juEcP7nmpg8UFyB7sq2e5xtDDpAfRY="
+      "hash": "sha256-beUduH8yeomXSjM+PAGkE/wEhh8ZqOUnI0p0RJ0LFg8="
     }
   },
-  "version": "0.5.3"
+  "version": "0.6.0"
 }

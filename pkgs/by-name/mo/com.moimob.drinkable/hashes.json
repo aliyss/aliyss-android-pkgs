@@ -1,18 +1,18 @@
 {
-  "apkName": "com.moimob.drinkable_160003.apk",
+  "apkName": "com.moimob.drinkable_161000.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-ihBt8yYLViMpXzJ+qhnHBl6jeLjWeiMhZsENlFT6Yuc="
+      "hash": "sha256-6WhuKK1U9sfIMjYHmBM1lvG4QWeP56gTkIptHVXWhac="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ihBt8yYLViMpXzJ+qhnHBl6jeLjWeiMhZsENlFT6Yuc="
+      "hash": "sha256-6WhuKK1U9sfIMjYHmBM1lvG4QWeP56gTkIptHVXWhac="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ihBt8yYLViMpXzJ+qhnHBl6jeLjWeiMhZsENlFT6Yuc="
+      "hash": "sha256-6WhuKK1U9sfIMjYHmBM1lvG4QWeP56gTkIptHVXWhac="
     }
   },
-  "version": "1.60.3"
+  "version": "1.61.0"
 }

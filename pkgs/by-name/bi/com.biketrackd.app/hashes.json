@@ -1,18 +1,18 @@
 {
-  "apkName": "com.biketrackd.app_53.apk",
+  "apkName": "com.biketrackd.app_60.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-jpIDhDDlGjs/w7LBwKhOebjDx2BpdEoJhYB8strq7DA="
+      "hash": "sha256-m14FC2lBkwDrMTvFq2/gktFvYRHE/fYs6F80jZIUR80="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-jpIDhDDlGjs/w7LBwKhOebjDx2BpdEoJhYB8strq7DA="
+      "hash": "sha256-m14FC2lBkwDrMTvFq2/gktFvYRHE/fYs6F80jZIUR80="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-jpIDhDDlGjs/w7LBwKhOebjDx2BpdEoJhYB8strq7DA="
+      "hash": "sha256-m14FC2lBkwDrMTvFq2/gktFvYRHE/fYs6F80jZIUR80="
     }
   },
-  "version": "0.7.2"
+  "version": "0.9.6"
 }

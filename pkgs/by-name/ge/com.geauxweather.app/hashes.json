@@ -1,18 +1,18 @@
 {
-  "apkName": "com.geauxweather.app_22.apk",
+  "apkName": "com.geauxweather.app_26.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-cWuYvxLFMwuAGxpfD8VwORd677efT9sYQ2e9SIgyPIk="
+      "hash": "sha256-j2P8+oUWK8ZYpKSpEYvbpD6TDVWgUsbNDtCMGC6f28k="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-cWuYvxLFMwuAGxpfD8VwORd677efT9sYQ2e9SIgyPIk="
+      "hash": "sha256-j2P8+oUWK8ZYpKSpEYvbpD6TDVWgUsbNDtCMGC6f28k="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-cWuYvxLFMwuAGxpfD8VwORd677efT9sYQ2e9SIgyPIk="
+      "hash": "sha256-j2P8+oUWK8ZYpKSpEYvbpD6TDVWgUsbNDtCMGC6f28k="
     }
   },
-  "version": "1.0.21"
+  "version": "1.0.25"
 }

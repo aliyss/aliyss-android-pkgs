@@ -1,18 +1,18 @@
 {
-  "apkName": "com.nltechno.dolidroidpro_71.apk",
+  "apkName": "com.nltechno.dolidroidpro_72.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-C2wX8+Ku0/BaqxRrsPwgBFiRw+vairAp/KvYzo0O2Uk="
+      "hash": "sha256-oJdVRsro9JhWW4w6Yqlsa0pfKf6bSP/YWPR9dSdUmyo="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-C2wX8+Ku0/BaqxRrsPwgBFiRw+vairAp/KvYzo0O2Uk="
+      "hash": "sha256-oJdVRsro9JhWW4w6Yqlsa0pfKf6bSP/YWPR9dSdUmyo="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-C2wX8+Ku0/BaqxRrsPwgBFiRw+vairAp/KvYzo0O2Uk="
+      "hash": "sha256-oJdVRsro9JhWW4w6Yqlsa0pfKf6bSP/YWPR9dSdUmyo="
     }
   },
-  "version": "3.0.71"
+  "version": "3.0.72"
 }

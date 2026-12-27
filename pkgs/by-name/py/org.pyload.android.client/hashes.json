@@ -1,18 +1,18 @@
 {
-  "apkName": "org.pyload.android.client_24.apk",
+  "apkName": "org.pyload.android.client_25.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-3SL+hk8ktN1y6XxPZDkn2SxEWu6s2nD21EFfVu7/QEQ="
+      "hash": "sha256-pnpfbxROSecxk0kcmUTW9g+6q1i3XhzKHdB/QFX8Rxg="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-3SL+hk8ktN1y6XxPZDkn2SxEWu6s2nD21EFfVu7/QEQ="
+      "hash": "sha256-pnpfbxROSecxk0kcmUTW9g+6q1i3XhzKHdB/QFX8Rxg="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-3SL+hk8ktN1y6XxPZDkn2SxEWu6s2nD21EFfVu7/QEQ="
+      "hash": "sha256-pnpfbxROSecxk0kcmUTW9g+6q1i3XhzKHdB/QFX8Rxg="
     }
   },
-  "version": "0.4.2"
+  "version": "v0.4.3"
 }

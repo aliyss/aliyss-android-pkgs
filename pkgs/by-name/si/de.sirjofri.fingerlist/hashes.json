@@ -1,18 +1,18 @@
 {
-  "apkName": "de.sirjofri.fingerlist_101000.apk",
+  "apkName": "de.sirjofri.fingerlist_102003.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-QauE9giZbhKAab/p5Kxf5fEa6xiPKSqMaHSvUC11JjQ="
+      "hash": "sha256-ZLzZ9ObquhQ3NydTVOl5yuH6GYXtcJDmIga3zxYC3Wg="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-QauE9giZbhKAab/p5Kxf5fEa6xiPKSqMaHSvUC11JjQ="
+      "hash": "sha256-ZLzZ9ObquhQ3NydTVOl5yuH6GYXtcJDmIga3zxYC3Wg="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-QauE9giZbhKAab/p5Kxf5fEa6xiPKSqMaHSvUC11JjQ="
+      "hash": "sha256-ZLzZ9ObquhQ3NydTVOl5yuH6GYXtcJDmIga3zxYC3Wg="
     }
   },
-  "version": "1.1.0"
+  "version": "1.2.3"
 }

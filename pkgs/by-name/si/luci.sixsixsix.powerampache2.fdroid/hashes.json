@@ -1,18 +1,18 @@
 {
-  "apkName": "luci.sixsixsix.powerampache2.fdroid_97.apk",
+  "apkName": "luci.sixsixsix.powerampache2.fdroid_98.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-LXeAam6rZeYbO2fiu9EMZRY0RKoj9d0qZLl+PW7kyyo="
+      "hash": "sha256-cQ2+WwAaoa9QhhAnJes5IKrnNPG/M8q6pnZ5T3hqWnI="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-LXeAam6rZeYbO2fiu9EMZRY0RKoj9d0qZLl+PW7kyyo="
+      "hash": "sha256-cQ2+WwAaoa9QhhAnJes5IKrnNPG/M8q6pnZ5T3hqWnI="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-LXeAam6rZeYbO2fiu9EMZRY0RKoj9d0qZLl+PW7kyyo="
+      "hash": "sha256-cQ2+WwAaoa9QhhAnJes5IKrnNPG/M8q6pnZ5T3hqWnI="
     }
   },
-  "version": "1.01-91-fdroid"
+  "version": "1.01-92-fdroid"
 }

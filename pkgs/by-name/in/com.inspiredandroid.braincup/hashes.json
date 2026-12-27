@@ -1,18 +1,18 @@
 {
-  "apkName": "com.inspiredandroid.braincup_164.apk",
+  "apkName": "com.inspiredandroid.braincup_165.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-ZVi5HtOBwzK3rk2z3FrYjPcACvtkxeu2tdwCkbKAVK8="
+      "hash": "sha256-6UGeeyYz0cbHZGBmIwhm1wPhEpZ6BO3UJFHqVD8LpbA="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ZVi5HtOBwzK3rk2z3FrYjPcACvtkxeu2tdwCkbKAVK8="
+      "hash": "sha256-6UGeeyYz0cbHZGBmIwhm1wPhEpZ6BO3UJFHqVD8LpbA="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ZVi5HtOBwzK3rk2z3FrYjPcACvtkxeu2tdwCkbKAVK8="
+      "hash": "sha256-6UGeeyYz0cbHZGBmIwhm1wPhEpZ6BO3UJFHqVD8LpbA="
     }
   },
-  "version": "3.9.0"
+  "version": "3.9.1"
 }

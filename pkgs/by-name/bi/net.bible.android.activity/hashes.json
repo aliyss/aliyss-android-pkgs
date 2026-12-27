@@ -1,18 +1,18 @@
 {
-  "apkName": "net.bible.android.activity_1117.apk",
+  "apkName": "net.bible.android.activity_1295.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-L5nivLlaAlnxqNm3PN0t3EFduCQkWMvGk5fQ/e/xF9A="
+      "hash": "sha256-h8BPcmqsX900amoHMASeh1NJWePaT9DaarOAx4sAyqQ="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-L5nivLlaAlnxqNm3PN0t3EFduCQkWMvGk5fQ/e/xF9A="
+      "hash": "sha256-h8BPcmqsX900amoHMASeh1NJWePaT9DaarOAx4sAyqQ="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-L5nivLlaAlnxqNm3PN0t3EFduCQkWMvGk5fQ/e/xF9A="
+      "hash": "sha256-h8BPcmqsX900amoHMASeh1NJWePaT9DaarOAx4sAyqQ="
     }
   },
-  "version": "5.1.1117"
+  "version": "6.0.1295"
 }

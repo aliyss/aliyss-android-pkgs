@@ -1,18 +1,18 @@
 {
-  "apkName": "com.abezb.thirukuraldaily_26.apk",
+  "apkName": "com.abezb.thirukuraldaily_27.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-xuy9lS7GyOc/Rb7f3h4zj1uUKTi0C5+WN8E5Nbss/Cw="
+      "hash": "sha256-3tVXI09b+rrZgxGzrfKBBKcWKCAZnbmW5kiupG1CkcY="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-xuy9lS7GyOc/Rb7f3h4zj1uUKTi0C5+WN8E5Nbss/Cw="
+      "hash": "sha256-3tVXI09b+rrZgxGzrfKBBKcWKCAZnbmW5kiupG1CkcY="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-xuy9lS7GyOc/Rb7f3h4zj1uUKTi0C5+WN8E5Nbss/Cw="
+      "hash": "sha256-3tVXI09b+rrZgxGzrfKBBKcWKCAZnbmW5kiupG1CkcY="
     }
   },
-  "version": "1.3.0"
+  "version": "1.3.1"
 }

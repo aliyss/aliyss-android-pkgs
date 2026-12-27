@@ -1,18 +1,18 @@
 {
-  "apkName": "com.daklok.biblelockscreen_16.apk",
+  "apkName": "com.daklok.biblelockscreen_17.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-waYRCb/JplxD1sHibuLjfexlYDz0AwjF2s3tkfOfvb0="
+      "hash": "sha256-6GFmL1YM6SvBk0xw2iu8GMv76VdUCE6r9M6FHkAliRk="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-waYRCb/JplxD1sHibuLjfexlYDz0AwjF2s3tkfOfvb0="
+      "hash": "sha256-6GFmL1YM6SvBk0xw2iu8GMv76VdUCE6r9M6FHkAliRk="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-waYRCb/JplxD1sHibuLjfexlYDz0AwjF2s3tkfOfvb0="
+      "hash": "sha256-6GFmL1YM6SvBk0xw2iu8GMv76VdUCE6r9M6FHkAliRk="
     }
   },
-  "version": "2.4"
+  "version": "2.5"
 }

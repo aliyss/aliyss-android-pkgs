@@ -1,18 +1,18 @@
 {
-  "apkName": "org.thayyil.ringdroid_30201.apk",
+  "apkName": "org.thayyil.ringdroid_30202.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-k6REzNWvUiBRBUy13MGMuGAeFM4dvD6ZHty+V0p25pk="
+      "hash": "sha256-xMcg8bKM7A7CjGOlFb27vy7cQ2LjPjMawOPzWt+2lbU="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-k6REzNWvUiBRBUy13MGMuGAeFM4dvD6ZHty+V0p25pk="
+      "hash": "sha256-xMcg8bKM7A7CjGOlFb27vy7cQ2LjPjMawOPzWt+2lbU="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-k6REzNWvUiBRBUy13MGMuGAeFM4dvD6ZHty+V0p25pk="
+      "hash": "sha256-xMcg8bKM7A7CjGOlFb27vy7cQ2LjPjMawOPzWt+2lbU="
     }
   },
-  "version": "3.2.1"
+  "version": "3.2.2"
 }

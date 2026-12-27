@@ -1,18 +1,18 @@
 {
-  "apkName": "io.homeassistant.companion.android.minimal_25506.apk",
+  "apkName": "io.homeassistant.companion.android.minimal_26808.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-YdlvS8+x+JCqEN1m2+ulX/zeqNmL5WmJNg27/9DoH0k="
+      "hash": "sha256-UXiPykWiUg7za6KeCz2vsumpRqHZxMcaTkxbowJIQzU="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-YdlvS8+x+JCqEN1m2+ulX/zeqNmL5WmJNg27/9DoH0k="
+      "hash": "sha256-UXiPykWiUg7za6KeCz2vsumpRqHZxMcaTkxbowJIQzU="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-YdlvS8+x+JCqEN1m2+ulX/zeqNmL5WmJNg27/9DoH0k="
+      "hash": "sha256-UXiPykWiUg7za6KeCz2vsumpRqHZxMcaTkxbowJIQzU="
     }
   },
-  "version": "2026.11.1-minimal"
+  "version": "2026.12.3-minimal"
 }

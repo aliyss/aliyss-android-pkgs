@@ -1,18 +1,18 @@
 {
-  "apkName": "m.co.rh.id.a_news_provider_81.apk",
+  "apkName": "m.co.rh.id.a_news_provider_82.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-8nJr3iM1mes+s6jQxsxd8lYYhAWg0zJ4w2ezv6/YltM="
+      "hash": "sha256-6i1L0GCP/HDzbpCTC6GGkxsDW3ZXLPZMB5oA1lwozsY="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-8nJr3iM1mes+s6jQxsxd8lYYhAWg0zJ4w2ezv6/YltM="
+      "hash": "sha256-6i1L0GCP/HDzbpCTC6GGkxsDW3ZXLPZMB5oA1lwozsY="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-8nJr3iM1mes+s6jQxsxd8lYYhAWg0zJ4w2ezv6/YltM="
+      "hash": "sha256-6i1L0GCP/HDzbpCTC6GGkxsDW3ZXLPZMB5oA1lwozsY="
     }
   },
-  "version": "2.6.0"
+  "version": "2.7.0"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "io.anuke.mindustry_1116.apk",
+  "apkName": "io.anuke.mindustry_1119.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-/KTJ2dIhjrb50KgQq7D4v2aGOrzFNiMZiC5afDzuApA="
+      "hash": "sha256-+9dqIdNA4t4srRZbmydN7FzBkzSsA1rDhRWO0iTTzU4="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-/KTJ2dIhjrb50KgQq7D4v2aGOrzFNiMZiC5afDzuApA="
+      "hash": "sha256-+9dqIdNA4t4srRZbmydN7FzBkzSsA1rDhRWO0iTTzU4="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-/KTJ2dIhjrb50KgQq7D4v2aGOrzFNiMZiC5afDzuApA="
+      "hash": "sha256-+9dqIdNA4t4srRZbmydN7FzBkzSsA1rDhRWO0iTTzU4="
     }
   },
-  "version": "8-fdroid-160.8"
+  "version": "8-fdroid-160.9"
 }

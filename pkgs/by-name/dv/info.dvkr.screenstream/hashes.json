@@ -1,18 +1,18 @@
 {
-  "apkName": "info.dvkr.screenstream_45004.apk",
+  "apkName": "info.dvkr.screenstream_45005.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-Xjz8nVrTy1oBw/PIbQi/7u1kJYdj6x/aX/UPJPtjwaM="
+      "hash": "sha256-SIq6gDChwPSGeSlNdsOmBO/DUX9cwtl9JJAR6Wp2o7Q="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Xjz8nVrTy1oBw/PIbQi/7u1kJYdj6x/aX/UPJPtjwaM="
+      "hash": "sha256-SIq6gDChwPSGeSlNdsOmBO/DUX9cwtl9JJAR6Wp2o7Q="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Xjz8nVrTy1oBw/PIbQi/7u1kJYdj6x/aX/UPJPtjwaM="
+      "hash": "sha256-SIq6gDChwPSGeSlNdsOmBO/DUX9cwtl9JJAR6Wp2o7Q="
     }
   },
-  "version": "4.5.4"
+  "version": "4.5.5"
 }

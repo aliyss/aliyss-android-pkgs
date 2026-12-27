@@ -1,18 +1,18 @@
 {
-  "apkName": "com.surfaceocean.nexttraceroute_17.apk",
+  "apkName": "com.surfaceocean.nexttraceroute_22.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-cCsjNkveiQWsyLi2qqc3qwN881RKhQeg56wlfGTrPHw="
+      "hash": "sha256-UMcAZzV2G9XYS7yu7EQAmBBFzbIJlJ2y1RubiL1c/Qw="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-cCsjNkveiQWsyLi2qqc3qwN881RKhQeg56wlfGTrPHw="
+      "hash": "sha256-UMcAZzV2G9XYS7yu7EQAmBBFzbIJlJ2y1RubiL1c/Qw="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-cCsjNkveiQWsyLi2qqc3qwN881RKhQeg56wlfGTrPHw="
+      "hash": "sha256-UMcAZzV2G9XYS7yu7EQAmBBFzbIJlJ2y1RubiL1c/Qw="
     }
   },
-  "version": "0.1.7"
+  "version": "0.2.2"
 }

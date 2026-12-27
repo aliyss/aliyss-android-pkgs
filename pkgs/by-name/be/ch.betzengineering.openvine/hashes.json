@@ -1,18 +1,18 @@
 {
-  "apkName": "ch.betzengineering.openvine_1.apk",
+  "apkName": "ch.betzengineering.openvine_2.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-KnQ5cTMukgopvwqSI8mWsdVLD0SUk0QfwkE4Tii8DHU="
+      "hash": "sha256-ddu8bHpkeU9NwXUfYLOAy01ctoy/lbgOGzDHaJ78mCo="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-KnQ5cTMukgopvwqSI8mWsdVLD0SUk0QfwkE4Tii8DHU="
+      "hash": "sha256-ddu8bHpkeU9NwXUfYLOAy01ctoy/lbgOGzDHaJ78mCo="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-KnQ5cTMukgopvwqSI8mWsdVLD0SUk0QfwkE4Tii8DHU="
+      "hash": "sha256-ddu8bHpkeU9NwXUfYLOAy01ctoy/lbgOGzDHaJ78mCo="
     }
   },
-  "version": "1.0"
+  "version": "1.1"
 }

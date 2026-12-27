@@ -1,18 +1,18 @@
 {
-  "apkName": "at.priv.graf.zazentimer_3020300.apk",
+  "apkName": "at.priv.graf.zazentimer_3020500.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-2Ih/RZS91B/HvbJTHHYZp0h+dmlz6yyNfAOfsW6PUj4="
+      "hash": "sha256-Gk19BZbh4rcyP6t3BzFI/cTOKOrer0Oc0pJOVQ0VzVI="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-2Ih/RZS91B/HvbJTHHYZp0h+dmlz6yyNfAOfsW6PUj4="
+      "hash": "sha256-Gk19BZbh4rcyP6t3BzFI/cTOKOrer0Oc0pJOVQ0VzVI="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-2Ih/RZS91B/HvbJTHHYZp0h+dmlz6yyNfAOfsW6PUj4="
+      "hash": "sha256-Gk19BZbh4rcyP6t3BzFI/cTOKOrer0Oc0pJOVQ0VzVI="
     }
   },
-  "version": "3.2.3"
+  "version": "3.2.5"
 }

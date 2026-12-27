@@ -1,18 +1,18 @@
 {
-  "apkName": "de.kitshn.android_20106.apk",
+  "apkName": "de.kitshn.android_20200.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-rvg2wNdveSGMBZR+paUUG+y8gbewC1VP7+vIbTLIptI="
+      "hash": "sha256-2UMVZmHHEbjbuyPMMXF91iQe784NW8MLRZCV9sG7Pi8="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-rvg2wNdveSGMBZR+paUUG+y8gbewC1VP7+vIbTLIptI="
+      "hash": "sha256-2UMVZmHHEbjbuyPMMXF91iQe784NW8MLRZCV9sG7Pi8="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-rvg2wNdveSGMBZR+paUUG+y8gbewC1VP7+vIbTLIptI="
+      "hash": "sha256-2UMVZmHHEbjbuyPMMXF91iQe784NW8MLRZCV9sG7Pi8="
     }
   },
-  "version": "2.1.6"
+  "version": "2.2.0"
 }

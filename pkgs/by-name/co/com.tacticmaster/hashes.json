@@ -1,18 +1,18 @@
 {
-  "apkName": "com.tacticmaster_45.apk",
+  "apkName": "com.tacticmaster_46.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-eEgFN24T27oLRpJQgUPrsrq1LnOTXCZvzWVLhspeDsA="
+      "hash": "sha256-w93jafRK9S3HFOzkxmc1As3pfq5iCdF6YX5ULVWAeiw="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-eEgFN24T27oLRpJQgUPrsrq1LnOTXCZvzWVLhspeDsA="
+      "hash": "sha256-w93jafRK9S3HFOzkxmc1As3pfq5iCdF6YX5ULVWAeiw="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-eEgFN24T27oLRpJQgUPrsrq1LnOTXCZvzWVLhspeDsA="
+      "hash": "sha256-w93jafRK9S3HFOzkxmc1As3pfq5iCdF6YX5ULVWAeiw="
     }
   },
-  "version": "1.0.45"
+  "version": "1.0.46"
 }

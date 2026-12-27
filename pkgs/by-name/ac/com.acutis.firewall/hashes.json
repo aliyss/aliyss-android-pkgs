@@ -1,18 +1,18 @@
 {
-  "apkName": "com.acutis.firewall_10016.apk",
+  "apkName": "com.acutis.firewall_10017.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-370J5/3AOVIA+es2CGpTzLQjN2ERcFl1Jvwgo+jFRKs="
+      "hash": "sha256-Vsvujpe0c3DNcK3Vz+FGFtbTvvcZ6/Ch1evyxptIFBU="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-370J5/3AOVIA+es2CGpTzLQjN2ERcFl1Jvwgo+jFRKs="
+      "hash": "sha256-Vsvujpe0c3DNcK3Vz+FGFtbTvvcZ6/Ch1evyxptIFBU="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-370J5/3AOVIA+es2CGpTzLQjN2ERcFl1Jvwgo+jFRKs="
+      "hash": "sha256-Vsvujpe0c3DNcK3Vz+FGFtbTvvcZ6/Ch1evyxptIFBU="
     }
   },
-  "version": "1.0.16"
+  "version": "1.0.17"
 }

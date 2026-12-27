@@ -1,18 +1,18 @@
 {
-  "apkName": "xyz.lepisma.harp_37.apk",
+  "apkName": "xyz.lepisma.harp_38.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-/isW1bfdTjLdmZA9kWBlVXDHf9Ys2MHYlYG3XjvbxqY="
+      "hash": "sha256-n8OSF2zyFwJEhIOPvpIA//nEERlt6uIh7aCv4tqdrUo="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-/isW1bfdTjLdmZA9kWBlVXDHf9Ys2MHYlYG3XjvbxqY="
+      "hash": "sha256-n8OSF2zyFwJEhIOPvpIA//nEERlt6uIh7aCv4tqdrUo="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-/isW1bfdTjLdmZA9kWBlVXDHf9Ys2MHYlYG3XjvbxqY="
+      "hash": "sha256-n8OSF2zyFwJEhIOPvpIA//nEERlt6uIh7aCv4tqdrUo="
     }
   },
-  "version": "1.6.16"
+  "version": "1.6.17"
 }

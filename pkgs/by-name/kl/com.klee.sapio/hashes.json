@@ -1,18 +1,18 @@
 {
-  "apkName": "com.klee.sapio_111.apk",
+  "apkName": "com.klee.sapio_112.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-BqG2FgMfkI5jb0dcHIA9a9arM6uUPJVwVqhYgRoFe+E="
+      "hash": "sha256-pDLbhYBs2SwdK7CL7qW1JpvvObrCbyHzTMYfzw17WVo="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-BqG2FgMfkI5jb0dcHIA9a9arM6uUPJVwVqhYgRoFe+E="
+      "hash": "sha256-pDLbhYBs2SwdK7CL7qW1JpvvObrCbyHzTMYfzw17WVo="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-BqG2FgMfkI5jb0dcHIA9a9arM6uUPJVwVqhYgRoFe+E="
+      "hash": "sha256-pDLbhYBs2SwdK7CL7qW1JpvvObrCbyHzTMYfzw17WVo="
     }
   },
-  "version": "3.1.0"
+  "version": "3.1.1"
 }

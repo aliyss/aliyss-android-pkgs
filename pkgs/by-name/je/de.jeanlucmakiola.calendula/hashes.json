@@ -1,18 +1,18 @@
 {
-  "apkName": "de.jeanlucmakiola.calendula_2270099.apk",
+  "apkName": "de.jeanlucmakiola.calendula_3000099.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-I/LS4UHd+Jx/CE1GAAf0/u9TRB4Oy0rDDcFP+MdMZR8="
+      "hash": "sha256-CbbMSK0VG+IraSmXk8aJDhCGOahmScOkmovDoLHEfBc="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-I/LS4UHd+Jx/CE1GAAf0/u9TRB4Oy0rDDcFP+MdMZR8="
+      "hash": "sha256-CbbMSK0VG+IraSmXk8aJDhCGOahmScOkmovDoLHEfBc="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-I/LS4UHd+Jx/CE1GAAf0/u9TRB4Oy0rDDcFP+MdMZR8="
+      "hash": "sha256-CbbMSK0VG+IraSmXk8aJDhCGOahmScOkmovDoLHEfBc="
     }
   },
-  "version": "2.27.0"
+  "version": "3.0.0"
 }

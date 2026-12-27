@@ -1,18 +1,18 @@
 {
-  "apkName": "x653.bullseye_4.apk",
+  "apkName": "x653.bullseye_6.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-DNfQIudfNZwRTJxSqaKPLqPiENR63reBSXrgP2ob3e8="
+      "hash": "sha256-ONTHb/q1UyJFTfvlabJ9GomJ5N5eSva75Ttmv1gQo+E="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-DNfQIudfNZwRTJxSqaKPLqPiENR63reBSXrgP2ob3e8="
+      "hash": "sha256-ONTHb/q1UyJFTfvlabJ9GomJ5N5eSva75Ttmv1gQo+E="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-DNfQIudfNZwRTJxSqaKPLqPiENR63reBSXrgP2ob3e8="
+      "hash": "sha256-ONTHb/q1UyJFTfvlabJ9GomJ5N5eSva75Ttmv1gQo+E="
     }
   },
-  "version": "0.4"
+  "version": "0.6"
 }

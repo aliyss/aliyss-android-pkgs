@@ -1,18 +1,18 @@
 {
-  "apkName": "hu.vmiklos.plees_tracker_68.apk",
+  "apkName": "hu.vmiklos.plees_tracker_69.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-0JR0V37VKlRCRL3bAdYYTmRPl3QyqhKQbKRb/KsRTHA="
+      "hash": "sha256-KvMPMmfDeaIPwX2xyPly6uu4Oyiv/qhpJj5vkoDuepI="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-0JR0V37VKlRCRL3bAdYYTmRPl3QyqhKQbKRb/KsRTHA="
+      "hash": "sha256-KvMPMmfDeaIPwX2xyPly6uu4Oyiv/qhpJj5vkoDuepI="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-0JR0V37VKlRCRL3bAdYYTmRPl3QyqhKQbKRb/KsRTHA="
+      "hash": "sha256-KvMPMmfDeaIPwX2xyPly6uu4Oyiv/qhpJj5vkoDuepI="
     }
   },
-  "version": "26.8.2"
+  "version": "26.8.3"
 }

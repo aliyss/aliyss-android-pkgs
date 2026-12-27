@@ -1,18 +1,18 @@
 {
-  "apkName": "host.stjin.anonaddy_376630200.apk",
+  "apkName": "host.stjin.anonaddy_376640100.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-2XFlT0UR7aYGYm6eWLCCxgtF/lZba8Qz3s3YdxPB/jg="
+      "hash": "sha256-sB6WyW6wlw66S5Z25NmlDxxuk3BZ7m/IZZzIPJdujmg="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-2XFlT0UR7aYGYm6eWLCCxgtF/lZba8Qz3s3YdxPB/jg="
+      "hash": "sha256-sB6WyW6wlw66S5Z25NmlDxxuk3BZ7m/IZZzIPJdujmg="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-2XFlT0UR7aYGYm6eWLCCxgtF/lZba8Qz3s3YdxPB/jg="
+      "hash": "sha256-sB6WyW6wlw66S5Z25NmlDxxuk3BZ7m/IZZzIPJdujmg="
     }
   },
-  "version": "v6.6.3"
+  "version": "v6.6.4"
 }

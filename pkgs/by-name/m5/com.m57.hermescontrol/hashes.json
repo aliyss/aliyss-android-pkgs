@@ -1,18 +1,18 @@
 {
-  "apkName": "com.m57.hermescontrol_50201.apk",
+  "apkName": "com.m57.hermescontrol_50305.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-9j9Iyy+sU61Pvy76RWDvb1AJ7h9Miuwnst6VX4gbCnY="
+      "hash": "sha256-5eHyoICw9NhiCN917aBUMOqlepA/T+mo3EsZYIpFiG8="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-9j9Iyy+sU61Pvy76RWDvb1AJ7h9Miuwnst6VX4gbCnY="
+      "hash": "sha256-5eHyoICw9NhiCN917aBUMOqlepA/T+mo3EsZYIpFiG8="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-9j9Iyy+sU61Pvy76RWDvb1AJ7h9Miuwnst6VX4gbCnY="
+      "hash": "sha256-5eHyoICw9NhiCN917aBUMOqlepA/T+mo3EsZYIpFiG8="
     }
   },
-  "version": "5.2.1"
+  "version": "5.3.5"
 }

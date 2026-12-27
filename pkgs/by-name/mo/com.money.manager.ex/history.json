@@ -1,16 +1,16 @@
 {
   "versions": [
     {
+      "version": "5.6.3-release",
+      "versionCode": 2006
+    },
+    {
       "version": "5.6.2-release",
       "versionCode": 2005
     },
     {
       "version": "5.6.0-release",
       "versionCode": 2003
-    },
-    {
-      "version": "5.5.15-release",
-      "versionCode": 2001
     }
   ]
 }

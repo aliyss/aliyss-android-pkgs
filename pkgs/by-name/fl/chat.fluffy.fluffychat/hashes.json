@@ -1,18 +1,18 @@
 {
-  "apkName": "chat.fluffy.fluffychat_3580.apk",
+  "apkName": "chat.fluffy.fluffychat_3582.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-14Q5ZVASfBrK94E6rMK5bxXNevX7tNftwvcJ2l5mmz0="
+      "hash": "sha256-Xvs6Ld1e4HMZancDlag/zWiTunNiIq4pxH0+bYuv6Fw="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-14Q5ZVASfBrK94E6rMK5bxXNevX7tNftwvcJ2l5mmz0="
+      "hash": "sha256-Xvs6Ld1e4HMZancDlag/zWiTunNiIq4pxH0+bYuv6Fw="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-14Q5ZVASfBrK94E6rMK5bxXNevX7tNftwvcJ2l5mmz0="
+      "hash": "sha256-Xvs6Ld1e4HMZancDlag/zWiTunNiIq4pxH0+bYuv6Fw="
     }
   },
-  "version": "2.11.6"
+  "version": "2.12.0"
 }

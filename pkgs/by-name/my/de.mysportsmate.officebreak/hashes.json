@@ -1,18 +1,18 @@
 {
-  "apkName": "de.mysportsmate.officebreak_12.apk",
+  "apkName": "de.mysportsmate.officebreak_13.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-GdImLW+Hh3OUls1sW8G/Pch7tcwIpOWVw0wigihfCbM="
+      "hash": "sha256-X9RD8SVF2JSKxX6MjZlphoovaKCXQVpOwoaCWaD47No="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-GdImLW+Hh3OUls1sW8G/Pch7tcwIpOWVw0wigihfCbM="
+      "hash": "sha256-X9RD8SVF2JSKxX6MjZlphoovaKCXQVpOwoaCWaD47No="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-GdImLW+Hh3OUls1sW8G/Pch7tcwIpOWVw0wigihfCbM="
+      "hash": "sha256-X9RD8SVF2JSKxX6MjZlphoovaKCXQVpOwoaCWaD47No="
     }
   },
-  "version": "0.9.0"
+  "version": "0.10.0"
 }

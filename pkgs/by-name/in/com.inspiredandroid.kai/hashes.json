@@ -1,18 +1,18 @@
 {
-  "apkName": "com.inspiredandroid.kai_117.apk",
+  "apkName": "com.inspiredandroid.kai_118.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-wzDfZCDlvp2y+dYKaydzAvzLNm+z/w5CIUX1wagYhzU="
+      "hash": "sha256-VhldU3y6GcbCh18smT1V+1WeyUdhD6ZI6c0XYCyF3mU="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-wzDfZCDlvp2y+dYKaydzAvzLNm+z/w5CIUX1wagYhzU="
+      "hash": "sha256-VhldU3y6GcbCh18smT1V+1WeyUdhD6ZI6c0XYCyF3mU="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-wzDfZCDlvp2y+dYKaydzAvzLNm+z/w5CIUX1wagYhzU="
+      "hash": "sha256-VhldU3y6GcbCh18smT1V+1WeyUdhD6ZI6c0XYCyF3mU="
     }
   },
-  "version": "3.3.0"
+  "version": "3.3.1"
 }
