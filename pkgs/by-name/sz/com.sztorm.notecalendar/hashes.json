@@ -1,18 +1,18 @@
 {
-  "apkName": "com.sztorm.notecalendar_18.apk",
+  "apkName": "com.sztorm.notecalendar_19.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-ffbhxCMha0N+t/fSrY6q1bFoZ14TiR4Y6WjtgsHvkjQ="
+      "hash": "sha256-eDeHW9p6gXlyh3+ii4Fsh4n0uFCv7TlOiYc2jFXyfuc="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ffbhxCMha0N+t/fSrY6q1bFoZ14TiR4Y6WjtgsHvkjQ="
+      "hash": "sha256-eDeHW9p6gXlyh3+ii4Fsh4n0uFCv7TlOiYc2jFXyfuc="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ffbhxCMha0N+t/fSrY6q1bFoZ14TiR4Y6WjtgsHvkjQ="
+      "hash": "sha256-eDeHW9p6gXlyh3+ii4Fsh4n0uFCv7TlOiYc2jFXyfuc="
     }
   },
-  "version": "2.4.0"
+  "version": "2.4.1"
 }

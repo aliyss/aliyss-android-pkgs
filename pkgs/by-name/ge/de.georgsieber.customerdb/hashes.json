@@ -1,18 +1,18 @@
 {
-  "apkName": "de.georgsieber.customerdb_102.apk",
+  "apkName": "de.georgsieber.customerdb_103.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-IrSYJXZ5SU8uqypTNkte9+ZcFwlNjAllzxgv/mR0THw="
+      "hash": "sha256-tuflKxiwm4n5ba/HH3xlvd6fetEfEBiYGha/FIo4WQw="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-IrSYJXZ5SU8uqypTNkte9+ZcFwlNjAllzxgv/mR0THw="
+      "hash": "sha256-tuflKxiwm4n5ba/HH3xlvd6fetEfEBiYGha/FIo4WQw="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-IrSYJXZ5SU8uqypTNkte9+ZcFwlNjAllzxgv/mR0THw="
+      "hash": "sha256-tuflKxiwm4n5ba/HH3xlvd6fetEfEBiYGha/FIo4WQw="
     }
   },
-  "version": "3.12.2"
+  "version": "3.12.3"
 }

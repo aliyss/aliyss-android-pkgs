@@ -1,18 +1,18 @@
 {
-  "apkName": "com.pyu.koremd_20.apk",
+  "apkName": "com.pyu.koremd_21.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-2yoov3S2TP9fSb2/h8xyfcUCjCMplmwv55Llekd2Fog="
+      "hash": "sha256-hL0yfkjQoLqQCo4wmN6uV8Fmy/yYZ1RP8zjDV89KER4="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-2yoov3S2TP9fSb2/h8xyfcUCjCMplmwv55Llekd2Fog="
+      "hash": "sha256-hL0yfkjQoLqQCo4wmN6uV8Fmy/yYZ1RP8zjDV89KER4="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-2yoov3S2TP9fSb2/h8xyfcUCjCMplmwv55Llekd2Fog="
+      "hash": "sha256-hL0yfkjQoLqQCo4wmN6uV8Fmy/yYZ1RP8zjDV89KER4="
     }
   },
-  "version": "1.1.11"
+  "version": "1.1.12"
 }

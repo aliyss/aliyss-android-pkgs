@@ -1,18 +1,18 @@
 {
-  "apkName": "com.quranapp.android_231111148.apk",
+  "apkName": "com.quranapp.android_231111149.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-XOIzrvabNzdsHodac+d/cygywSCAM1MFSx23EiDbH0g="
+      "hash": "sha256-2LqlgjX4w41t3PZjzKDWhA824km98/Lkq1knvs36L9U="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-XOIzrvabNzdsHodac+d/cygywSCAM1MFSx23EiDbH0g="
+      "hash": "sha256-2LqlgjX4w41t3PZjzKDWhA824km98/Lkq1knvs36L9U="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-XOIzrvabNzdsHodac+d/cygywSCAM1MFSx23EiDbH0g="
+      "hash": "sha256-2LqlgjX4w41t3PZjzKDWhA824km98/Lkq1knvs36L9U="
     }
   },
-  "version": "2026.12.15.1"
+  "version": "2026.12.21.1"
 }

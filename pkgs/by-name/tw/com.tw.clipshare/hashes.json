@@ -1,18 +1,18 @@
 {
-  "apkName": "com.tw.clipshare_40400.apk",
+  "apkName": "com.tw.clipshare_40500.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-NBUPm/IJjomXtfHPGiI1+HxHAcIVfI5ovfUOwTawn9o="
+      "hash": "sha256-zcZv152W700z0ClgPdPABcbVZ6HVMsE7ACTEOKw1VfY="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-NBUPm/IJjomXtfHPGiI1+HxHAcIVfI5ovfUOwTawn9o="
+      "hash": "sha256-zcZv152W700z0ClgPdPABcbVZ6HVMsE7ACTEOKw1VfY="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-NBUPm/IJjomXtfHPGiI1+HxHAcIVfI5ovfUOwTawn9o="
+      "hash": "sha256-zcZv152W700z0ClgPdPABcbVZ6HVMsE7ACTEOKw1VfY="
     }
   },
-  "version": "4.4.0"
+  "version": "4.5.0"
 }

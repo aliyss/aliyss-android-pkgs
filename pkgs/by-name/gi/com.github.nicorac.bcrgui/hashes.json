@@ -1,18 +1,18 @@
 {
-  "apkName": "com.github.nicorac.bcrgui_1016000.apk",
+  "apkName": "com.github.nicorac.bcrgui_1016002.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-j2TN8mWWep+II90GUUCh+ZyxoYoVdv269XpJcaYywwU="
+      "hash": "sha256-krVc1WDV4IXeycnAOPEA/BI9kwH/SrLsgl8KrekqWeo="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-j2TN8mWWep+II90GUUCh+ZyxoYoVdv269XpJcaYywwU="
+      "hash": "sha256-krVc1WDV4IXeycnAOPEA/BI9kwH/SrLsgl8KrekqWeo="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-j2TN8mWWep+II90GUUCh+ZyxoYoVdv269XpJcaYywwU="
+      "hash": "sha256-krVc1WDV4IXeycnAOPEA/BI9kwH/SrLsgl8KrekqWeo="
     }
   },
-  "version": "1.16.0"
+  "version": "1.16.2"
 }

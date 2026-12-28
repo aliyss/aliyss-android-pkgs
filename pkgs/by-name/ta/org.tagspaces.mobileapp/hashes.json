@@ -1,18 +1,18 @@
 {
-  "apkName": "org.tagspaces.mobileapp_61501.apk",
+  "apkName": "org.tagspaces.mobileapp_61502.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-L5Gge5Gh5GuUnh6cXbgNQ/Jrz0h/fezFmOGLzL8/+nc="
+      "hash": "sha256-qJI2cdn8J8DLK9Jb1opUm4RWJTfXaRRg6gFiW3yc/4A="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-L5Gge5Gh5GuUnh6cXbgNQ/Jrz0h/fezFmOGLzL8/+nc="
+      "hash": "sha256-qJI2cdn8J8DLK9Jb1opUm4RWJTfXaRRg6gFiW3yc/4A="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-L5Gge5Gh5GuUnh6cXbgNQ/Jrz0h/fezFmOGLzL8/+nc="
+      "hash": "sha256-qJI2cdn8J8DLK9Jb1opUm4RWJTfXaRRg6gFiW3yc/4A="
     }
   },
-  "version": "6.15.1"
+  "version": "6.15.2"
 }

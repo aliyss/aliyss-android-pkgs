@@ -1,18 +1,18 @@
 {
-  "apkName": "com.dresos.dressecurecomms_21.apk",
+  "apkName": "com.dresos.dressecurecomms_22.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-W2Ug6geWHuTlfa+jb6frVvYczA94s7b2wsJUMVJ7bBg="
+      "hash": "sha256-hKpCybUtvf19VF9nKi6ig5Y0FgAD9ywMZsI8xW3VbC4="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-W2Ug6geWHuTlfa+jb6frVvYczA94s7b2wsJUMVJ7bBg="
+      "hash": "sha256-hKpCybUtvf19VF9nKi6ig5Y0FgAD9ywMZsI8xW3VbC4="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-W2Ug6geWHuTlfa+jb6frVvYczA94s7b2wsJUMVJ7bBg="
+      "hash": "sha256-hKpCybUtvf19VF9nKi6ig5Y0FgAD9ywMZsI8xW3VbC4="
     }
   },
-  "version": "1.9.2"
+  "version": "1.9.3"
 }
