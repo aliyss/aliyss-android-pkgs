@@ -1,18 +1,18 @@
 {
-  "apkName": "com.vivi.vivimusic_83.apk",
+  "apkName": "com.vivi.vivimusic_84.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-nIK249EFClTiRaBsY4jb4ktUZYZMIdVLtefY7drmiZI="
+      "hash": "sha256-bpn9iLmtKAIZyTeJWJwuki2cpN74aosmzBYe70puxP0="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-nIK249EFClTiRaBsY4jb4ktUZYZMIdVLtefY7drmiZI="
+      "hash": "sha256-bpn9iLmtKAIZyTeJWJwuki2cpN74aosmzBYe70puxP0="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-nIK249EFClTiRaBsY4jb4ktUZYZMIdVLtefY7drmiZI="
+      "hash": "sha256-bpn9iLmtKAIZyTeJWJwuki2cpN74aosmzBYe70puxP0="
     }
   },
-  "version": "7.0.4"
+  "version": "7.0.5"
 }

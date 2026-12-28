@@ -1,18 +1,18 @@
 {
-  "apkName": "xtr.keymapper_26.apk",
+  "apkName": "xtr.keymapper_28.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-dsN1Niq0Q/rn5m5GO0U6Z9G1PKMFkAjX8GRacxbtLqQ="
+      "hash": "sha256-63FbBjkbIprT+6l/i/rV8896npSbEyi0/5tBd3tI3S8="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-dsN1Niq0Q/rn5m5GO0U6Z9G1PKMFkAjX8GRacxbtLqQ="
+      "hash": "sha256-63FbBjkbIprT+6l/i/rV8896npSbEyi0/5tBd3tI3S8="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-dsN1Niq0Q/rn5m5GO0U6Z9G1PKMFkAjX8GRacxbtLqQ="
+      "hash": "sha256-63FbBjkbIprT+6l/i/rV8896npSbEyi0/5tBd3tI3S8="
     }
   },
-  "version": "2.6.1"
+  "version": "3.0.0"
 }

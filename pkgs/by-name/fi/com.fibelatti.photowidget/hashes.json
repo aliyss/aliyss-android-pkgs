@@ -1,18 +1,18 @@
 {
-  "apkName": "com.fibelatti.photowidget_1500100.apk",
+  "apkName": "com.fibelatti.photowidget_1510100.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-D3rcQ33aJND0821zoRw7ujlK8t2c5DGwnUh6q6PTx6w="
+      "hash": "sha256-clpzkleskEPF+4IBgyk8yQHzv4dDEpeFVnudKg+5h20="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-D3rcQ33aJND0821zoRw7ujlK8t2c5DGwnUh6q6PTx6w="
+      "hash": "sha256-clpzkleskEPF+4IBgyk8yQHzv4dDEpeFVnudKg+5h20="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-D3rcQ33aJND0821zoRw7ujlK8t2c5DGwnUh6q6PTx6w="
+      "hash": "sha256-clpzkleskEPF+4IBgyk8yQHzv4dDEpeFVnudKg+5h20="
     }
   },
-  "version": "1.50.1"
+  "version": "1.51.1"
 }

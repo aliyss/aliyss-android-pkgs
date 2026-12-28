@@ -1,18 +1,18 @@
 {
-  "apkName": "io.freetubeapp.freetube_260000001.apk",
+  "apkName": "io.freetubeapp.freetube_260001001.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-KPwmOfeBYngxPaskXBjrbfdpe9Ak5TJFYOUfRy4Qzj8="
+      "hash": "sha256-NK5udBvFQ4tOoizoEvXhMH/myIsHmG2oNrDqfGElJk4="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-KPwmOfeBYngxPaskXBjrbfdpe9Ak5TJFYOUfRy4Qzj8="
+      "hash": "sha256-NK5udBvFQ4tOoizoEvXhMH/myIsHmG2oNrDqfGElJk4="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-KPwmOfeBYngxPaskXBjrbfdpe9Ak5TJFYOUfRy4Qzj8="
+      "hash": "sha256-NK5udBvFQ4tOoizoEvXhMH/myIsHmG2oNrDqfGElJk4="
     }
   },
-  "version": "0.26.0.1"
+  "version": "0.26.1.1"
 }

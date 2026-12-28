@@ -1,18 +1,18 @@
 {
-  "apkName": "github.daisukikaffuchino.rebootnya_260820.apk",
+  "apkName": "github.daisukikaffuchino.rebootnya_261220.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-9wQviiAzYOAdWGtCLL0jiLrXeYJyGojatDQyNAYM55s="
+      "hash": "sha256-oJ4qy3zWzLEfaIydekdhnW/cgCZvDOchjx82L9aGccE="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-9wQviiAzYOAdWGtCLL0jiLrXeYJyGojatDQyNAYM55s="
+      "hash": "sha256-oJ4qy3zWzLEfaIydekdhnW/cgCZvDOchjx82L9aGccE="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-9wQviiAzYOAdWGtCLL0jiLrXeYJyGojatDQyNAYM55s="
+      "hash": "sha256-oJ4qy3zWzLEfaIydekdhnW/cgCZvDOchjx82L9aGccE="
     }
   },
-  "version": "1.9.0"
+  "version": "1.10.0"
 }

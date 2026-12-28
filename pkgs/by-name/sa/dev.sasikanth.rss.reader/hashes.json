@@ -1,18 +1,18 @@
 {
-  "apkName": "dev.sasikanth.rss.reader_2014.apk",
+  "apkName": "dev.sasikanth.rss.reader_2016.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-mmEpsZdOHgOLiYSi45saOGNKhGNQEniyxMBuqHpS24Y="
+      "hash": "sha256-XSGxKZB007EkGs7+i2Yaf+hl2jwVV/V9nU8Fdjpaqc8="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-mmEpsZdOHgOLiYSi45saOGNKhGNQEniyxMBuqHpS24Y="
+      "hash": "sha256-XSGxKZB007EkGs7+i2Yaf+hl2jwVV/V9nU8Fdjpaqc8="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-mmEpsZdOHgOLiYSi45saOGNKhGNQEniyxMBuqHpS24Y="
+      "hash": "sha256-XSGxKZB007EkGs7+i2Yaf+hl2jwVV/V9nU8Fdjpaqc8="
     }
   },
-  "version": "v3.14.0-FOSS"
+  "version": "v3.16.0-FOSS"
 }

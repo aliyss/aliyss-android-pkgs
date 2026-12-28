@@ -1,18 +1,18 @@
 {
-  "apkName": "de.michelinside.glucodatahandler_1217.apk",
+  "apkName": "de.michelinside.glucodatahandler_1219.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-xpNfjhCMKGoPLdjUPiAi/tJ7E5cdaMOXSlG5QgCRjWA="
+      "hash": "sha256-pNOu+J0WDJj6jVLm+88HL3g2FM24sY/vMnCCgAK27gU="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-xpNfjhCMKGoPLdjUPiAi/tJ7E5cdaMOXSlG5QgCRjWA="
+      "hash": "sha256-pNOu+J0WDJj6jVLm+88HL3g2FM24sY/vMnCCgAK27gU="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-xpNfjhCMKGoPLdjUPiAi/tJ7E5cdaMOXSlG5QgCRjWA="
+      "hash": "sha256-pNOu+J0WDJj6jVLm+88HL3g2FM24sY/vMnCCgAK27gU="
     }
   },
-  "version": "2.5.1"
+  "version": "2.5.1.1"
 }

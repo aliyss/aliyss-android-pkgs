@@ -1,18 +1,18 @@
 {
-  "apkName": "projects.medicationtracker_68.apk",
+  "apkName": "projects.medicationtracker_69.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-o2aho+K6NRBc/QnJh0+7IHKQ/qdaiglXMHgHdnDyA6k="
+      "hash": "sha256-zaKY4BPf1Lr4bOwd7tzGPlL+siFu26Ovj0hpkhNr0E8="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-o2aho+K6NRBc/QnJh0+7IHKQ/qdaiglXMHgHdnDyA6k="
+      "hash": "sha256-zaKY4BPf1Lr4bOwd7tzGPlL+siFu26Ovj0hpkhNr0E8="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-o2aho+K6NRBc/QnJh0+7IHKQ/qdaiglXMHgHdnDyA6k="
+      "hash": "sha256-zaKY4BPf1Lr4bOwd7tzGPlL+siFu26Ovj0hpkhNr0E8="
     }
   },
-  "version": "0.17.20"
+  "version": "0.17.21"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "com.github.frimtec.android.securesmsproxy_2974639.apk",
+  "apkName": "com.github.frimtec.android.securesmsproxy_3167970.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-MW9MqHEr86vZXqg8AVsykiDiAYncP0v6COHaHFo1JBE="
+      "hash": "sha256-EgFD9XlIPxbJZVKGOEMZXQXsSnDsyS7ncp1CCkuC42o="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-MW9MqHEr86vZXqg8AVsykiDiAYncP0v6COHaHFo1JBE="
+      "hash": "sha256-EgFD9XlIPxbJZVKGOEMZXQXsSnDsyS7ncp1CCkuC42o="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-MW9MqHEr86vZXqg8AVsykiDiAYncP0v6COHaHFo1JBE="
+      "hash": "sha256-EgFD9XlIPxbJZVKGOEMZXQXsSnDsyS7ncp1CCkuC42o="
     }
   },
-  "version": "3.8.1"
+  "version": "3.8.2"
 }

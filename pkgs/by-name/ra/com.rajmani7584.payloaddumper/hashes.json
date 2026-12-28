@@ -1,18 +1,18 @@
 {
-  "apkName": "com.rajmani7584.payloaddumper_20260713.apk",
+  "apkName": "com.rajmani7584.payloaddumper_20261225.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-DY1M0ZoLxu97iDxR9pBMNMebd10CPM72mmxLsqZ1ErY="
+      "hash": "sha256-1vprX/Sybz746/weTOITRdTjjnU8tznEX8dy//1aFs0="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-DY1M0ZoLxu97iDxR9pBMNMebd10CPM72mmxLsqZ1ErY="
+      "hash": "sha256-1vprX/Sybz746/weTOITRdTjjnU8tznEX8dy//1aFs0="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-DY1M0ZoLxu97iDxR9pBMNMebd10CPM72mmxLsqZ1ErY="
+      "hash": "sha256-1vprX/Sybz746/weTOITRdTjjnU8tznEX8dy//1aFs0="
     }
   },
-  "version": "5.2"
+  "version": "5.3"
 }

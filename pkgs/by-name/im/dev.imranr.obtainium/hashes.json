@@ -1,18 +1,18 @@
 {
-  "apkName": "dev.imranr.obtainium_33633.apk",
+  "apkName": "dev.imranr.obtainium_33643.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-3YDaYjSNWtV6jVPvQkf5DU9Yw5akq3lyGMo+ttO5aRg="
+      "hash": "sha256-DhWrMGUOe275Fm4rgcwJJRAJ+yQwuFRMnXj91IGckBA="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-3YDaYjSNWtV6jVPvQkf5DU9Yw5akq3lyGMo+ttO5aRg="
+      "hash": "sha256-DhWrMGUOe275Fm4rgcwJJRAJ+yQwuFRMnXj91IGckBA="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-3YDaYjSNWtV6jVPvQkf5DU9Yw5akq3lyGMo+ttO5aRg="
+      "hash": "sha256-DhWrMGUOe275Fm4rgcwJJRAJ+yQwuFRMnXj91IGckBA="
     }
   },
-  "version": "1.7.5"
+  "version": "1.7.6"
 }

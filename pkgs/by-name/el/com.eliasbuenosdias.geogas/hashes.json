@@ -1,18 +1,18 @@
 {
-  "apkName": "com.eliasbuenosdias.geogas_6.apk",
+  "apkName": "com.eliasbuenosdias.geogas_9.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-UlVAs22iDPx5D9pPY1l/+Ccmh+3v3G2zV9o8lhkVCqo="
+      "hash": "sha256-IqcQsFvJ/NKtPP5P9gjfxkGMnUvgMPNgTNRZiBU04Y0="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-UlVAs22iDPx5D9pPY1l/+Ccmh+3v3G2zV9o8lhkVCqo="
+      "hash": "sha256-IqcQsFvJ/NKtPP5P9gjfxkGMnUvgMPNgTNRZiBU04Y0="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-UlVAs22iDPx5D9pPY1l/+Ccmh+3v3G2zV9o8lhkVCqo="
+      "hash": "sha256-IqcQsFvJ/NKtPP5P9gjfxkGMnUvgMPNgTNRZiBU04Y0="
     }
   },
-  "version": "1.0.3"
+  "version": "1.0.6"
 }

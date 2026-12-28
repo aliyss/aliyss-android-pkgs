@@ -1,18 +1,18 @@
 {
-  "apkName": "io.github.turtlepaw.blueskyredirect_3.apk",
+  "apkName": "io.github.turtlepaw.blueskyredirect_4.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-NDIi41pupGdyYjpy8tSQXkSL8mCD1mIN56mNaqDjyyc="
+      "hash": "sha256-j2KNwqWkA08EKBHJ9itLEKpV5Rlb02mJoIK3hrOFQfE="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-NDIi41pupGdyYjpy8tSQXkSL8mCD1mIN56mNaqDjyyc="
+      "hash": "sha256-j2KNwqWkA08EKBHJ9itLEKpV5Rlb02mJoIK3hrOFQfE="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-NDIi41pupGdyYjpy8tSQXkSL8mCD1mIN56mNaqDjyyc="
+      "hash": "sha256-j2KNwqWkA08EKBHJ9itLEKpV5Rlb02mJoIK3hrOFQfE="
     }
   },
-  "version": "1.0.2"
+  "version": "1.0.3"
 }
