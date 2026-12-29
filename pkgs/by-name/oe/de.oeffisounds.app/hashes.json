@@ -1,18 +1,18 @@
 {
-  "apkName": "de.oeffisounds.app_45.apk",
+  "apkName": "de.oeffisounds.app_46.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-V5PMBB8aRoy5DyZ6K+akYw5MSfVWUa8G7TJLLhxZRpQ="
+      "hash": "sha256-2P00rXPguobzpPHagRVrQGMLEVrSWaFTk9+j01abU+I="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-V5PMBB8aRoy5DyZ6K+akYw5MSfVWUa8G7TJLLhxZRpQ="
+      "hash": "sha256-2P00rXPguobzpPHagRVrQGMLEVrSWaFTk9+j01abU+I="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-V5PMBB8aRoy5DyZ6K+akYw5MSfVWUa8G7TJLLhxZRpQ="
+      "hash": "sha256-2P00rXPguobzpPHagRVrQGMLEVrSWaFTk9+j01abU+I="
     }
   },
-  "version": "2.11.2"
+  "version": "2.11.3"
 }

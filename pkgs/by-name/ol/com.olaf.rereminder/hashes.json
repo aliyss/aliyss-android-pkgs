@@ -1,18 +1,18 @@
 {
-  "apkName": "com.olaf.rereminder_10.apk",
+  "apkName": "com.olaf.rereminder_11.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-Ncbxd1vP1PjCTdse+rT0UV5ZRASIwYjFfQdlgKH2vW8="
+      "hash": "sha256-4A/BCPd90poRgCDfYEl56ehKSsrKWngZ3AWy26xFfks="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Ncbxd1vP1PjCTdse+rT0UV5ZRASIwYjFfQdlgKH2vW8="
+      "hash": "sha256-4A/BCPd90poRgCDfYEl56ehKSsrKWngZ3AWy26xFfks="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Ncbxd1vP1PjCTdse+rT0UV5ZRASIwYjFfQdlgKH2vW8="
+      "hash": "sha256-4A/BCPd90poRgCDfYEl56ehKSsrKWngZ3AWy26xFfks="
     }
   },
-  "version": "4.2"
+  "version": "4.3"
 }

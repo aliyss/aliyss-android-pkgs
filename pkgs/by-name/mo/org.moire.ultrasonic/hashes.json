@@ -1,18 +1,18 @@
 {
-  "apkName": "org.moire.ultrasonic_131.apk",
+  "apkName": "org.moire.ultrasonic_132.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-sG5JWOP2BAIo4G4nBymyNjNY0eK6g0itB6frxqD4Xao="
+      "hash": "sha256-dqmxCwN5wVKWNzC9jiH4Ddm4JEcKFKqau1WjhFY7UWc="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-sG5JWOP2BAIo4G4nBymyNjNY0eK6g0itB6frxqD4Xao="
+      "hash": "sha256-dqmxCwN5wVKWNzC9jiH4Ddm4JEcKFKqau1WjhFY7UWc="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-sG5JWOP2BAIo4G4nBymyNjNY0eK6g0itB6frxqD4Xao="
+      "hash": "sha256-dqmxCwN5wVKWNzC9jiH4Ddm4JEcKFKqau1WjhFY7UWc="
     }
   },
-  "version": "4.9.0"
+  "version": "5.0.0"
 }

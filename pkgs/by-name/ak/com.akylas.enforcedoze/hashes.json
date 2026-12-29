@@ -1,18 +1,18 @@
 {
-  "apkName": "com.akylas.enforcedoze_91.apk",
+  "apkName": "com.akylas.enforcedoze_93.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-E1HNiu8cA9QDnkaEAcFQ6TuS6k54yHKprpAYGog3myk="
+      "hash": "sha256-02cCvtR7DiwdwUZt2yFyouO54Z0LOKr1p3jzeGSEdtg="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-E1HNiu8cA9QDnkaEAcFQ6TuS6k54yHKprpAYGog3myk="
+      "hash": "sha256-02cCvtR7DiwdwUZt2yFyouO54Z0LOKr1p3jzeGSEdtg="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-E1HNiu8cA9QDnkaEAcFQ6TuS6k54yHKprpAYGog3myk="
+      "hash": "sha256-02cCvtR7DiwdwUZt2yFyouO54Z0LOKr1p3jzeGSEdtg="
     }
   },
-  "version": "1.10.7"
+  "version": "1.10.9"
 }

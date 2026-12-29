@@ -1,18 +1,18 @@
 {
-  "apkName": "com.deniscerri.ytdl_109010104.apk",
+  "apkName": "com.deniscerri.ytdl_109020004.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-K4yxp8qaRd+F1t4gYRu8WqkTf2ZljoK/eacwfP5spYs="
+      "hash": "sha256-qHYZT+dcEpXJiLlyQcZ2nKIjz7NPEhL9QOMaqV0/ggU="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-K4yxp8qaRd+F1t4gYRu8WqkTf2ZljoK/eacwfP5spYs="
+      "hash": "sha256-qHYZT+dcEpXJiLlyQcZ2nKIjz7NPEhL9QOMaqV0/ggU="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-K4yxp8qaRd+F1t4gYRu8WqkTf2ZljoK/eacwfP5spYs="
+      "hash": "sha256-qHYZT+dcEpXJiLlyQcZ2nKIjz7NPEhL9QOMaqV0/ggU="
     }
   },
-  "version": "1.9.1.1"
+  "version": "1.9.2"
 }

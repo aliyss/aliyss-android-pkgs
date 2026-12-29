@@ -1,18 +1,18 @@
 {
-  "apkName": "com.arslandaim.omegaplayer_6.apk",
+  "apkName": "com.arslandaim.omegaplayer_8.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-ncMZ9ilNEPIJNysA1HWInpAmKdfo7uZ1JL398aNpvYs="
+      "hash": "sha256-lBRStKPHulWDbymN7qbsk/8zeO+3aY9unexdGMgnrk0="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ncMZ9ilNEPIJNysA1HWInpAmKdfo7uZ1JL398aNpvYs="
+      "hash": "sha256-lBRStKPHulWDbymN7qbsk/8zeO+3aY9unexdGMgnrk0="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ncMZ9ilNEPIJNysA1HWInpAmKdfo7uZ1JL398aNpvYs="
+      "hash": "sha256-lBRStKPHulWDbymN7qbsk/8zeO+3aY9unexdGMgnrk0="
     }
   },
-  "version": "1.2.1"
+  "version": "2.5.0"
 }

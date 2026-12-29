@@ -1,18 +1,18 @@
 {
-  "apkName": "dev.zwander.lemmyredirect_53.apk",
+  "apkName": "dev.zwander.lemmyredirect_54.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-1qhqZEw5s6Pxojvf6s3sQ8sT34IJqHN9icsTYFUr9Ks="
+      "hash": "sha256-x9hKoJcDQ4wJC+QkGAXaERTSwT3b82aQDfUxMC/F5j8="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-1qhqZEw5s6Pxojvf6s3sQ8sT34IJqHN9icsTYFUr9Ks="
+      "hash": "sha256-x9hKoJcDQ4wJC+QkGAXaERTSwT3b82aQDfUxMC/F5j8="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-1qhqZEw5s6Pxojvf6s3sQ8sT34IJqHN9icsTYFUr9Ks="
+      "hash": "sha256-x9hKoJcDQ4wJC+QkGAXaERTSwT3b82aQDfUxMC/F5j8="
     }
   },
-  "version": "1.16.7"
+  "version": "1.16.8"
 }

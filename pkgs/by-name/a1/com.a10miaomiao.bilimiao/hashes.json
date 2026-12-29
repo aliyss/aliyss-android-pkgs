@@ -1,18 +1,18 @@
 {
-  "apkName": "com.a10miaomiao.bilimiao_124.apk",
+  "apkName": "com.a10miaomiao.bilimiao_125.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-ebEA2bsWgXw+DT+WKELzRX1yvFhFvGe9TjfZr73I0oc="
+      "hash": "sha256-FtFJ1c6GPAmAHsMhSkbqsVG9K/CohsuqgW4YZKDewh4="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ebEA2bsWgXw+DT+WKELzRX1yvFhFvGe9TjfZr73I0oc="
+      "hash": "sha256-FtFJ1c6GPAmAHsMhSkbqsVG9K/CohsuqgW4YZKDewh4="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ebEA2bsWgXw+DT+WKELzRX1yvFhFvGe9TjfZr73I0oc="
+      "hash": "sha256-FtFJ1c6GPAmAHsMhSkbqsVG9K/CohsuqgW4YZKDewh4="
     }
   },
-  "version": "2.5.4"
+  "version": "2.5.5"
 }

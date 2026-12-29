@@ -1,18 +1,18 @@
 {
-  "apkName": "org.connectbot_11201000.apk",
+  "apkName": "org.connectbot_11202000.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-XkaPS/Zhl1jjdrcolsQ9oEoGI99mEmdhpiTqqi0b/JU="
+      "hash": "sha256-iEcgJAg4lVnbNzuJzoeBPaVIT0ZgOmD/2lDjzxoVmvM="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-XkaPS/Zhl1jjdrcolsQ9oEoGI99mEmdhpiTqqi0b/JU="
+      "hash": "sha256-iEcgJAg4lVnbNzuJzoeBPaVIT0ZgOmD/2lDjzxoVmvM="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-XkaPS/Zhl1jjdrcolsQ9oEoGI99mEmdhpiTqqi0b/JU="
+      "hash": "sha256-iEcgJAg4lVnbNzuJzoeBPaVIT0ZgOmD/2lDjzxoVmvM="
     }
   },
-  "version": "1.12.1-oss"
+  "version": "1.12.2-oss"
 }

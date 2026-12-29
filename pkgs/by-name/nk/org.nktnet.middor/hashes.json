@@ -1,18 +1,18 @@
 {
-  "apkName": "org.nktnet.middor_11.apk",
+  "apkName": "org.nktnet.middor_12.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-aVeLUGMJc8IH/6O+4QwZ8f9VVgNpPOLpAbw+ApM3yyw="
+      "hash": "sha256-5YGryCk1VH6/6RCWUAuM4nnGTkZNXXNcUU7UEK6ftwg="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-aVeLUGMJc8IH/6O+4QwZ8f9VVgNpPOLpAbw+ApM3yyw="
+      "hash": "sha256-5YGryCk1VH6/6RCWUAuM4nnGTkZNXXNcUU7UEK6ftwg="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-aVeLUGMJc8IH/6O+4QwZ8f9VVgNpPOLpAbw+ApM3yyw="
+      "hash": "sha256-5YGryCk1VH6/6RCWUAuM4nnGTkZNXXNcUU7UEK6ftwg="
     }
   },
-  "version": "0.2.2"
+  "version": "0.3.0"
 }

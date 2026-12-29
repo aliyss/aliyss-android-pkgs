@@ -1,6 +1,14 @@
 {
   "versions": [
     {
+      "version": "2026.12.0",
+      "versionCode": 258
+    },
+    {
+      "version": "2026.12.0",
+      "versionCode": 258
+    },
+    {
       "version": "2026.11.1",
       "versionCode": 257
     },
@@ -19,14 +27,6 @@
     {
       "version": "0.95.1",
       "versionCode": 255
-    },
-    {
-      "version": "0.95.1",
-      "versionCode": 255
-    },
-    {
-      "version": "0.94.0",
-      "versionCode": 253
     }
   ]
 }

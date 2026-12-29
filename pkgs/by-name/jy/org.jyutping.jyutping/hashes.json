@@ -1,18 +1,18 @@
 {
-  "apkName": "org.jyutping.jyutping_73.apk",
+  "apkName": "org.jyutping.jyutping_75.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-DHAp97e9P6fQM5pOfYgT9/LQLcxbH7+COQk6u/FjV64="
+      "hash": "sha256-j4lKM7OeCLnJ5uO//ub9GpxdtCbqMA49Uz2sitS0848="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-DHAp97e9P6fQM5pOfYgT9/LQLcxbH7+COQk6u/FjV64="
+      "hash": "sha256-j4lKM7OeCLnJ5uO//ub9GpxdtCbqMA49Uz2sitS0848="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-DHAp97e9P6fQM5pOfYgT9/LQLcxbH7+COQk6u/FjV64="
+      "hash": "sha256-j4lKM7OeCLnJ5uO//ub9GpxdtCbqMA49Uz2sitS0848="
     }
   },
-  "version": "0.68.0"
+  "version": "0.69.0"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "com.xxxx.parcel_75.apk",
+  "apkName": "com.xxxx.parcel_76.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-5zY5Goj4zWxMMF4ke37OirbaEYh9iYJkot6WbLU1h34="
+      "hash": "sha256-HTR9GM5wEqKsyk1IoXWHEKSQ9Ua3DFu363bTz+7oM6M="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-5zY5Goj4zWxMMF4ke37OirbaEYh9iYJkot6WbLU1h34="
+      "hash": "sha256-HTR9GM5wEqKsyk1IoXWHEKSQ9Ua3DFu363bTz+7oM6M="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-5zY5Goj4zWxMMF4ke37OirbaEYh9iYJkot6WbLU1h34="
+      "hash": "sha256-HTR9GM5wEqKsyk1IoXWHEKSQ9Ua3DFu363bTz+7oM6M="
     }
   },
-  "version": "1.0.75"
+  "version": "1.0.76"
 }

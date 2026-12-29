@@ -1,18 +1,18 @@
 {
-  "apkName": "com.rastislavkish.vscan_24.apk",
+  "apkName": "com.rastislavkish.vscan_250.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-aNOZiKIAGIYksKdwxP7Irouo5U5K5Ek1RH6Sj58c9R4="
+      "hash": "sha256-O8S33kthamC90+rZOIREOvAyGx08bNWyJ/Z3JTrsrcQ="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-aNOZiKIAGIYksKdwxP7Irouo5U5K5Ek1RH6Sj58c9R4="
+      "hash": "sha256-O8S33kthamC90+rZOIREOvAyGx08bNWyJ/Z3JTrsrcQ="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-aNOZiKIAGIYksKdwxP7Irouo5U5K5Ek1RH6Sj58c9R4="
+      "hash": "sha256-O8S33kthamC90+rZOIREOvAyGx08bNWyJ/Z3JTrsrcQ="
     }
   },
-  "version": "0.2.4"
+  "version": "0.2.5"
 }

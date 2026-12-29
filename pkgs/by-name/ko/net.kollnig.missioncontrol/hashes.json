@@ -1,18 +1,18 @@
 {
-  "apkName": "net.kollnig.missioncontrol_2026110101.apk",
+  "apkName": "net.kollnig.missioncontrol_2026122601.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-4SJi+xpgxWWOqMOcpx+olpqUdo5E6YGna2UxL+Y2ojk="
+      "hash": "sha256-RMJn2Ix7atGt8ameWaMZ0ZG8ZjeQ59nss9E0QX4cx2k="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-4SJi+xpgxWWOqMOcpx+olpqUdo5E6YGna2UxL+Y2ojk="
+      "hash": "sha256-RMJn2Ix7atGt8ameWaMZ0ZG8ZjeQ59nss9E0QX4cx2k="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-4SJi+xpgxWWOqMOcpx+olpqUdo5E6YGna2UxL+Y2ojk="
+      "hash": "sha256-RMJn2Ix7atGt8ameWaMZ0ZG8ZjeQ59nss9E0QX4cx2k="
     }
   },
-  "version": "2026.11.01"
+  "version": "2026.12.26"
 }

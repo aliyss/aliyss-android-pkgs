@@ -1,18 +1,18 @@
 {
-  "apkName": "com.tomclaw.appsend_1174.apk",
+  "apkName": "com.tomclaw.appsend_1223.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-NbzrKJQ4gK0VWxV/jJVobD5tDAHp5iHRQ1DFvuHgxlE="
+      "hash": "sha256-Kx4XGotfAlIhNdJ2DOFXP8jmwtoooiYSA/Y7TQrvp7U="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-NbzrKJQ4gK0VWxV/jJVobD5tDAHp5iHRQ1DFvuHgxlE="
+      "hash": "sha256-Kx4XGotfAlIhNdJ2DOFXP8jmwtoooiYSA/Y7TQrvp7U="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-NbzrKJQ4gK0VWxV/jJVobD5tDAHp5iHRQ1DFvuHgxlE="
+      "hash": "sha256-Kx4XGotfAlIhNdJ2DOFXP8jmwtoooiYSA/Y7TQrvp7U="
     }
   },
-  "version": "23.0"
+  "version": "24.0"
 }

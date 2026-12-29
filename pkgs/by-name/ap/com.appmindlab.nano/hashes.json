@@ -1,18 +1,18 @@
 {
-  "apkName": "com.appmindlab.nano_1390.apk",
+  "apkName": "com.appmindlab.nano_1391.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-8JxpBR9lczXk8wncbMTksv6dCHAzPWqbTyy7mIp9HFI="
+      "hash": "sha256-195ohP4S25gTf4lMfvAtqVywwQbGL7Qf0Z5R5e8CXbA="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-8JxpBR9lczXk8wncbMTksv6dCHAzPWqbTyy7mIp9HFI="
+      "hash": "sha256-195ohP4S25gTf4lMfvAtqVywwQbGL7Qf0Z5R5e8CXbA="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-8JxpBR9lczXk8wncbMTksv6dCHAzPWqbTyy7mIp9HFI="
+      "hash": "sha256-195ohP4S25gTf4lMfvAtqVywwQbGL7Qf0Z5R5e8CXbA="
     }
   },
-  "version": "4.7.0"
+  "version": "4.7.1"
 }

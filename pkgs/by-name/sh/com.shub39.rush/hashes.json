@@ -1,18 +1,18 @@
 {
-  "apkName": "com.shub39.rush_7560.apk",
+  "apkName": "com.shub39.rush_7570.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-hw8mgXCzckxwLmZ6TBZftZw6y5bHyo86IAUufdSKw54="
+      "hash": "sha256-vU15q2Bz21/Gt7OZ97yh/5T5SppvpOQtv2/v4fvfe3g="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-hw8mgXCzckxwLmZ6TBZftZw6y5bHyo86IAUufdSKw54="
+      "hash": "sha256-vU15q2Bz21/Gt7OZ97yh/5T5SppvpOQtv2/v4fvfe3g="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-hw8mgXCzckxwLmZ6TBZftZw6y5bHyo86IAUufdSKw54="
+      "hash": "sha256-vU15q2Bz21/Gt7OZ97yh/5T5SppvpOQtv2/v4fvfe3g="
     }
   },
-  "version": "7.5.6"
+  "version": "7.5.7"
 }

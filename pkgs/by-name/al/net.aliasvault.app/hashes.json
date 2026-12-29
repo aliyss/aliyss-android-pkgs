@@ -1,18 +1,18 @@
 {
-  "apkName": "net.aliasvault.app_3300900.apk",
+  "apkName": "net.aliasvault.app_3301900.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-Ni72esISiMueeckCqMMjMcfevJpijalXya55YTAbgbM="
+      "hash": "sha256-lc93x+gPSJTYML5mdHMSiyJcO2LopEY0RPRpkNVhPf8="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Ni72esISiMueeckCqMMjMcfevJpijalXya55YTAbgbM="
+      "hash": "sha256-lc93x+gPSJTYML5mdHMSiyJcO2LopEY0RPRpkNVhPf8="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Ni72esISiMueeckCqMMjMcfevJpijalXya55YTAbgbM="
+      "hash": "sha256-lc93x+gPSJTYML5mdHMSiyJcO2LopEY0RPRpkNVhPf8="
     }
   },
-  "version": "0.33.0"
+  "version": "0.33.1"
 }

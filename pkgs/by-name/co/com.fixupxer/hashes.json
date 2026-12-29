@@ -1,18 +1,18 @@
 {
-  "apkName": "com.fixupxer_66.apk",
+  "apkName": "com.fixupxer_68.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-/jaA+oWzVlLQHf7fdKD/0TgTk/Y3lsyOqD6sR0mlrlA="
+      "hash": "sha256-RwDOZzGyn+LpuOPgyx5PKrkii3t8PAb3LT5NaO7U4Y8="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-/jaA+oWzVlLQHf7fdKD/0TgTk/Y3lsyOqD6sR0mlrlA="
+      "hash": "sha256-RwDOZzGyn+LpuOPgyx5PKrkii3t8PAb3LT5NaO7U4Y8="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-/jaA+oWzVlLQHf7fdKD/0TgTk/Y3lsyOqD6sR0mlrlA="
+      "hash": "sha256-RwDOZzGyn+LpuOPgyx5PKrkii3t8PAb3LT5NaO7U4Y8="
     }
   },
-  "version": "2.11.4"
+  "version": "2.11.6"
 }

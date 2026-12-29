@@ -1,18 +1,18 @@
 {
-  "apkName": "com.unciv.app_1293.apk",
+  "apkName": "com.unciv.app_1294.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-NJZ59cK3mNYhtAIv0Ku6ySrL2Jzbd0kEyu54HY3bbJk="
+      "hash": "sha256-j65S2VhBtIJ0vHuEqKELvsFtQniFy9rtphJ7dJT32so="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-NJZ59cK3mNYhtAIv0Ku6ySrL2Jzbd0kEyu54HY3bbJk="
+      "hash": "sha256-j65S2VhBtIJ0vHuEqKELvsFtQniFy9rtphJ7dJT32so="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-NJZ59cK3mNYhtAIv0Ku6ySrL2Jzbd0kEyu54HY3bbJk="
+      "hash": "sha256-j65S2VhBtIJ0vHuEqKELvsFtQniFy9rtphJ7dJT32so="
     }
   },
-  "version": "5.0.8"
+  "version": "5.0.9"
 }

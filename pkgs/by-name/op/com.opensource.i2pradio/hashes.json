@@ -1,18 +1,18 @@
 {
-  "apkName": "com.opensource.i2pradio_10801.apk",
+  "apkName": "com.opensource.i2pradio_10900.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-RyIaU9h1Tac8H49w22fhJ8amZLeiJStDTbai9c1KYCM="
+      "hash": "sha256-Aa4v3DNwycU1AYf2o34HC30coZxS1Xmff7rS/RMWGB8="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-RyIaU9h1Tac8H49w22fhJ8amZLeiJStDTbai9c1KYCM="
+      "hash": "sha256-Aa4v3DNwycU1AYf2o34HC30coZxS1Xmff7rS/RMWGB8="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-RyIaU9h1Tac8H49w22fhJ8amZLeiJStDTbai9c1KYCM="
+      "hash": "sha256-Aa4v3DNwycU1AYf2o34HC30coZxS1Xmff7rS/RMWGB8="
     }
   },
-  "version": "1.8.1"
+  "version": "1.9.0"
 }

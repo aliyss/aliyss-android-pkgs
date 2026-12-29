@@ -1,18 +1,18 @@
 {
-  "apkName": "com.markleaf.notes_195.apk",
+  "apkName": "com.markleaf.notes_196.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-D+32b+YGAExrd7hR1v7wCDC8ciENPOFCPLC6i4uit2E="
+      "hash": "sha256-5jpVyAEWxJURp1DXKshR1D9qqgxoBE5gFL2QaDzjdN0="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-D+32b+YGAExrd7hR1v7wCDC8ciENPOFCPLC6i4uit2E="
+      "hash": "sha256-5jpVyAEWxJURp1DXKshR1D9qqgxoBE5gFL2QaDzjdN0="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-D+32b+YGAExrd7hR1v7wCDC8ciENPOFCPLC6i4uit2E="
+      "hash": "sha256-5jpVyAEWxJURp1DXKshR1D9qqgxoBE5gFL2QaDzjdN0="
     }
   },
-  "version": "2.78.0"
+  "version": "2.79.0"
 }

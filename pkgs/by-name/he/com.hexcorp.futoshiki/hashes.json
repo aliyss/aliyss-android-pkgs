@@ -1,18 +1,18 @@
 {
-  "apkName": "com.hexcorp.futoshiki_5.apk",
+  "apkName": "com.hexcorp.futoshiki_6.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-LiuDBYyp9luK5rU5VAQxiwCFNgoHPHtsVI+LW2YaEuw="
+      "hash": "sha256-x3mWm9FbJWGCncYO3YhWiUen+muAqF1z5MBQ4zj0Z54="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-LiuDBYyp9luK5rU5VAQxiwCFNgoHPHtsVI+LW2YaEuw="
+      "hash": "sha256-x3mWm9FbJWGCncYO3YhWiUen+muAqF1z5MBQ4zj0Z54="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-LiuDBYyp9luK5rU5VAQxiwCFNgoHPHtsVI+LW2YaEuw="
+      "hash": "sha256-x3mWm9FbJWGCncYO3YhWiUen+muAqF1z5MBQ4zj0Z54="
     }
   },
-  "version": "1.4"
+  "version": "1.5"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "com.unitstool_9090.apk",
+  "apkName": "com.unitstool_100000.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-AeIv4qtFwxcYiBZXZFu9I2/gTZ2ou3VyI5U6nTM2rmQ="
+      "hash": "sha256-8fGihwp5JhUjjDC4S30z3ndFl/xDJTiFuwvJxCk3xnY="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-AeIv4qtFwxcYiBZXZFu9I2/gTZ2ou3VyI5U6nTM2rmQ="
+      "hash": "sha256-8fGihwp5JhUjjDC4S30z3ndFl/xDJTiFuwvJxCk3xnY="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-AeIv4qtFwxcYiBZXZFu9I2/gTZ2ou3VyI5U6nTM2rmQ="
+      "hash": "sha256-8fGihwp5JhUjjDC4S30z3ndFl/xDJTiFuwvJxCk3xnY="
     }
   },
-  "version": "1.0.17"
+  "version": "1.0.18"
 }

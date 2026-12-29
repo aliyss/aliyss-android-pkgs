@@ -1,18 +1,18 @@
 {
-  "apkName": "io.evcc.android_54.apk",
+  "apkName": "io.evcc.android_55.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-TGKhKJ2bXdu03nx5aeH1MBmQjBjDGVsbjkvqMAomhJA="
+      "hash": "sha256-9FF8c65k2q0oyPHzNUT8X6VhJjraHdA2PwrFwEpzu2w="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-TGKhKJ2bXdu03nx5aeH1MBmQjBjDGVsbjkvqMAomhJA="
+      "hash": "sha256-9FF8c65k2q0oyPHzNUT8X6VhJjraHdA2PwrFwEpzu2w="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-TGKhKJ2bXdu03nx5aeH1MBmQjBjDGVsbjkvqMAomhJA="
+      "hash": "sha256-9FF8c65k2q0oyPHzNUT8X6VhJjraHdA2PwrFwEpzu2w="
     }
   },
-  "version": "1.7.2"
+  "version": "1.7.3"
 }

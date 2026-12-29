@@ -1,18 +1,18 @@
 {
-  "apkName": "io.keepalive.android_151.apk",
+  "apkName": "io.keepalive.android_156.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-SAYh2nyHCDHLxK1IdrTMuEAAFMEFqPisSLenwwsD91A="
+      "hash": "sha256-lRITv22OIV2ko1YdaG/x8uUiH2od2O/OxhxGsJD2R9A="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-SAYh2nyHCDHLxK1IdrTMuEAAFMEFqPisSLenwwsD91A="
+      "hash": "sha256-lRITv22OIV2ko1YdaG/x8uUiH2od2O/OxhxGsJD2R9A="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-SAYh2nyHCDHLxK1IdrTMuEAAFMEFqPisSLenwwsD91A="
+      "hash": "sha256-lRITv22OIV2ko1YdaG/x8uUiH2od2O/OxhxGsJD2R9A="
     }
   },
-  "version": "1.5.1"
+  "version": "1.5.3"
 }

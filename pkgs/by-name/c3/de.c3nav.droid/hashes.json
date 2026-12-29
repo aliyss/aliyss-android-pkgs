@@ -1,18 +1,18 @@
 {
-  "apkName": "de.c3nav.droid_18040700.apk",
+  "apkName": "de.c3nav.droid_21040801.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-SC5cm5dG81LWFll/P2idR2FP9gBmLmG46ff442uwEl0="
+      "hash": "sha256-jI5nOpgggCmKRoV6pu9HXdx2WjfcgLf27IRehz5swhU="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-SC5cm5dG81LWFll/P2idR2FP9gBmLmG46ff442uwEl0="
+      "hash": "sha256-jI5nOpgggCmKRoV6pu9HXdx2WjfcgLf27IRehz5swhU="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-SC5cm5dG81LWFll/P2idR2FP9gBmLmG46ff442uwEl0="
+      "hash": "sha256-jI5nOpgggCmKRoV6pu9HXdx2WjfcgLf27IRehz5swhU="
     }
   },
-  "version": "4.7.0"
+  "version": "4.8.1"
 }

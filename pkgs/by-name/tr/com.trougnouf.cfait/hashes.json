@@ -1,18 +1,18 @@
 {
-  "apkName": "com.trougnouf.cfait_10202.apk",
+  "apkName": "com.trougnouf.cfait_10203.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-rMxxT2l+rdVnh9riE6dUxnua1wOo4Bp+rCcnSzQXyLQ="
+      "hash": "sha256-6TzrV9u/jgNHbjeTguh5D+qdfyxPYtluur9qvvJoh5U="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-rMxxT2l+rdVnh9riE6dUxnua1wOo4Bp+rCcnSzQXyLQ="
+      "hash": "sha256-6TzrV9u/jgNHbjeTguh5D+qdfyxPYtluur9qvvJoh5U="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-rMxxT2l+rdVnh9riE6dUxnua1wOo4Bp+rCcnSzQXyLQ="
+      "hash": "sha256-6TzrV9u/jgNHbjeTguh5D+qdfyxPYtluur9qvvJoh5U="
     }
   },
-  "version": "1.2.2"
+  "version": "1.2.3"
 }
