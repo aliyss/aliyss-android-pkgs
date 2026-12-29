@@ -1,18 +1,18 @@
 {
-  "apkName": "eu.frigo.dispensa_35.apk",
+  "apkName": "eu.frigo.dispensa_36.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-mo/ZiHh6ro7liuSP9wrObbMYhUUNjAJJrB1ziPboxp0="
+      "hash": "sha256-t6ouEmpmE55cWiGyarQy8jg4iMt2tH7sF2ja2PpTqas="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-mo/ZiHh6ro7liuSP9wrObbMYhUUNjAJJrB1ziPboxp0="
+      "hash": "sha256-t6ouEmpmE55cWiGyarQy8jg4iMt2tH7sF2ja2PpTqas="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-mo/ZiHh6ro7liuSP9wrObbMYhUUNjAJJrB1ziPboxp0="
+      "hash": "sha256-t6ouEmpmE55cWiGyarQy8jg4iMt2tH7sF2ja2PpTqas="
     }
   },
-  "version": "0.1.25-fdroid"
+  "version": "0.1.26-fdroid"
 }

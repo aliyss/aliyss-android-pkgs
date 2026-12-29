@@ -1,18 +1,18 @@
 {
-  "apkName": "finance.valet_115.apk",
+  "apkName": "finance.valet_117.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-kY47Y4uCp7lQ89QxNOvKspsiaYVERCr5Gzf0gAXvuns="
+      "hash": "sha256-TTj5uzTtC9YqbIctjZ+eRJfcTkX76yZtsnAfshTAOm8="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-kY47Y4uCp7lQ89QxNOvKspsiaYVERCr5Gzf0gAXvuns="
+      "hash": "sha256-TTj5uzTtC9YqbIctjZ+eRJfcTkX76yZtsnAfshTAOm8="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-kY47Y4uCp7lQ89QxNOvKspsiaYVERCr5Gzf0gAXvuns="
+      "hash": "sha256-TTj5uzTtC9YqbIctjZ+eRJfcTkX76yZtsnAfshTAOm8="
     }
   },
-  "version": "5.3.0"
+  "version": "5.4.0"
 }

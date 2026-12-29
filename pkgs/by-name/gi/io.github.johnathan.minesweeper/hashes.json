@@ -1,18 +1,18 @@
 {
-  "apkName": "io.github.johnathan.minesweeper_14.apk",
+  "apkName": "io.github.johnathan.minesweeper_15.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-6FKw9m9Jhrml5Iwk8adEFtdbF0QhBl+pI907vPe2t2U="
+      "hash": "sha256-6EvbYO5K0U2n8WrWq+7Tg9q9Wp/eHXeB+2XzBpJs3oc="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-6FKw9m9Jhrml5Iwk8adEFtdbF0QhBl+pI907vPe2t2U="
+      "hash": "sha256-6EvbYO5K0U2n8WrWq+7Tg9q9Wp/eHXeB+2XzBpJs3oc="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-6FKw9m9Jhrml5Iwk8adEFtdbF0QhBl+pI907vPe2t2U="
+      "hash": "sha256-6EvbYO5K0U2n8WrWq+7Tg9q9Wp/eHXeB+2XzBpJs3oc="
     }
   },
-  "version": "1.13"
+  "version": "1.14"
 }

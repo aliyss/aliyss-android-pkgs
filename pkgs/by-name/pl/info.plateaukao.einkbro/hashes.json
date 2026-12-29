@@ -1,18 +1,18 @@
 {
-  "apkName": "info.plateaukao.einkbro_160701.apk",
+  "apkName": "info.plateaukao.einkbro_160800.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-pMopSHFP4upkGqM9JYva8C2HOECjDiD6pU3Jvi5srFc="
+      "hash": "sha256-K9I9EcCf17y3X1NGBtRu61esTcw2Geafao9XwPxs5bg="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-pMopSHFP4upkGqM9JYva8C2HOECjDiD6pU3Jvi5srFc="
+      "hash": "sha256-K9I9EcCf17y3X1NGBtRu61esTcw2Geafao9XwPxs5bg="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-pMopSHFP4upkGqM9JYva8C2HOECjDiD6pU3Jvi5srFc="
+      "hash": "sha256-K9I9EcCf17y3X1NGBtRu61esTcw2Geafao9XwPxs5bg="
     }
   },
-  "version": "16.7.1"
+  "version": "16.8.0"
 }

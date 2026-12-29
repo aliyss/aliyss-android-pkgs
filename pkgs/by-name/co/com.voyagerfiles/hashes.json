@@ -1,18 +1,18 @@
 {
-  "apkName": "com.voyagerfiles_26.apk",
+  "apkName": "com.voyagerfiles_27.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-IWGyJ8NI1/s1nPZ1W3CU+/ZgqJfSidpk2ndTGH8BgiY="
+      "hash": "sha256-PYFMWw43sJcx8ZDFPUIRPkrVl/j36pbiZYCTnbrnl0M="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-IWGyJ8NI1/s1nPZ1W3CU+/ZgqJfSidpk2ndTGH8BgiY="
+      "hash": "sha256-PYFMWw43sJcx8ZDFPUIRPkrVl/j36pbiZYCTnbrnl0M="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-IWGyJ8NI1/s1nPZ1W3CU+/ZgqJfSidpk2ndTGH8BgiY="
+      "hash": "sha256-PYFMWw43sJcx8ZDFPUIRPkrVl/j36pbiZYCTnbrnl0M="
     }
   },
-  "version": "1.16.1"
+  "version": "1.17.0"
 }

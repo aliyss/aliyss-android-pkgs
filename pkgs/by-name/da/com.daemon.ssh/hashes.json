@@ -1,18 +1,18 @@
 {
-  "apkName": "com.daemon.ssh_68.apk",
+  "apkName": "com.daemon.ssh_70.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-gADuIo50psxfG4nHz4/Uomja4BbUbpKQflwKKhUcJ/A="
+      "hash": "sha256-V090KOVp3DQ8DcewQQTED156Qz6iGjSwjLcTxsu1hIY="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-gADuIo50psxfG4nHz4/Uomja4BbUbpKQflwKKhUcJ/A="
+      "hash": "sha256-V090KOVp3DQ8DcewQQTED156Qz6iGjSwjLcTxsu1hIY="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-gADuIo50psxfG4nHz4/Uomja4BbUbpKQflwKKhUcJ/A="
+      "hash": "sha256-V090KOVp3DQ8DcewQQTED156Qz6iGjSwjLcTxsu1hIY="
     }
   },
-  "version": "2.1.50"
+  "version": "2.1.52"
 }

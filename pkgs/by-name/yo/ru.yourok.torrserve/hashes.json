@@ -1,18 +1,18 @@
 {
-  "apkName": "ru.yourok.torrserve_180.apk",
+  "apkName": "ru.yourok.torrserve_181.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-YoQMEI5crOGYsdt5DOI4HSwwkTBUZQsjr2Z3gMkumDg="
+      "hash": "sha256-Z9FAp8KYt6bxzbxeqNNg9WF3dcv8p8GTz4AlS3JSw1o="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-YoQMEI5crOGYsdt5DOI4HSwwkTBUZQsjr2Z3gMkumDg="
+      "hash": "sha256-Z9FAp8KYt6bxzbxeqNNg9WF3dcv8p8GTz4AlS3JSw1o="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-YoQMEI5crOGYsdt5DOI4HSwwkTBUZQsjr2Z3gMkumDg="
+      "hash": "sha256-Z9FAp8KYt6bxzbxeqNNg9WF3dcv8p8GTz4AlS3JSw1o="
     }
   },
-  "version": "MatriX.146.FOSS"
+  "version": "MatriX.181.FOSS"
 }

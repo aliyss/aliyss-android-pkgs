@@ -1,18 +1,18 @@
 {
-  "apkName": "com.concealnetwork.concealmobile_61.apk",
+  "apkName": "com.concealnetwork.concealmobile_62.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-lutW+76wZR2o00EO+FNxY+lNVXAP3sQnGdtAiYbLtq8="
+      "hash": "sha256-TGazioHfIcQUa/cu6MTn4+GI/8j5R2Ht10PDauVKNBI="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-lutW+76wZR2o00EO+FNxY+lNVXAP3sQnGdtAiYbLtq8="
+      "hash": "sha256-TGazioHfIcQUa/cu6MTn4+GI/8j5R2Ht10PDauVKNBI="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-lutW+76wZR2o00EO+FNxY+lNVXAP3sQnGdtAiYbLtq8="
+      "hash": "sha256-TGazioHfIcQUa/cu6MTn4+GI/8j5R2Ht10PDauVKNBI="
     }
   },
-  "version": "6.1.0"
+  "version": "6.2.0"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "duress.keyboard.lite_18.apk",
+  "apkName": "duress.keyboard.lite_19.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-Mvlc9DElSUopFX3emf90cOy4YVQkSSiF8yV592Sy79U="
+      "hash": "sha256-roSZM2FnzN96vuZvOnW47MZbuUQsGp7orAg6JfRv08E="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Mvlc9DElSUopFX3emf90cOy4YVQkSSiF8yV592Sy79U="
+      "hash": "sha256-roSZM2FnzN96vuZvOnW47MZbuUQsGp7orAg6JfRv08E="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Mvlc9DElSUopFX3emf90cOy4YVQkSSiF8yV592Sy79U="
+      "hash": "sha256-roSZM2FnzN96vuZvOnW47MZbuUQsGp7orAg6JfRv08E="
     }
   },
-  "version": "18.0"
+  "version": "19.0"
 }

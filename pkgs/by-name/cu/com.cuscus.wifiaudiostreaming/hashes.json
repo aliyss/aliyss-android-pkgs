@@ -1,18 +1,18 @@
 {
-  "apkName": "com.cuscus.wifiaudiostreaming_13.apk",
+  "apkName": "com.cuscus.wifiaudiostreaming_14.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-6SMoBOHQmWMAapONhwpGN+16Cf3H0kqV0Jc9inAiJeU="
+      "hash": "sha256-56a/xDIvi9IuTLwmbudkdR3TQohOGMzNgO+JJCgnG/A="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-6SMoBOHQmWMAapONhwpGN+16Cf3H0kqV0Jc9inAiJeU="
+      "hash": "sha256-56a/xDIvi9IuTLwmbudkdR3TQohOGMzNgO+JJCgnG/A="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-6SMoBOHQmWMAapONhwpGN+16Cf3H0kqV0Jc9inAiJeU="
+      "hash": "sha256-56a/xDIvi9IuTLwmbudkdR3TQohOGMzNgO+JJCgnG/A="
     }
   },
-  "version": "2.0.0"
+  "version": "2.0.1"
 }

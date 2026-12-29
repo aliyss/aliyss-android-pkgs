@@ -1,18 +1,18 @@
 {
-  "apkName": "com.craftworks.music_311.apk",
+  "apkName": "com.craftworks.music_320.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-CdL0g19lFfg5HE8Vh7qt6es6ZTbpSd57kyBqYdvi7+g="
+      "hash": "sha256-m9msbfGK8D8WMNlwBjQjqVl4lWDGkAlaVuPtFyVZkg0="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-CdL0g19lFfg5HE8Vh7qt6es6ZTbpSd57kyBqYdvi7+g="
+      "hash": "sha256-m9msbfGK8D8WMNlwBjQjqVl4lWDGkAlaVuPtFyVZkg0="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-CdL0g19lFfg5HE8Vh7qt6es6ZTbpSd57kyBqYdvi7+g="
+      "hash": "sha256-m9msbfGK8D8WMNlwBjQjqVl4lWDGkAlaVuPtFyVZkg0="
     }
   },
-  "version": "1.31.1"
+  "version": "1.32"
 }

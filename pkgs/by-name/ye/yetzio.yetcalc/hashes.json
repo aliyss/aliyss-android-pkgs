@@ -1,18 +1,18 @@
 {
-  "apkName": "yetzio.yetcalc_24.apk",
+  "apkName": "yetzio.yetcalc_25.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-azK/c9rFRAVYAm4CLkHoGp/s2sUiFbCWbtScnJ4CdM4="
+      "hash": "sha256-IAhYhn5oHwiQnr7g01zWWMuz2vH9aL9KMgbiLAaWxIo="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-azK/c9rFRAVYAm4CLkHoGp/s2sUiFbCWbtScnJ4CdM4="
+      "hash": "sha256-IAhYhn5oHwiQnr7g01zWWMuz2vH9aL9KMgbiLAaWxIo="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-azK/c9rFRAVYAm4CLkHoGp/s2sUiFbCWbtScnJ4CdM4="
+      "hash": "sha256-IAhYhn5oHwiQnr7g01zWWMuz2vH9aL9KMgbiLAaWxIo="
     }
   },
-  "version": "2.0.8"
+  "version": "2.1.0"
 }

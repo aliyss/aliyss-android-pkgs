@@ -1,18 +1,18 @@
 {
-  "apkName": "de.mepi0011.openinghoursmanager_10003.apk",
+  "apkName": "de.mepi0011.openinghoursmanager_10400.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-DNo0qMSOvpWQpYD1bVd0B3r5itsTBExhh4zau8+TuLw="
+      "hash": "sha256-YmtLRFzW8QNCgoAWdlQYtM4y0iXD0d0Za1dCQHDnXkA="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-DNo0qMSOvpWQpYD1bVd0B3r5itsTBExhh4zau8+TuLw="
+      "hash": "sha256-YmtLRFzW8QNCgoAWdlQYtM4y0iXD0d0Za1dCQHDnXkA="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-DNo0qMSOvpWQpYD1bVd0B3r5itsTBExhh4zau8+TuLw="
+      "hash": "sha256-YmtLRFzW8QNCgoAWdlQYtM4y0iXD0d0Za1dCQHDnXkA="
     }
   },
-  "version": "1.3"
+  "version": "1.4.0"
 }

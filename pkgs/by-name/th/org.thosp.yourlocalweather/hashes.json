@@ -1,18 +1,18 @@
 {
-  "apkName": "org.thosp.yourlocalweather_218.apk",
+  "apkName": "org.thosp.yourlocalweather_219.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-IyDHgCDlia8hmBw6pW1NDLU90S0rW6U/oBi5A7eOktk="
+      "hash": "sha256-duD7RONBfUFa17Z0tYAE8R2g0Uz84Rr+6sPECCaZurU="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-IyDHgCDlia8hmBw6pW1NDLU90S0rW6U/oBi5A7eOktk="
+      "hash": "sha256-duD7RONBfUFa17Z0tYAE8R2g0Uz84Rr+6sPECCaZurU="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-IyDHgCDlia8hmBw6pW1NDLU90S0rW6U/oBi5A7eOktk="
+      "hash": "sha256-duD7RONBfUFa17Z0tYAE8R2g0Uz84Rr+6sPECCaZurU="
     }
   },
-  "version": "7.1.0-FOSS"
+  "version": "7.1.1-FOSS"
 }

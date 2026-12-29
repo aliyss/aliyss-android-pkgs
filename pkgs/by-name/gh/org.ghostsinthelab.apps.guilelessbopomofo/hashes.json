@@ -1,18 +1,18 @@
 {
-  "apkName": "org.ghostsinthelab.apps.guilelessbopomofo_231.apk",
+  "apkName": "org.ghostsinthelab.apps.guilelessbopomofo_237.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-OI68jXYt+MvH0T9V6oeF5Vr2goWqfEf/Xnawvhr5J4g="
+      "hash": "sha256-Cl1YwPs8FPoi3ghbsKngi0XzzRhACukmol1HkzkIH9k="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-OI68jXYt+MvH0T9V6oeF5Vr2goWqfEf/Xnawvhr5J4g="
+      "hash": "sha256-Cl1YwPs8FPoi3ghbsKngi0XzzRhACukmol1HkzkIH9k="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-OI68jXYt+MvH0T9V6oeF5Vr2goWqfEf/Xnawvhr5J4g="
+      "hash": "sha256-Cl1YwPs8FPoi3ghbsKngi0XzzRhACukmol1HkzkIH9k="
     }
   },
-  "version": "5.3.3"
+  "version": "5.3.9"
 }

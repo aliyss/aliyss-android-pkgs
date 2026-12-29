@@ -1,18 +1,18 @@
 {
-  "apkName": "com.afaneca.myfin_32000.apk",
+  "apkName": "com.afaneca.myfin_33000.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-67X/idBxAUb+os9f4jhp1+Z6gnFTXvhS82BEX+ynDRo="
+      "hash": "sha256-nPgD7UGBDyDjQQ+ZvdkTUGPgwF+8Q3rk63BlxOU1+Qs="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-67X/idBxAUb+os9f4jhp1+Z6gnFTXvhS82BEX+ynDRo="
+      "hash": "sha256-nPgD7UGBDyDjQQ+ZvdkTUGPgwF+8Q3rk63BlxOU1+Qs="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-67X/idBxAUb+os9f4jhp1+Z6gnFTXvhS82BEX+ynDRo="
+      "hash": "sha256-nPgD7UGBDyDjQQ+ZvdkTUGPgwF+8Q3rk63BlxOU1+Qs="
     }
   },
-  "version": "3.2.0"
+  "version": "3.3.0"
 }

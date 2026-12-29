@@ -1,18 +1,18 @@
 {
-  "apkName": "com.thomaskuenneth.tkweek_24401.apk",
+  "apkName": "com.thomaskuenneth.tkweek_24501.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-RXvu7F8Mj0BhKKAzQfQkXYAJ+zN4c2PUhd4RC9bVQ90="
+      "hash": "sha256-HBNcG/QDQQYte8KpgsLLXgWRiR7XCe5aN7hRuqn2wDw="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-RXvu7F8Mj0BhKKAzQfQkXYAJ+zN4c2PUhd4RC9bVQ90="
+      "hash": "sha256-HBNcG/QDQQYte8KpgsLLXgWRiR7XCe5aN7hRuqn2wDw="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-RXvu7F8Mj0BhKKAzQfQkXYAJ+zN4c2PUhd4RC9bVQ90="
+      "hash": "sha256-HBNcG/QDQQYte8KpgsLLXgWRiR7XCe5aN7hRuqn2wDw="
     }
   },
-  "version": "2.4.4"
+  "version": "2.4.5"
 }

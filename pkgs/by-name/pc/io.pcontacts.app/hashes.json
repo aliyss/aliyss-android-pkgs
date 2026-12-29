@@ -1,18 +1,18 @@
 {
-  "apkName": "io.pcontacts.app_31.apk",
+  "apkName": "io.pcontacts.app_34.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-9qc61cECfeTtHKKVIMKifgeAASShdlGnJA6Sfnat1H0="
+      "hash": "sha256-oKorNeEsqF9G9YCeqEVeXo4ryY84523mCC84nIfixxo="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-9qc61cECfeTtHKKVIMKifgeAASShdlGnJA6Sfnat1H0="
+      "hash": "sha256-oKorNeEsqF9G9YCeqEVeXo4ryY84523mCC84nIfixxo="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-9qc61cECfeTtHKKVIMKifgeAASShdlGnJA6Sfnat1H0="
+      "hash": "sha256-oKorNeEsqF9G9YCeqEVeXo4ryY84523mCC84nIfixxo="
     }
   },
-  "version": "2.6.1"
+  "version": "2.8.0"
 }

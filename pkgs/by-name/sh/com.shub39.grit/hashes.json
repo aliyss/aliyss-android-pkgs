@@ -1,18 +1,18 @@
 {
-  "apkName": "com.shub39.grit_6560.apk",
+  "apkName": "com.shub39.grit_6570.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-lmWeOVs8Hg6cRMaRymOkPDTflusWmUIKChqCwf8v2a0="
+      "hash": "sha256-CkhsSnpUYIGNYeodOqwZI1gdVhBN9qRXNlu2G/CJquo="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-lmWeOVs8Hg6cRMaRymOkPDTflusWmUIKChqCwf8v2a0="
+      "hash": "sha256-CkhsSnpUYIGNYeodOqwZI1gdVhBN9qRXNlu2G/CJquo="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-lmWeOVs8Hg6cRMaRymOkPDTflusWmUIKChqCwf8v2a0="
+      "hash": "sha256-CkhsSnpUYIGNYeodOqwZI1gdVhBN9qRXNlu2G/CJquo="
     }
   },
-  "version": "6.5.6"
+  "version": "6.5.7"
 }

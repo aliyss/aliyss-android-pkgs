@@ -1,18 +1,18 @@
 {
-  "apkName": "net.moasdawiki.app_53.apk",
+  "apkName": "net.moasdawiki.app_54.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-5+KI1A3aid+ynl3XLDpGp57R//kpoqgXuzmpmt0Hn18="
+      "hash": "sha256-tv4b5quTS4ikKNRftoparKieiwxGjEfTbySp/SmkAUM="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-5+KI1A3aid+ynl3XLDpGp57R//kpoqgXuzmpmt0Hn18="
+      "hash": "sha256-tv4b5quTS4ikKNRftoparKieiwxGjEfTbySp/SmkAUM="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-5+KI1A3aid+ynl3XLDpGp57R//kpoqgXuzmpmt0Hn18="
+      "hash": "sha256-tv4b5quTS4ikKNRftoparKieiwxGjEfTbySp/SmkAUM="
     }
   },
-  "version": "3.9.7.3"
+  "version": "3.9.7.4"
 }

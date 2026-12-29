@@ -1,18 +1,18 @@
 {
-  "apkName": "com.craxiom.networksurvey_121004.apk",
+  "apkName": "com.craxiom.networksurvey_122004.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-Mnf100nbHTsMww73l4ldTzFk8DBDmjFnIEYcz80i4vg="
+      "hash": "sha256-drjv2h9vRbH3cmRReL5NLr/88PmlE4mFaQISfho8ZdU="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Mnf100nbHTsMww73l4ldTzFk8DBDmjFnIEYcz80i4vg="
+      "hash": "sha256-drjv2h9vRbH3cmRReL5NLr/88PmlE4mFaQISfho8ZdU="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Mnf100nbHTsMww73l4ldTzFk8DBDmjFnIEYcz80i4vg="
+      "hash": "sha256-drjv2h9vRbH3cmRReL5NLr/88PmlE4mFaQISfho8ZdU="
     }
   },
-  "version": "2.1"
+  "version": "2.2"
 }

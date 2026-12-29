@@ -1,18 +1,18 @@
 {
-  "apkName": "net.bitplane.android.microphone_10003.apk",
+  "apkName": "net.bitplane.android.microphone_10100.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-7K8jAuqYXj55MJ1hGIt+8tHQhA3+Xteii/qoKVSzr2E="
+      "hash": "sha256-q8YVCI3C7Br2vczjb3PD9EE9ETk3NITmTRrTCQDsC88="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-7K8jAuqYXj55MJ1hGIt+8tHQhA3+Xteii/qoKVSzr2E="
+      "hash": "sha256-q8YVCI3C7Br2vczjb3PD9EE9ETk3NITmTRrTCQDsC88="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-7K8jAuqYXj55MJ1hGIt+8tHQhA3+Xteii/qoKVSzr2E="
+      "hash": "sha256-q8YVCI3C7Br2vczjb3PD9EE9ETk3NITmTRrTCQDsC88="
     }
   },
-  "version": "1.0.3"
+  "version": "1.1.0"
 }

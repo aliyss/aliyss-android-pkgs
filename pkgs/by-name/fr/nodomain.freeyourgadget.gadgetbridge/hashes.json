@@ -1,18 +1,18 @@
 {
-  "apkName": "nodomain.freeyourgadget.gadgetbridge_257_01cce93.apk",
+  "apkName": "nodomain.freeyourgadget.gadgetbridge_258_01cce93.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-UUMg8wHGUlSdQvFVax3dJ2FWYZTwRiSKCzXpvo9aoLM="
+      "hash": "sha256-Ku3u9IDnTKQYVPqOkZZ1d8xOOLd/DGgSCjhaGykHD+s="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-UUMg8wHGUlSdQvFVax3dJ2FWYZTwRiSKCzXpvo9aoLM="
+      "hash": "sha256-Ku3u9IDnTKQYVPqOkZZ1d8xOOLd/DGgSCjhaGykHD+s="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-UUMg8wHGUlSdQvFVax3dJ2FWYZTwRiSKCzXpvo9aoLM="
+      "hash": "sha256-Ku3u9IDnTKQYVPqOkZZ1d8xOOLd/DGgSCjhaGykHD+s="
     }
   },
-  "version": "2026.11.1"
+  "version": "2026.12.0"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "com.github.trivialloop.scorehub_31.apk",
+  "apkName": "com.github.trivialloop.scorehub_32.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-V1barsJZPQKJwG8zWBUlBhqMFrNfqumxZNEk5NkHrfg="
+      "hash": "sha256-+1kqTNLyx1l1J8LdNWgYRz+MbUCAkGVpkNJMLmduGos="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-V1barsJZPQKJwG8zWBUlBhqMFrNfqumxZNEk5NkHrfg="
+      "hash": "sha256-+1kqTNLyx1l1J8LdNWgYRz+MbUCAkGVpkNJMLmduGos="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-V1barsJZPQKJwG8zWBUlBhqMFrNfqumxZNEk5NkHrfg="
+      "hash": "sha256-+1kqTNLyx1l1J8LdNWgYRz+MbUCAkGVpkNJMLmduGos="
     }
   },
-  "version": "1.22.0"
+  "version": "1.23.0"
 }

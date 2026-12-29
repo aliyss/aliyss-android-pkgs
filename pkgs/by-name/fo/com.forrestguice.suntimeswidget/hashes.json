@@ -1,18 +1,18 @@
 {
-  "apkName": "com.forrestguice.suntimeswidget_136.apk",
+  "apkName": "com.forrestguice.suntimeswidget_137.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-50AZXrdP8IfiWGYODatEMMtP5eSJXIbAwKMF5+YHOmk="
+      "hash": "sha256-g42rW41iLT3OkwzofUUwln/EMHdwy8YvMUp41r+UyCo="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-50AZXrdP8IfiWGYODatEMMtP5eSJXIbAwKMF5+YHOmk="
+      "hash": "sha256-g42rW41iLT3OkwzofUUwln/EMHdwy8YvMUp41r+UyCo="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-50AZXrdP8IfiWGYODatEMMtP5eSJXIbAwKMF5+YHOmk="
+      "hash": "sha256-g42rW41iLT3OkwzofUUwln/EMHdwy8YvMUp41r+UyCo="
     }
   },
-  "version": "0.17.6"
+  "version": "0.17.7"
 }

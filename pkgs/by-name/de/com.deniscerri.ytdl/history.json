@@ -1,6 +1,22 @@
 {
   "versions": [
     {
+      "version": "1.9.2",
+      "versionCode": 109020004
+    },
+    {
+      "version": "1.9.2",
+      "versionCode": 109020003
+    },
+    {
+      "version": "1.9.2",
+      "versionCode": 109020002
+    },
+    {
+      "version": "1.9.2",
+      "versionCode": 109020001
+    },
+    {
       "version": "1.9.1.1",
       "versionCode": 109010104
     },
@@ -31,22 +47,6 @@
     {
       "version": "1.9.0",
       "versionCode": 109000001
-    },
-    {
-      "version": "1.8.9.1",
-      "versionCode": 108090104
-    },
-    {
-      "version": "1.8.9.1",
-      "versionCode": 108090103
-    },
-    {
-      "version": "1.8.9.1",
-      "versionCode": 108090102
-    },
-    {
-      "version": "1.8.9.1",
-      "versionCode": 108090101
     }
   ]
 }

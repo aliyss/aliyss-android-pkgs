@@ -1,18 +1,18 @@
 {
-  "apkName": "com.chmouel.liseur_128_394e041.apk",
+  "apkName": "com.chmouel.liseur_144_394e041.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-HOjkGUoJOoH0EAArUrj4RASm5kXI4EjX7FuPpvccUCU="
+      "hash": "sha256-Vn4PTdqx+I0ZMwq/dcF/58X3NIVrT+63Z220SpmD748="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-HOjkGUoJOoH0EAArUrj4RASm5kXI4EjX7FuPpvccUCU="
+      "hash": "sha256-Vn4PTdqx+I0ZMwq/dcF/58X3NIVrT+63Z220SpmD748="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-HOjkGUoJOoH0EAArUrj4RASm5kXI4EjX7FuPpvccUCU="
+      "hash": "sha256-Vn4PTdqx+I0ZMwq/dcF/58X3NIVrT+63Z220SpmD748="
     }
   },
-  "version": "0.39.0"
+  "version": "0.40.0"
 }

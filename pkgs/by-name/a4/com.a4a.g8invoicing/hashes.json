@@ -1,18 +1,18 @@
 {
-  "apkName": "com.a4a.g8invoicing_69.apk",
+  "apkName": "com.a4a.g8invoicing_71.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-z2iS1/RRs8OhdDUuXrXXB0hjhRS4LPCtgqWtSLFCZx8="
+      "hash": "sha256-KP8LeHyQwrS00FxQTy+K9rDaFMvF+F29ewFfsA1UJWY="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-z2iS1/RRs8OhdDUuXrXXB0hjhRS4LPCtgqWtSLFCZx8="
+      "hash": "sha256-KP8LeHyQwrS00FxQTy+K9rDaFMvF+F29ewFfsA1UJWY="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-z2iS1/RRs8OhdDUuXrXXB0hjhRS4LPCtgqWtSLFCZx8="
+      "hash": "sha256-KP8LeHyQwrS00FxQTy+K9rDaFMvF+F29ewFfsA1UJWY="
     }
   },
-  "version": "2.4"
+  "version": "2.6"
 }

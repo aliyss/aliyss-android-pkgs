@@ -1,18 +1,18 @@
 {
-  "apkName": "com.sarangem.zenwell_17.apk",
+  "apkName": "com.sarangem.zenwell_18.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-2ZM/wt5/Dp2azuxEweBKBm//Q9VKfzvNM2Aqj6/UMkI="
+      "hash": "sha256-Vedu8YBlTJoRKBAwiwR+M3yvBItKVaThBB0PMTOVyIw="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-2ZM/wt5/Dp2azuxEweBKBm//Q9VKfzvNM2Aqj6/UMkI="
+      "hash": "sha256-Vedu8YBlTJoRKBAwiwR+M3yvBItKVaThBB0PMTOVyIw="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-2ZM/wt5/Dp2azuxEweBKBm//Q9VKfzvNM2Aqj6/UMkI="
+      "hash": "sha256-Vedu8YBlTJoRKBAwiwR+M3yvBItKVaThBB0PMTOVyIw="
     }
   },
-  "version": "1.7"
+  "version": "1.8"
 }

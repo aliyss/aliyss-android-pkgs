@@ -1,18 +1,18 @@
 {
-  "apkName": "com.growse.android.io.github.hidroh.materialistic_4011.apk",
+  "apkName": "com.growse.android.io.github.hidroh.materialistic_4012.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-ZqBWz8wjYvXWTusEO2vAS6/3qmIzh5lK9+TT7zEmESk="
+      "hash": "sha256-eEiKkG7lTztv7f5wGJycu1MW1lrk0D2nVWKmG4t/pyQ="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ZqBWz8wjYvXWTusEO2vAS6/3qmIzh5lK9+TT7zEmESk="
+      "hash": "sha256-eEiKkG7lTztv7f5wGJycu1MW1lrk0D2nVWKmG4t/pyQ="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ZqBWz8wjYvXWTusEO2vAS6/3qmIzh5lK9+TT7zEmESk="
+      "hash": "sha256-eEiKkG7lTztv7f5wGJycu1MW1lrk0D2nVWKmG4t/pyQ="
     }
   },
-  "version": "v4.0.11"
+  "version": "v4.0.12"
 }

@@ -1,6 +1,22 @@
 {
   "versions": [
     {
+      "version": "2.2",
+      "versionCode": 122004
+    },
+    {
+      "version": "2.2",
+      "versionCode": 122003
+    },
+    {
+      "version": "2.2",
+      "versionCode": 122002
+    },
+    {
+      "version": "2.2",
+      "versionCode": 122001
+    },
+    {
       "version": "2.1",
       "versionCode": 121004
     },
@@ -31,22 +47,6 @@
     {
       "version": "1.56",
       "versionCode": 115
-    },
-    {
-      "version": "1.55",
-      "versionCode": 114
-    },
-    {
-      "version": "1.54",
-      "versionCode": 113
-    },
-    {
-      "version": "1.53",
-      "versionCode": 112
-    },
-    {
-      "version": "1.52",
-      "versionCode": 111
     }
   ]
 }

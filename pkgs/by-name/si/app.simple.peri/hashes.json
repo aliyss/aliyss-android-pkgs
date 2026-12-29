@@ -1,18 +1,18 @@
 {
-  "apkName": "app.simple.peri_988.apk",
+  "apkName": "app.simple.peri_990.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-8VpwK3PmizBMFqoxgg5jl8sHuCNUAncOqm63E2W/rJQ="
+      "hash": "sha256-eN5erjNizvrSkh2vDNrmqvpZ8MUzBxyrEsPZVbr5shk="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-8VpwK3PmizBMFqoxgg5jl8sHuCNUAncOqm63E2W/rJQ="
+      "hash": "sha256-eN5erjNizvrSkh2vDNrmqvpZ8MUzBxyrEsPZVbr5shk="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-8VpwK3PmizBMFqoxgg5jl8sHuCNUAncOqm63E2W/rJQ="
+      "hash": "sha256-eN5erjNizvrSkh2vDNrmqvpZ8MUzBxyrEsPZVbr5shk="
     }
   },
-  "version": "v9.8.8"
+  "version": "v9.9.0"
 }

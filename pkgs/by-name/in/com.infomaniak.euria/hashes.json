@@ -1,18 +1,18 @@
 {
-  "apkName": "com.infomaniak.euria_100400501.apk",
+  "apkName": "com.infomaniak.euria_100400601.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-rPLWlrHb0j+2viG/gdYz/eOI5kK5MI/glXoAAvA1mXk="
+      "hash": "sha256-SRSJAnz103j/tX2p61xl2pooZLomnYtGVbQMQaM7e3Y="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-rPLWlrHb0j+2viG/gdYz/eOI5kK5MI/glXoAAvA1mXk="
+      "hash": "sha256-SRSJAnz103j/tX2p61xl2pooZLomnYtGVbQMQaM7e3Y="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-rPLWlrHb0j+2viG/gdYz/eOI5kK5MI/glXoAAvA1mXk="
+      "hash": "sha256-SRSJAnz103j/tX2p61xl2pooZLomnYtGVbQMQaM7e3Y="
     }
   },
-  "version": "1.4.5"
+  "version": "1.4.6"
 }

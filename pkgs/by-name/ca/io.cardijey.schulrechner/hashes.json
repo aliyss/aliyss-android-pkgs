@@ -1,18 +1,18 @@
 {
-  "apkName": "io.cardijey.schulrechner_11500.apk",
+  "apkName": "io.cardijey.schulrechner_11600.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-uwUiGQRyO3wfxfD4zWZFIx/d/EK6ZMEoFbC0GKHWLiI="
+      "hash": "sha256-fbrIbXI9ocPh8iOtgTnmePYAR5j04F8pPGYnwYDJ8cw="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-uwUiGQRyO3wfxfD4zWZFIx/d/EK6ZMEoFbC0GKHWLiI="
+      "hash": "sha256-fbrIbXI9ocPh8iOtgTnmePYAR5j04F8pPGYnwYDJ8cw="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-uwUiGQRyO3wfxfD4zWZFIx/d/EK6ZMEoFbC0GKHWLiI="
+      "hash": "sha256-fbrIbXI9ocPh8iOtgTnmePYAR5j04F8pPGYnwYDJ8cw="
     }
   },
-  "version": "1.15.0"
+  "version": "1.16.0"
 }

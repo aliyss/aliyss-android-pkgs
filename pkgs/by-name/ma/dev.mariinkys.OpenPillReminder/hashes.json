@@ -1,18 +1,18 @@
 {
-  "apkName": "dev.mariinkys.OpenPillReminder_9.apk",
+  "apkName": "dev.mariinkys.OpenPillReminder_10.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-b1zU5sjh6jbgp93OnPoZugj5oNMIhCx6Oj3x9A/bmPA="
+      "hash": "sha256-/sSqeMftBUaZWNPRIJr+KmHM0SMhWR22DWCtzQIYcNU="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-b1zU5sjh6jbgp93OnPoZugj5oNMIhCx6Oj3x9A/bmPA="
+      "hash": "sha256-/sSqeMftBUaZWNPRIJr+KmHM0SMhWR22DWCtzQIYcNU="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-b1zU5sjh6jbgp93OnPoZugj5oNMIhCx6Oj3x9A/bmPA="
+      "hash": "sha256-/sSqeMftBUaZWNPRIJr+KmHM0SMhWR22DWCtzQIYcNU="
     }
   },
-  "version": "1.0.8"
+  "version": "1.0.9"
 }

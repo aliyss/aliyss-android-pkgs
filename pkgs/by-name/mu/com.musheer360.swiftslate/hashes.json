@@ -1,18 +1,18 @@
 {
-  "apkName": "com.musheer360.swiftslate_299.apk",
+  "apkName": "com.musheer360.swiftslate_322.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-UwOyrIDDhhsFCSSU9ZOiZwhWNt/TTzfgDDx6jV3OJZc="
+      "hash": "sha256-Dp9P/Az4CKngH0HZg/4KLVyWnMawA5Gb211q2BXboB4="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-UwOyrIDDhhsFCSSU9ZOiZwhWNt/TTzfgDDx6jV3OJZc="
+      "hash": "sha256-Dp9P/Az4CKngH0HZg/4KLVyWnMawA5Gb211q2BXboB4="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-UwOyrIDDhhsFCSSU9ZOiZwhWNt/TTzfgDDx6jV3OJZc="
+      "hash": "sha256-Dp9P/Az4CKngH0HZg/4KLVyWnMawA5Gb211q2BXboB4="
     }
   },
-  "version": "1.0.83"
+  "version": "1.0.85"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "com.procrastilearn.app_22.apk",
+  "apkName": "com.procrastilearn.app_23.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-mHj1idtzeLW/tv318Nis/ccPLVkAh5wyAvSUz1Xteg0="
+      "hash": "sha256-UVuRn8LOFg2DsHgl+59H8m0z8iFKwchX+vW4wL9x1dY="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-mHj1idtzeLW/tv318Nis/ccPLVkAh5wyAvSUz1Xteg0="
+      "hash": "sha256-UVuRn8LOFg2DsHgl+59H8m0z8iFKwchX+vW4wL9x1dY="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-mHj1idtzeLW/tv318Nis/ccPLVkAh5wyAvSUz1Xteg0="
+      "hash": "sha256-UVuRn8LOFg2DsHgl+59H8m0z8iFKwchX+vW4wL9x1dY="
     }
   },
-  "version": "1.4.7"
+  "version": "1.4.8"
 }
