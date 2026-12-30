@@ -1,18 +1,18 @@
 {
-  "apkName": "com.aicodix.shredpix_24.apk",
+  "apkName": "com.aicodix.shredpix_25.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-ZQiy0NI4n1GNkm38EFxM2f2hcGtHCWKf6vetH9aEnPc="
+      "hash": "sha256-bOfaGhRAjjYScAYeL7Su7keo9OR3ImvpHM4bcm20Pd4="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ZQiy0NI4n1GNkm38EFxM2f2hcGtHCWKf6vetH9aEnPc="
+      "hash": "sha256-bOfaGhRAjjYScAYeL7Su7keo9OR3ImvpHM4bcm20Pd4="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ZQiy0NI4n1GNkm38EFxM2f2hcGtHCWKf6vetH9aEnPc="
+      "hash": "sha256-bOfaGhRAjjYScAYeL7Su7keo9OR3ImvpHM4bcm20Pd4="
     }
   },
-  "version": "1.23"
+  "version": "1.24"
 }

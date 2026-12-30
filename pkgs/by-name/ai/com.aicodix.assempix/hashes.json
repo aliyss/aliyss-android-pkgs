@@ -1,18 +1,18 @@
 {
-  "apkName": "com.aicodix.assempix_21.apk",
+  "apkName": "com.aicodix.assempix_22.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-bh7obm3DGdsiT7TJ2uYMe3GgZxX2pcUqRxB1NyLPF2M="
+      "hash": "sha256-HnSQlTA3DN7xqOYwKvk1tzPqJT25QYg3hpRCLDXWChE="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-bh7obm3DGdsiT7TJ2uYMe3GgZxX2pcUqRxB1NyLPF2M="
+      "hash": "sha256-HnSQlTA3DN7xqOYwKvk1tzPqJT25QYg3hpRCLDXWChE="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-bh7obm3DGdsiT7TJ2uYMe3GgZxX2pcUqRxB1NyLPF2M="
+      "hash": "sha256-HnSQlTA3DN7xqOYwKvk1tzPqJT25QYg3hpRCLDXWChE="
     }
   },
-  "version": "1.20"
+  "version": "1.21"
 }
