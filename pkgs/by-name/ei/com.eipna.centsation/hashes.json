@@ -1,18 +1,18 @@
 {
-  "apkName": "com.eipna.centsation_9.apk",
+  "apkName": "com.eipna.centsation_11.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-5DbPBLBDVzRBHVut2AcbJkN+Brf89OhHDXO5a+pv5Nw="
+      "hash": "sha256-OrMEWjpL+D3Tym4TnE4OMktG9WiNbfkwLr5IryZKnYU="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-5DbPBLBDVzRBHVut2AcbJkN+Brf89OhHDXO5a+pv5Nw="
+      "hash": "sha256-OrMEWjpL+D3Tym4TnE4OMktG9WiNbfkwLr5IryZKnYU="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-5DbPBLBDVzRBHVut2AcbJkN+Brf89OhHDXO5a+pv5Nw="
+      "hash": "sha256-OrMEWjpL+D3Tym4TnE4OMktG9WiNbfkwLr5IryZKnYU="
     }
   },
-  "version": "1.7.2"
+  "version": "1.8"
 }

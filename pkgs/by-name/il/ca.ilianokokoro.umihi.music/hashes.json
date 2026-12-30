@@ -1,18 +1,18 @@
 {
-  "apkName": "ca.ilianokokoro.umihi.music_11700.apk",
+  "apkName": "ca.ilianokokoro.umihi.music_11701.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-p6VuRm7dIFOPLJI61t0DYOWpqvyIRhCsrLxcHQiF+O0="
+      "hash": "sha256-9len5FcAKs/qPAI6Bo8vsq3rUbEl5P8MHesWliGzTJQ="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-p6VuRm7dIFOPLJI61t0DYOWpqvyIRhCsrLxcHQiF+O0="
+      "hash": "sha256-9len5FcAKs/qPAI6Bo8vsq3rUbEl5P8MHesWliGzTJQ="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-p6VuRm7dIFOPLJI61t0DYOWpqvyIRhCsrLxcHQiF+O0="
+      "hash": "sha256-9len5FcAKs/qPAI6Bo8vsq3rUbEl5P8MHesWliGzTJQ="
     }
   },
-  "version": "1.17.0-store"
+  "version": "1.17.1-store"
 }
