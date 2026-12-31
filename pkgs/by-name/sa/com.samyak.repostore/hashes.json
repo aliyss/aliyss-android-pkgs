@@ -1,18 +1,18 @@
 {
-  "apkName": "com.samyak.repostore_25.apk",
+  "apkName": "com.samyak.repostore_26.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-oJXJJJJXTmFl1I4+iNaUjGDmzKEMWUiuW6dsD1HTJPM="
+      "hash": "sha256-LFs66t+ONYfeEh+TDu6+G0Ib2o5+C/h/Et5WxuywACc="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-oJXJJJJXTmFl1I4+iNaUjGDmzKEMWUiuW6dsD1HTJPM="
+      "hash": "sha256-LFs66t+ONYfeEh+TDu6+G0Ib2o5+C/h/Et5WxuywACc="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-oJXJJJJXTmFl1I4+iNaUjGDmzKEMWUiuW6dsD1HTJPM="
+      "hash": "sha256-LFs66t+ONYfeEh+TDu6+G0Ib2o5+C/h/Et5WxuywACc="
     }
   },
-  "version": "1.0.24"
+  "version": "1.0.25"
 }

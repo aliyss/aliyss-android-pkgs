@@ -1,16 +1,16 @@
 {
   "versions": [
     {
+      "version": "2.4.3",
+      "versionCode": 243000
+    },
+    {
       "version": "2.4.1",
       "versionCode": 241000
     },
     {
       "version": "2.3.8",
       "versionCode": 238000
-    },
-    {
-      "version": "2.3.7",
-      "versionCode": 237000
     }
   ]
 }

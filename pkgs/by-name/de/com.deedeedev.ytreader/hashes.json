@@ -1,18 +1,18 @@
 {
-  "apkName": "com.deedeedev.ytreader_8008.apk",
+  "apkName": "com.deedeedev.ytreader_8009.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-D4KRRrHnQtIjm3Z/f7Dj17IaMCEeFhZyKrjJZUNDXOM="
+      "hash": "sha256-xgKESlQOX6kHAIkdHahsSjDKLDAzdqlJYm0j2co4s1o="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-D4KRRrHnQtIjm3Z/f7Dj17IaMCEeFhZyKrjJZUNDXOM="
+      "hash": "sha256-xgKESlQOX6kHAIkdHahsSjDKLDAzdqlJYm0j2co4s1o="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-D4KRRrHnQtIjm3Z/f7Dj17IaMCEeFhZyKrjJZUNDXOM="
+      "hash": "sha256-xgKESlQOX6kHAIkdHahsSjDKLDAzdqlJYm0j2co4s1o="
     }
   },
-  "version": "0.8.7"
+  "version": "0.8.8"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "m.co.rh.id.a_flash_deck_67.apk",
+  "apkName": "m.co.rh.id.a_flash_deck_68.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-PaBVeDDWMXKGCOPhP40qBKISvGfOAG1CLOvO2xdB4nA="
+      "hash": "sha256-cUb5D0kcjHojP+lgsFgX+alZENfZ3+hG69uO8xQj2uI="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-PaBVeDDWMXKGCOPhP40qBKISvGfOAG1CLOvO2xdB4nA="
+      "hash": "sha256-cUb5D0kcjHojP+lgsFgX+alZENfZ3+hG69uO8xQj2uI="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-PaBVeDDWMXKGCOPhP40qBKISvGfOAG1CLOvO2xdB4nA="
+      "hash": "sha256-cUb5D0kcjHojP+lgsFgX+alZENfZ3+hG69uO8xQj2uI="
     }
   },
-  "version": "2.7.0"
+  "version": "2.8.0"
 }

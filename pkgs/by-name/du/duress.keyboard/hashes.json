@@ -1,18 +1,18 @@
 {
-  "apkName": "duress.keyboard_76.apk",
+  "apkName": "duress.keyboard_77.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-l7+NryecwpaLS8WAAqIyIjPKMdw1dWCxiIUx+G4Z+mE="
+      "hash": "sha256-BBzXTLZuC6jnjYzUexus0U+T2Qo7ad5QcscC1NDgghk="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-l7+NryecwpaLS8WAAqIyIjPKMdw1dWCxiIUx+G4Z+mE="
+      "hash": "sha256-BBzXTLZuC6jnjYzUexus0U+T2Qo7ad5QcscC1NDgghk="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-l7+NryecwpaLS8WAAqIyIjPKMdw1dWCxiIUx+G4Z+mE="
+      "hash": "sha256-BBzXTLZuC6jnjYzUexus0U+T2Qo7ad5QcscC1NDgghk="
     }
   },
-  "version": "7.6"
+  "version": "7.7"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "org.disroot.disrootapp_38.apk",
+  "apkName": "org.disroot.disrootapp_40.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-PdEHFJKT6PukIMZrKT17Yo8gDd6ObHA5Z1/Cz6cUZbw="
+      "hash": "sha256-w0iSjCkq5/nBV/utBXe8khktWQQPeTABv+vwvZThoSo="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-PdEHFJKT6PukIMZrKT17Yo8gDd6ObHA5Z1/Cz6cUZbw="
+      "hash": "sha256-w0iSjCkq5/nBV/utBXe8khktWQQPeTABv+vwvZThoSo="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-PdEHFJKT6PukIMZrKT17Yo8gDd6ObHA5Z1/Cz6cUZbw="
+      "hash": "sha256-w0iSjCkq5/nBV/utBXe8khktWQQPeTABv+vwvZThoSo="
     }
   },
-  "version": "2.2.3"
+  "version": "3.0.1"
 }

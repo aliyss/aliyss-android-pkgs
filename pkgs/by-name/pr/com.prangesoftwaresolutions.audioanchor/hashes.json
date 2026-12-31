@@ -1,18 +1,18 @@
 {
-  "apkName": "com.prangesoftwaresolutions.audioanchor_35.apk",
+  "apkName": "com.prangesoftwaresolutions.audioanchor_36.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-hFYey0muXYLd/ccyu9Ru6wd78J8CHOi07LnMoERk348="
+      "hash": "sha256-Dk24qTWoHcaxuo2zfOKh9TQNP6jac3F9hcEout6tX5k="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-hFYey0muXYLd/ccyu9Ru6wd78J8CHOi07LnMoERk348="
+      "hash": "sha256-Dk24qTWoHcaxuo2zfOKh9TQNP6jac3F9hcEout6tX5k="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-hFYey0muXYLd/ccyu9Ru6wd78J8CHOi07LnMoERk348="
+      "hash": "sha256-Dk24qTWoHcaxuo2zfOKh9TQNP6jac3F9hcEout6tX5k="
     }
   },
-  "version": "2.7.1"
+  "version": "2.7.2"
 }

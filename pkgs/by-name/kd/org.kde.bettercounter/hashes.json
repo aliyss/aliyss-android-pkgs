@@ -1,18 +1,18 @@
 {
-  "apkName": "org.kde.bettercounter_60300.apk",
+  "apkName": "org.kde.bettercounter_60301.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-dMxQIfz/eIQU2GgMb4bPy/DZdYCHFD+jY4+aEbJDb/I="
+      "hash": "sha256-U2So2VKZIWrWBfE8oN7PmGV4Vp4ubwl60qKNq4forpI="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-dMxQIfz/eIQU2GgMb4bPy/DZdYCHFD+jY4+aEbJDb/I="
+      "hash": "sha256-U2So2VKZIWrWBfE8oN7PmGV4Vp4ubwl60qKNq4forpI="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-dMxQIfz/eIQU2GgMb4bPy/DZdYCHFD+jY4+aEbJDb/I="
+      "hash": "sha256-U2So2VKZIWrWBfE8oN7PmGV4Vp4ubwl60qKNq4forpI="
     }
   },
-  "version": "6.3.0"
+  "version": "6.3.1"
 }

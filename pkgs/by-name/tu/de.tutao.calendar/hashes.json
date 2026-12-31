@@ -1,18 +1,18 @@
 {
-  "apkName": "de.tutao.calendar_397.apk",
+  "apkName": "de.tutao.calendar_410.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-72owGKM0ljoYCNBhZuOh+wgj+vQ3nqG5F65mv3qvl1k="
+      "hash": "sha256-+SAiaEWC2KcEgzuXD3R9DzeRbL9W1vn67ZOGXCCy7GU="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-72owGKM0ljoYCNBhZuOh+wgj+vQ3nqG5F65mv3qvl1k="
+      "hash": "sha256-+SAiaEWC2KcEgzuXD3R9DzeRbL9W1vn67ZOGXCCy7GU="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-72owGKM0ljoYCNBhZuOh+wgj+vQ3nqG5F65mv3qvl1k="
+      "hash": "sha256-+SAiaEWC2KcEgzuXD3R9DzeRbL9W1vn67ZOGXCCy7GU="
     }
   },
-  "version": "375.261202.1"
+  "version": "377.261224.0"
 }

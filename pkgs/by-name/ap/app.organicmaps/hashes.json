@@ -1,18 +1,18 @@
 {
-  "apkName": "app.organicmaps_26122301.apk",
+  "apkName": "app.organicmaps_26122602.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-DPAOLwr3qpdrfDPjrigX/2ysttyyGeRD8xVA578jkEY="
+      "hash": "sha256-PTm5yUTczeneCm/IIfoQo2ZGIM8F9yQgfDVO5yILIsI="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-DPAOLwr3qpdrfDPjrigX/2ysttyyGeRD8xVA578jkEY="
+      "hash": "sha256-PTm5yUTczeneCm/IIfoQo2ZGIM8F9yQgfDVO5yILIsI="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-DPAOLwr3qpdrfDPjrigX/2ysttyyGeRD8xVA578jkEY="
+      "hash": "sha256-PTm5yUTczeneCm/IIfoQo2ZGIM8F9yQgfDVO5yILIsI="
     }
   },
-  "version": "2026.12.23-1-FDroid"
+  "version": "2026.12.26-2-FDroid"
 }

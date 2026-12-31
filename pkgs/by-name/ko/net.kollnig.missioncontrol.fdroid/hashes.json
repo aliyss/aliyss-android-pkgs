@@ -1,18 +1,18 @@
 {
-  "apkName": "net.kollnig.missioncontrol.fdroid_2026110101.apk",
+  "apkName": "net.kollnig.missioncontrol.fdroid_2026122601.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-Z2XKJ4idkfQcBZghUfR+KE6DH9FBJLnNF+UDHENaK/E="
+      "hash": "sha256-wtBBGFSy6/2cQAVuqg4XGbisfpIrmnZot0vP2fx7wzk="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Z2XKJ4idkfQcBZghUfR+KE6DH9FBJLnNF+UDHENaK/E="
+      "hash": "sha256-wtBBGFSy6/2cQAVuqg4XGbisfpIrmnZot0vP2fx7wzk="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Z2XKJ4idkfQcBZghUfR+KE6DH9FBJLnNF+UDHENaK/E="
+      "hash": "sha256-wtBBGFSy6/2cQAVuqg4XGbisfpIrmnZot0vP2fx7wzk="
     }
   },
-  "version": "2026.11.01-fdroid"
+  "version": "2026.12.26-fdroid"
 }

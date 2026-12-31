@@ -1,18 +1,18 @@
 {
-  "apkName": "io.theficos.quire_261225000.apk",
+  "apkName": "io.theficos.quire_261226000.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-ru5QkYSrvEkePM8lTzAwNUksFiSq1L1GBruJ2Q/2gz0="
+      "hash": "sha256-dxc/JrfvzqiF7lsJTmLXlEYoy1piPfr54GrE5AWTjno="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ru5QkYSrvEkePM8lTzAwNUksFiSq1L1GBruJ2Q/2gz0="
+      "hash": "sha256-dxc/JrfvzqiF7lsJTmLXlEYoy1piPfr54GrE5AWTjno="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ru5QkYSrvEkePM8lTzAwNUksFiSq1L1GBruJ2Q/2gz0="
+      "hash": "sha256-dxc/JrfvzqiF7lsJTmLXlEYoy1piPfr54GrE5AWTjno="
     }
   },
-  "version": "2026.12.25.1"
+  "version": "2026.12.26.1"
 }

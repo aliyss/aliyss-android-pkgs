@@ -1,18 +1,18 @@
 {
-  "apkName": "dev.anilbeesetti.nextplayer_78.apk",
+  "apkName": "dev.anilbeesetti.nextplayer_79.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-FE9CA8ORG9NjivgS+GTaqUgVGvY2zrfMlLE8OGFeicw="
+      "hash": "sha256-YGTv23sM9wxLmOhJjaKIDBWMGt4gSZc7qlc+CJUjNBA="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-FE9CA8ORG9NjivgS+GTaqUgVGvY2zrfMlLE8OGFeicw="
+      "hash": "sha256-YGTv23sM9wxLmOhJjaKIDBWMGt4gSZc7qlc+CJUjNBA="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-FE9CA8ORG9NjivgS+GTaqUgVGvY2zrfMlLE8OGFeicw="
+      "hash": "sha256-YGTv23sM9wxLmOhJjaKIDBWMGt4gSZc7qlc+CJUjNBA="
     }
   },
-  "version": "0.21.0"
+  "version": "0.22.0"
 }

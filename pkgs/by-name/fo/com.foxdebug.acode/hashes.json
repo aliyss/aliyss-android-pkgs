@@ -1,18 +1,18 @@
 {
-  "apkName": "com.foxdebug.acode_1033.apk",
+  "apkName": "com.foxdebug.acode_1034.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-7I6nj0s23Hzth5m6V9KLc9T69bVjGziea/9AH2g1EFc="
+      "hash": "sha256-UL+qVh/ddz3pOkBt6uuhoKRuynIeyZg4goD1WnuKmsc="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-7I6nj0s23Hzth5m6V9KLc9T69bVjGziea/9AH2g1EFc="
+      "hash": "sha256-UL+qVh/ddz3pOkBt6uuhoKRuynIeyZg4goD1WnuKmsc="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-7I6nj0s23Hzth5m6V9KLc9T69bVjGziea/9AH2g1EFc="
+      "hash": "sha256-UL+qVh/ddz3pOkBt6uuhoKRuynIeyZg4goD1WnuKmsc="
     }
   },
-  "version": "1.13.11"
+  "version": "1.13.12"
 }

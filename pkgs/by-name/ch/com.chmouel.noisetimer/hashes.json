@@ -1,18 +1,18 @@
 {
-  "apkName": "com.chmouel.noisetimer_3.apk",
+  "apkName": "com.chmouel.noisetimer_4.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-FRg7CDawXCJmEHWSUOzUxXjAiEur3J9B2QTWO23E338="
+      "hash": "sha256-TG5z7MSxI7L86YQ0w3GYJzjVI+zqkgCCfDyW3Vo9ZgM="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-FRg7CDawXCJmEHWSUOzUxXjAiEur3J9B2QTWO23E338="
+      "hash": "sha256-TG5z7MSxI7L86YQ0w3GYJzjVI+zqkgCCfDyW3Vo9ZgM="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-FRg7CDawXCJmEHWSUOzUxXjAiEur3J9B2QTWO23E338="
+      "hash": "sha256-TG5z7MSxI7L86YQ0w3GYJzjVI+zqkgCCfDyW3Vo9ZgM="
     }
   },
-  "version": "1.0.2"
+  "version": "1.1.0"
 }

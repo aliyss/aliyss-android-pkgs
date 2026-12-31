@@ -1,18 +1,18 @@
 {
-  "apkName": "com.prof18.feedflow_6244.apk",
+  "apkName": "com.prof18.feedflow_6250.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-Y7Hv6oPo5tnpWjajeJo5krQwkKsefzkSTu6u8KjheOI="
+      "hash": "sha256-BUYXROmQEnmM9PPWOzGKC97QSCh5IwzI4AhvFlXzj30="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Y7Hv6oPo5tnpWjajeJo5krQwkKsefzkSTu6u8KjheOI="
+      "hash": "sha256-BUYXROmQEnmM9PPWOzGKC97QSCh5IwzI4AhvFlXzj30="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Y7Hv6oPo5tnpWjajeJo5krQwkKsefzkSTu6u8KjheOI="
+      "hash": "sha256-BUYXROmQEnmM9PPWOzGKC97QSCh5IwzI4AhvFlXzj30="
     }
   },
-  "version": "1.22.0"
+  "version": "1.23.0"
 }

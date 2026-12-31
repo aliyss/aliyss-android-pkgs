@@ -1,18 +1,18 @@
 {
-  "apkName": "com.meteocool_38.apk",
+  "apkName": "com.meteocool_39.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-r4autGvEf6mXPyFnWnOsvRVB+o9mqq88+Exe1Wk9EE0="
+      "hash": "sha256-QWv5HAOMU9oDnNTKJiBO+pEBbmDCxxTe1S8RGgVjpGQ="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-r4autGvEf6mXPyFnWnOsvRVB+o9mqq88+Exe1Wk9EE0="
+      "hash": "sha256-QWv5HAOMU9oDnNTKJiBO+pEBbmDCxxTe1S8RGgVjpGQ="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-r4autGvEf6mXPyFnWnOsvRVB+o9mqq88+Exe1Wk9EE0="
+      "hash": "sha256-QWv5HAOMU9oDnNTKJiBO+pEBbmDCxxTe1S8RGgVjpGQ="
     }
   },
-  "version": "4.1.2"
+  "version": "4.1.3"
 }

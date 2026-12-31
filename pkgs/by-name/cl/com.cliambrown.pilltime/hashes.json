@@ -1,18 +1,18 @@
 {
-  "apkName": "com.cliambrown.pilltime_25.apk",
+  "apkName": "com.cliambrown.pilltime_26.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-TtofybLnVBvmpMP8gpLwqCRk5DZIWuEi9QyegPSd2LY="
+      "hash": "sha256-0JcALMss9F2NZF2RKrIPHQ8lb7y7MKEzvdROne1B0lg="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-TtofybLnVBvmpMP8gpLwqCRk5DZIWuEi9QyegPSd2LY="
+      "hash": "sha256-0JcALMss9F2NZF2RKrIPHQ8lb7y7MKEzvdROne1B0lg="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-TtofybLnVBvmpMP8gpLwqCRk5DZIWuEi9QyegPSd2LY="
+      "hash": "sha256-0JcALMss9F2NZF2RKrIPHQ8lb7y7MKEzvdROne1B0lg="
     }
   },
-  "version": "25.0"
+  "version": "26.0"
 }
