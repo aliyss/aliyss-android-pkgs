@@ -1,18 +1,18 @@
 {
-  "apkName": "com.espruino.gadgetbridge.banglejs_257_01cce93.apk",
+  "apkName": "com.espruino.gadgetbridge.banglejs_258_01cce93.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-z/mVwhyvlBWON4oGYXNFdFNhYKSBPrLV2NPZEvvFbtA="
+      "hash": "sha256-i6Loh8fOGuRsdU75jN7yKmHHpYuQwPf70pDWpnGWH6U="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-z/mVwhyvlBWON4oGYXNFdFNhYKSBPrLV2NPZEvvFbtA="
+      "hash": "sha256-i6Loh8fOGuRsdU75jN7yKmHHpYuQwPf70pDWpnGWH6U="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-z/mVwhyvlBWON4oGYXNFdFNhYKSBPrLV2NPZEvvFbtA="
+      "hash": "sha256-i6Loh8fOGuRsdU75jN7yKmHHpYuQwPf70pDWpnGWH6U="
     }
   },
-  "version": "2026.11.1-banglejs"
+  "version": "2026.12.0-banglejs"
 }

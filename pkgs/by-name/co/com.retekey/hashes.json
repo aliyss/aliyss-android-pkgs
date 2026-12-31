@@ -1,18 +1,18 @@
 {
-  "apkName": "com.retekey_221.apk",
+  "apkName": "com.retekey_224.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-KyDD0TyANV/cgQWvwo8pcL5W+1zo2HZlE8CM2atvqlA="
+      "hash": "sha256-jaUBwptA089N/XYJMouX0Q5T5ODD14Bbqz1Vx6U9Hkg="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-KyDD0TyANV/cgQWvwo8pcL5W+1zo2HZlE8CM2atvqlA="
+      "hash": "sha256-jaUBwptA089N/XYJMouX0Q5T5ODD14Bbqz1Vx6U9Hkg="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-KyDD0TyANV/cgQWvwo8pcL5W+1zo2HZlE8CM2atvqlA="
+      "hash": "sha256-jaUBwptA089N/XYJMouX0Q5T5ODD14Bbqz1Vx6U9Hkg="
     }
   },
-  "version": "0.2.18"
+  "version": "0.2.21"
 }

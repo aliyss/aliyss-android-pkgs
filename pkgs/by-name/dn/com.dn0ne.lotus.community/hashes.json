@@ -1,18 +1,18 @@
 {
-  "apkName": "com.dn0ne.lotus.community_1009002.apk",
+  "apkName": "com.dn0ne.lotus.community_1009006.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-lwysZ7nUNQYJZ9VBpVnbIwHJe0jKknEHh1Uez8jbTL4="
+      "hash": "sha256-4SK9kJcG/kr6xaZa4ytXfalDx43LUezPw0F5pn4Y3bg="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-lwysZ7nUNQYJZ9VBpVnbIwHJe0jKknEHh1Uez8jbTL4="
+      "hash": "sha256-4SK9kJcG/kr6xaZa4ytXfalDx43LUezPw0F5pn4Y3bg="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-lwysZ7nUNQYJZ9VBpVnbIwHJe0jKknEHh1Uez8jbTL4="
+      "hash": "sha256-4SK9kJcG/kr6xaZa4ytXfalDx43LUezPw0F5pn4Y3bg="
     }
   },
-  "version": "1.9.2-community"
+  "version": "1.9.6-community"
 }

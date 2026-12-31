@@ -1,6 +1,14 @@
 {
   "versions": [
     {
+      "version": "2026.12.0-banglejs",
+      "versionCode": 258
+    },
+    {
+      "version": "2026.12.0-banglejs",
+      "versionCode": 258
+    },
+    {
       "version": "2026.11.1-banglejs",
       "versionCode": 257
     },
@@ -15,10 +23,6 @@
     {
       "version": "2026.11.0-banglejs",
       "versionCode": 256
-    },
-    {
-      "version": "0.95.1-banglejs",
-      "versionCode": 255
     },
     {
       "version": "0.95.1-banglejs",

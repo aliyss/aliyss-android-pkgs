@@ -1,16 +1,16 @@
 {
   "versions": [
     {
+      "version": "2026.12.26-2-FDroid",
+      "versionCode": 26122602
+    },
+    {
       "version": "2026.12.23-1-FDroid",
       "versionCode": 26122301
     },
     {
       "version": "2026.12.02-5-FDroid",
       "versionCode": 26120205
-    },
-    {
-      "version": "2026.11.11-39-FDroid",
-      "versionCode": 26111139
     }
   ]
 }

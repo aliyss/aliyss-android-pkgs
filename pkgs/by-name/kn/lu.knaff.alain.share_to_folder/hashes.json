@@ -1,18 +1,18 @@
 {
-  "apkName": "lu.knaff.alain.share_to_folder_112.apk",
+  "apkName": "lu.knaff.alain.share_to_folder_113.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-ZPFb3iMqhXh9ZcVcJtJaNi7joZjUnBy32Kgil6o0yOs="
+      "hash": "sha256-qe1xW4uJGdLy/rKWvE5GqNUtMZ0ywtK6achyx210Mxc="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ZPFb3iMqhXh9ZcVcJtJaNi7joZjUnBy32Kgil6o0yOs="
+      "hash": "sha256-qe1xW4uJGdLy/rKWvE5GqNUtMZ0ywtK6achyx210Mxc="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ZPFb3iMqhXh9ZcVcJtJaNi7joZjUnBy32Kgil6o0yOs="
+      "hash": "sha256-qe1xW4uJGdLy/rKWvE5GqNUtMZ0ywtK6achyx210Mxc="
     }
   },
-  "version": "0.1.12"
+  "version": "0.1.13"
 }

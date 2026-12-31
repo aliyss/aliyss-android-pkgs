@@ -1,18 +1,18 @@
 {
-  "apkName": "com.aurora.adroid_201.apk",
+  "apkName": "com.aurora.adroid_210.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-kmedr+5mx9lJyPemX/PylEFAV4u2h80W9ekklcuMQIc="
+      "hash": "sha256-OZgiG4IseXS0NvcC60vINwK8FIoAhhfAa9j4vQ6ur1A="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-kmedr+5mx9lJyPemX/PylEFAV4u2h80W9ekklcuMQIc="
+      "hash": "sha256-OZgiG4IseXS0NvcC60vINwK8FIoAhhfAa9j4vQ6ur1A="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-kmedr+5mx9lJyPemX/PylEFAV4u2h80W9ekklcuMQIc="
+      "hash": "sha256-OZgiG4IseXS0NvcC60vINwK8FIoAhhfAa9j4vQ6ur1A="
     }
   },
-  "version": "2.0.1"
+  "version": "2.1.0"
 }

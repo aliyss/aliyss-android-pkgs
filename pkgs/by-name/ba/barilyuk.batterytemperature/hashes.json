@@ -1,18 +1,18 @@
 {
-  "apkName": "barilyuk.batterytemperature_5.apk",
+  "apkName": "barilyuk.batterytemperature_6.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-aCsQs5A+SnwnkvG4AOY0No5J6iWRBSj5wd7KLRirZHU="
+      "hash": "sha256-lJDAwkFlOOxXlmROZdyAlQJAYHxZczMHBLoajYyjLMM="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-aCsQs5A+SnwnkvG4AOY0No5J6iWRBSj5wd7KLRirZHU="
+      "hash": "sha256-lJDAwkFlOOxXlmROZdyAlQJAYHxZczMHBLoajYyjLMM="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-aCsQs5A+SnwnkvG4AOY0No5J6iWRBSj5wd7KLRirZHU="
+      "hash": "sha256-lJDAwkFlOOxXlmROZdyAlQJAYHxZczMHBLoajYyjLMM="
     }
   },
-  "version": "1.4"
+  "version": "1.5"
 }

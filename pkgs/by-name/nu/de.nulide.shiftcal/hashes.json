@@ -1,18 +1,18 @@
 {
-  "apkName": "de.nulide.shiftcal_56.apk",
+  "apkName": "de.nulide.shiftcal_57.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-vdEgeuourv7gf/O6+xZc2G+Ap5ip8EfEpPOd3kRj/2g="
+      "hash": "sha256-x4G5vNJenrN50asyB7adIdQB7gib0C7Av77fASSJ+Ik="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-vdEgeuourv7gf/O6+xZc2G+Ap5ip8EfEpPOd3kRj/2g="
+      "hash": "sha256-x4G5vNJenrN50asyB7adIdQB7gib0C7Av77fASSJ+Ik="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-vdEgeuourv7gf/O6+xZc2G+Ap5ip8EfEpPOd3kRj/2g="
+      "hash": "sha256-x4G5vNJenrN50asyB7adIdQB7gib0C7Av77fASSJ+Ik="
     }
   },
-  "version": "3.1.1"
+  "version": "3.2.0"
 }

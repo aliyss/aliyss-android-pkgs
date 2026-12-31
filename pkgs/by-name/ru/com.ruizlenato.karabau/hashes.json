@@ -1,18 +1,18 @@
 {
-  "apkName": "com.ruizlenato.karabau_9.apk",
+  "apkName": "com.ruizlenato.karabau_10.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-BhkGVpAOWsmo8MjwXQEIuro840S0NUdrB3hFdigxhJQ="
+      "hash": "sha256-haodhkXihUSiM1xqBanpVacKaKf8UxfnmDybFOv7SzY="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-BhkGVpAOWsmo8MjwXQEIuro840S0NUdrB3hFdigxhJQ="
+      "hash": "sha256-haodhkXihUSiM1xqBanpVacKaKf8UxfnmDybFOv7SzY="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-BhkGVpAOWsmo8MjwXQEIuro840S0NUdrB3hFdigxhJQ="
+      "hash": "sha256-haodhkXihUSiM1xqBanpVacKaKf8UxfnmDybFOv7SzY="
     }
   },
-  "version": "1.5.0"
+  "version": "1.5.1"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "ca.vaults.randomlydie_60101.apk",
+  "apkName": "ca.vaults.randomlydie_60500.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-ypf017Fx1vhB3rnWJ0U/EHeqCqLne7Z8LE8dA9OPmbs="
+      "hash": "sha256-LfWzB12syIOQSC/E2UIGMrHPq7JC5X/9G6HV+l+pQqY="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ypf017Fx1vhB3rnWJ0U/EHeqCqLne7Z8LE8dA9OPmbs="
+      "hash": "sha256-LfWzB12syIOQSC/E2UIGMrHPq7JC5X/9G6HV+l+pQqY="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ypf017Fx1vhB3rnWJ0U/EHeqCqLne7Z8LE8dA9OPmbs="
+      "hash": "sha256-LfWzB12syIOQSC/E2UIGMrHPq7JC5X/9G6HV+l+pQqY="
     }
   },
-  "version": "6.1.1"
+  "version": "6.5.0"
 }

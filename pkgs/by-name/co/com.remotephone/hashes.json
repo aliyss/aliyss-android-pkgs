@@ -1,18 +1,18 @@
 {
-  "apkName": "com.remotephone_9.apk",
+  "apkName": "com.remotephone_10.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-JTotLI2zOevilLrDPRuNuLw8b3XEcbkEV9k0AbuzEiY="
+      "hash": "sha256-Kze/OGeWQU7EOvVjySJD7XY9rv8oMBGHWUipyr3PDJQ="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-JTotLI2zOevilLrDPRuNuLw8b3XEcbkEV9k0AbuzEiY="
+      "hash": "sha256-Kze/OGeWQU7EOvVjySJD7XY9rv8oMBGHWUipyr3PDJQ="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-JTotLI2zOevilLrDPRuNuLw8b3XEcbkEV9k0AbuzEiY="
+      "hash": "sha256-Kze/OGeWQU7EOvVjySJD7XY9rv8oMBGHWUipyr3PDJQ="
     }
   },
-  "version": "2.3.1"
+  "version": "2.4.0"
 }

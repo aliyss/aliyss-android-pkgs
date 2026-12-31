@@ -1,18 +1,18 @@
 {
-  "apkName": "org.proninyaroslav.libretorrent_9000354.apk",
+  "apkName": "org.proninyaroslav.libretorrent_9000374.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-UnbMar1rso9/siuBuNuMatRZsIOAyX3dJS9GYvhIt3Q="
+      "hash": "sha256-zBu3gtxGOPbhFoUXa4jXZwszmxuYKB/xP4FkGOrQQrQ="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-UnbMar1rso9/siuBuNuMatRZsIOAyX3dJS9GYvhIt3Q="
+      "hash": "sha256-zBu3gtxGOPbhFoUXa4jXZwszmxuYKB/xP4FkGOrQQrQ="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-UnbMar1rso9/siuBuNuMatRZsIOAyX3dJS9GYvhIt3Q="
+      "hash": "sha256-zBu3gtxGOPbhFoUXa4jXZwszmxuYKB/xP4FkGOrQQrQ="
     }
   },
-  "version": "4.1.1"
+  "version": "4.2.1"
 }

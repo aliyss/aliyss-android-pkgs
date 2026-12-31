@@ -1,18 +1,18 @@
 {
-  "apkName": "com.sleepguard_16.apk",
+  "apkName": "com.sleepguard_17.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-6igbvVz8DEK1ysIKqtReeOY66W7V8TnWMaXfoNW9l1c="
+      "hash": "sha256-FC62p+sAXAzybEZPgAq4NqDLRA1BaxLnSooxboPUMIg="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-6igbvVz8DEK1ysIKqtReeOY66W7V8TnWMaXfoNW9l1c="
+      "hash": "sha256-FC62p+sAXAzybEZPgAq4NqDLRA1BaxLnSooxboPUMIg="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-6igbvVz8DEK1ysIKqtReeOY66W7V8TnWMaXfoNW9l1c="
+      "hash": "sha256-FC62p+sAXAzybEZPgAq4NqDLRA1BaxLnSooxboPUMIg="
     }
   },
-  "version": "1.8.0"
+  "version": "1.8.1"
 }

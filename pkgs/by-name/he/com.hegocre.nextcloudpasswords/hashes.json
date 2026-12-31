@@ -1,18 +1,18 @@
 {
-  "apkName": "com.hegocre.nextcloudpasswords_57.apk",
+  "apkName": "com.hegocre.nextcloudpasswords_58.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-MaU+gt0sa9JFGWrGuqacTaL8tz3hszfLVu4jXE6rcsY="
+      "hash": "sha256-+jbPgAhFGihduzrM05Gr6JNbtEHXDHJJBh/C3yWTkjY="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-MaU+gt0sa9JFGWrGuqacTaL8tz3hszfLVu4jXE6rcsY="
+      "hash": "sha256-+jbPgAhFGihduzrM05Gr6JNbtEHXDHJJBh/C3yWTkjY="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-MaU+gt0sa9JFGWrGuqacTaL8tz3hszfLVu4jXE6rcsY="
+      "hash": "sha256-+jbPgAhFGihduzrM05Gr6JNbtEHXDHJJBh/C3yWTkjY="
     }
   },
-  "version": "1.3.0"
+  "version": "1.3.1"
 }

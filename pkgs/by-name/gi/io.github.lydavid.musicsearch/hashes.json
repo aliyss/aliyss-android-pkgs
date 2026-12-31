@@ -1,18 +1,18 @@
 {
-  "apkName": "io.github.lydavid.musicsearch_1024.apk",
+  "apkName": "io.github.lydavid.musicsearch_1028.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-uUvw9MQTXN709vhAm92Vhuk4JgH5Gwx1JSvRFBb/aUI="
+      "hash": "sha256-9Xs9PM2iWaY9RczqIKX1/C8VC1IyTtqxgiN/RlYNUQo="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-uUvw9MQTXN709vhAm92Vhuk4JgH5Gwx1JSvRFBb/aUI="
+      "hash": "sha256-9Xs9PM2iWaY9RczqIKX1/C8VC1IyTtqxgiN/RlYNUQo="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-uUvw9MQTXN709vhAm92Vhuk4JgH5Gwx1JSvRFBb/aUI="
+      "hash": "sha256-9Xs9PM2iWaY9RczqIKX1/C8VC1IyTtqxgiN/RlYNUQo="
     }
   },
-  "version": "1.141.0"
+  "version": "1.141.1"
 }

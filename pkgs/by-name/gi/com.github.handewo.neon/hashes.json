@@ -1,18 +1,18 @@
 {
-  "apkName": "com.github.handewo.neon_84.apk",
+  "apkName": "com.github.handewo.neon_94.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-BYXbXp6kAR1nY/lsgnwFPPjxzUxJoUay5YnUlhy19h4="
+      "hash": "sha256-OlNPAKtm89KOAhLLCIzNxJvYSVGvbbE750zUhXUNoYo="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-BYXbXp6kAR1nY/lsgnwFPPjxzUxJoUay5YnUlhy19h4="
+      "hash": "sha256-OlNPAKtm89KOAhLLCIzNxJvYSVGvbbE750zUhXUNoYo="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-BYXbXp6kAR1nY/lsgnwFPPjxzUxJoUay5YnUlhy19h4="
+      "hash": "sha256-OlNPAKtm89KOAhLLCIzNxJvYSVGvbbE750zUhXUNoYo="
     }
   },
-  "version": "0.7"
+  "version": "0.8"
 }
