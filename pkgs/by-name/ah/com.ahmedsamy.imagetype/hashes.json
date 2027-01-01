@@ -1,18 +1,18 @@
 {
-  "apkName": "com.ahmedsamy.imagetype_2.apk",
+  "apkName": "com.ahmedsamy.imagetype_5.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-NmGjFRaYmwaumYgLl+iu8Sz5uBF13TSsHKUs4G7phQg="
+      "hash": "sha256-uAdsx5tUhmHqqZ/fqrMtgTguM/RM8VCxA4liedERccE="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-NmGjFRaYmwaumYgLl+iu8Sz5uBF13TSsHKUs4G7phQg="
+      "hash": "sha256-uAdsx5tUhmHqqZ/fqrMtgTguM/RM8VCxA4liedERccE="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-NmGjFRaYmwaumYgLl+iu8Sz5uBF13TSsHKUs4G7phQg="
+      "hash": "sha256-uAdsx5tUhmHqqZ/fqrMtgTguM/RM8VCxA4liedERccE="
     }
   },
-  "version": "1.1.0"
+  "version": "1.3.0"
 }

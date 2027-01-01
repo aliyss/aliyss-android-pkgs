@@ -1,18 +1,18 @@
 {
-  "apkName": "com.isayso.fire2kodi_37.apk",
+  "apkName": "com.isayso.fire2kodi_38.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-j+hd4+SAsAfMfUevV1raHmTxhz8fYkIboa3c3hqcGpo="
+      "hash": "sha256-yuyxCuB06AveYD/uvw4L+4X0Y3n2yZXbolnH8WAuvPg="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-j+hd4+SAsAfMfUevV1raHmTxhz8fYkIboa3c3hqcGpo="
+      "hash": "sha256-yuyxCuB06AveYD/uvw4L+4X0Y3n2yZXbolnH8WAuvPg="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-j+hd4+SAsAfMfUevV1raHmTxhz8fYkIboa3c3hqcGpo="
+      "hash": "sha256-yuyxCuB06AveYD/uvw4L+4X0Y3n2yZXbolnH8WAuvPg="
     }
   },
-  "version": "0.92"
+  "version": "0.93"
 }

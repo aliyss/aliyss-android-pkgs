@@ -1,18 +1,18 @@
 {
-  "apkName": "com.kaz.midnight_4.apk",
+  "apkName": "com.kaz.midnight_5.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-sCs3+0UTT0pHue5xTwq8oCyb8qvpPhINsC5pqoBHsGY="
+      "hash": "sha256-ZXLfgplxGKhnVmxzSj89saJyK2h0pFdKQY9vYGKrL/4="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-sCs3+0UTT0pHue5xTwq8oCyb8qvpPhINsC5pqoBHsGY="
+      "hash": "sha256-ZXLfgplxGKhnVmxzSj89saJyK2h0pFdKQY9vYGKrL/4="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-sCs3+0UTT0pHue5xTwq8oCyb8qvpPhINsC5pqoBHsGY="
+      "hash": "sha256-ZXLfgplxGKhnVmxzSj89saJyK2h0pFdKQY9vYGKrL/4="
     }
   },
-  "version": "1.0.3"
+  "version": "1.1.0"
 }

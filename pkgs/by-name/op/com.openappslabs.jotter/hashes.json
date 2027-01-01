@@ -1,18 +1,18 @@
 {
-  "apkName": "com.openappslabs.jotter_14.apk",
+  "apkName": "com.openappslabs.jotter_15.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-rRER51pMBocztALAJPslaIF60tb1m7tm3pkvYUcAxG4="
+      "hash": "sha256-ozdRYTQk8yGs+v9llql8kBZFFB96NE1Shk8Mjnl/XwY="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-rRER51pMBocztALAJPslaIF60tb1m7tm3pkvYUcAxG4="
+      "hash": "sha256-ozdRYTQk8yGs+v9llql8kBZFFB96NE1Shk8Mjnl/XwY="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-rRER51pMBocztALAJPslaIF60tb1m7tm3pkvYUcAxG4="
+      "hash": "sha256-ozdRYTQk8yGs+v9llql8kBZFFB96NE1Shk8Mjnl/XwY="
     }
   },
-  "version": "2.5.1"
+  "version": "2.6.0"
 }

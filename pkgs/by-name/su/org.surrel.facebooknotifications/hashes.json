@@ -1,18 +1,18 @@
 {
-  "apkName": "org.surrel.facebooknotifications_18.apk",
+  "apkName": "org.surrel.facebooknotifications_19.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-FF2NGCU5a/s4GV1381VvRSnuFlnFUCsKgY8yYLx6fGc="
+      "hash": "sha256-UvPAM0fgy6D3EVRhyuOJ0y0GmzAl9F7fmRhcZC2OFCs="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-FF2NGCU5a/s4GV1381VvRSnuFlnFUCsKgY8yYLx6fGc="
+      "hash": "sha256-UvPAM0fgy6D3EVRhyuOJ0y0GmzAl9F7fmRhcZC2OFCs="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-FF2NGCU5a/s4GV1381VvRSnuFlnFUCsKgY8yYLx6fGc="
+      "hash": "sha256-UvPAM0fgy6D3EVRhyuOJ0y0GmzAl9F7fmRhcZC2OFCs="
     }
   },
-  "version": "1.12.1"
+  "version": "1.12.2"
 }

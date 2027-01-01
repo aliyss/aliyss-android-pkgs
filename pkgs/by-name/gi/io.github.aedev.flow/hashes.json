@@ -1,18 +1,18 @@
 {
-  "apkName": "io.github.aedev.flow_20.apk",
+  "apkName": "io.github.aedev.flow_21.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-zqtn3G8ivG8K/C3PbPB+zVndzf9LuCzpUR0qgHooZ/8="
+      "hash": "sha256-NgMjowm2DwQXdS1hnnPSlV9UHYAQ1L+U1VgwPrSHcsE="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-zqtn3G8ivG8K/C3PbPB+zVndzf9LuCzpUR0qgHooZ/8="
+      "hash": "sha256-NgMjowm2DwQXdS1hnnPSlV9UHYAQ1L+U1VgwPrSHcsE="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-zqtn3G8ivG8K/C3PbPB+zVndzf9LuCzpUR0qgHooZ/8="
+      "hash": "sha256-NgMjowm2DwQXdS1hnnPSlV9UHYAQ1L+U1VgwPrSHcsE="
     }
   },
-  "version": "3.0.5"
+  "version": "3.1.0"
 }

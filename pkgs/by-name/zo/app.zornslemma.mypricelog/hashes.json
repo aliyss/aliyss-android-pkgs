@@ -1,18 +1,18 @@
 {
-  "apkName": "app.zornslemma.mypricelog_8.apk",
+  "apkName": "app.zornslemma.mypricelog_9.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-Sxodbo12K56DRKHprFWYundd8bY9xDv66GHZkkURnBo="
+      "hash": "sha256-CshzBS4UDFAlfYoa43v1gn1+JpZ2fxFiEONEr9SoIOM="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Sxodbo12K56DRKHprFWYundd8bY9xDv66GHZkkURnBo="
+      "hash": "sha256-CshzBS4UDFAlfYoa43v1gn1+JpZ2fxFiEONEr9SoIOM="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Sxodbo12K56DRKHprFWYundd8bY9xDv66GHZkkURnBo="
+      "hash": "sha256-CshzBS4UDFAlfYoa43v1gn1+JpZ2fxFiEONEr9SoIOM="
     }
   },
-  "version": "0.3.4"
+  "version": "0.4"
 }

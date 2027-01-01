@@ -1,18 +1,18 @@
 {
-  "apkName": "com.zhangke.fread_109015.apk",
+  "apkName": "com.zhangke.fread_200000.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-NaCXPrO2qKEwwaLZaw2xU4fjPJtrZ6B4uISeRtPGwb8="
+      "hash": "sha256-F9Fwpsk+xGss/cXnZmzLimGR4vxHqf9XFzhkxj/5kSE="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-NaCXPrO2qKEwwaLZaw2xU4fjPJtrZ6B4uISeRtPGwb8="
+      "hash": "sha256-F9Fwpsk+xGss/cXnZmzLimGR4vxHqf9XFzhkxj/5kSE="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-NaCXPrO2qKEwwaLZaw2xU4fjPJtrZ6B4uISeRtPGwb8="
+      "hash": "sha256-F9Fwpsk+xGss/cXnZmzLimGR4vxHqf9XFzhkxj/5kSE="
     }
   },
-  "version": "1.10.5"
+  "version": "1.11.0"
 }

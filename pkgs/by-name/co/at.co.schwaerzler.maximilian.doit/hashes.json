@@ -1,18 +1,18 @@
 {
-  "apkName": "at.co.schwaerzler.maximilian.doit_9.apk",
+  "apkName": "at.co.schwaerzler.maximilian.doit_10.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-89tnPFNihjbOdKtx91dYkbUzxfTj/V9edJITO9txmGc="
+      "hash": "sha256-JYLpbQbQmOs2BYcIz//nvEh1bjaRXAdOJFHNYSFMHs0="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-89tnPFNihjbOdKtx91dYkbUzxfTj/V9edJITO9txmGc="
+      "hash": "sha256-JYLpbQbQmOs2BYcIz//nvEh1bjaRXAdOJFHNYSFMHs0="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-89tnPFNihjbOdKtx91dYkbUzxfTj/V9edJITO9txmGc="
+      "hash": "sha256-JYLpbQbQmOs2BYcIz//nvEh1bjaRXAdOJFHNYSFMHs0="
     }
   },
-  "version": "1.7"
+  "version": "1.8"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "com.onemoresecret_45.apk",
+  "apkName": "com.onemoresecret_46.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-8Yep+6u1WQ2YFZISQs0unw25qU1pYYenL6G/Hx9qLG4="
+      "hash": "sha256-X4VhXhgfp7vpthrSu7J/FBX+8B9s3M2qUUG2ahLTgp8="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-8Yep+6u1WQ2YFZISQs0unw25qU1pYYenL6G/Hx9qLG4="
+      "hash": "sha256-X4VhXhgfp7vpthrSu7J/FBX+8B9s3M2qUUG2ahLTgp8="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-8Yep+6u1WQ2YFZISQs0unw25qU1pYYenL6G/Hx9qLG4="
+      "hash": "sha256-X4VhXhgfp7vpthrSu7J/FBX+8B9s3M2qUUG2ahLTgp8="
     }
   },
-  "version": "1.1"
+  "version": "1.2"
 }

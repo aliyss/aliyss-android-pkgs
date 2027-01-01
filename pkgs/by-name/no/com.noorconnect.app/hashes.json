@@ -1,18 +1,18 @@
 {
-  "apkName": "com.noorconnect.app_18.apk",
+  "apkName": "com.noorconnect.app_19.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-uc+aLZz/pGe/Bf9rSwJtFqK5dWl9ZxxEm3kpvyinp+Q="
+      "hash": "sha256-82rYEL8KAEQJSB2oxjE+lhdAupvw4cDRlrzJ1yFmMwA="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-uc+aLZz/pGe/Bf9rSwJtFqK5dWl9ZxxEm3kpvyinp+Q="
+      "hash": "sha256-82rYEL8KAEQJSB2oxjE+lhdAupvw4cDRlrzJ1yFmMwA="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-uc+aLZz/pGe/Bf9rSwJtFqK5dWl9ZxxEm3kpvyinp+Q="
+      "hash": "sha256-82rYEL8KAEQJSB2oxjE+lhdAupvw4cDRlrzJ1yFmMwA="
     }
   },
-  "version": "2.7.1"
+  "version": "2.7.2"
 }

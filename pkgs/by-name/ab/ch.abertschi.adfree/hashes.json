@@ -1,18 +1,18 @@
 {
-  "apkName": "ch.abertschi.adfree_50.apk",
+  "apkName": "ch.abertschi.adfree_51.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-nwVF/7cJcuJ8cQ6RqBQwwxEm0lMfLvpNFfxl2MozRTk="
+      "hash": "sha256-n1p4mgnag/qrFplKB8U3tM8Lf6WblI0lCzpbX5jHy6c="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-nwVF/7cJcuJ8cQ6RqBQwwxEm0lMfLvpNFfxl2MozRTk="
+      "hash": "sha256-n1p4mgnag/qrFplKB8U3tM8Lf6WblI0lCzpbX5jHy6c="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-nwVF/7cJcuJ8cQ6RqBQwwxEm0lMfLvpNFfxl2MozRTk="
+      "hash": "sha256-n1p4mgnag/qrFplKB8U3tM8Lf6WblI0lCzpbX5jHy6c="
     }
   },
-  "version": "4.0"
+  "version": "4.1"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "fr.inria.tyrex.senslogs_5.apk",
+  "apkName": "fr.inria.tyrex.senslogs_7.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-CGhV1qC7rlpbvv6+TM9k1NoxCavYXtHA5gxsAjXMCGg="
+      "hash": "sha256-1FOh3yF8BnaJ0m27tj2hH4pQamQGNBGm3D+RfVCSCaQ="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-CGhV1qC7rlpbvv6+TM9k1NoxCavYXtHA5gxsAjXMCGg="
+      "hash": "sha256-1FOh3yF8BnaJ0m27tj2hH4pQamQGNBGm3D+RfVCSCaQ="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-CGhV1qC7rlpbvv6+TM9k1NoxCavYXtHA5gxsAjXMCGg="
+      "hash": "sha256-1FOh3yF8BnaJ0m27tj2hH4pQamQGNBGm3D+RfVCSCaQ="
     }
   },
-  "version": "2.3"
+  "version": "3.0.1"
 }

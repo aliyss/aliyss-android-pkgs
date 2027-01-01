@@ -1,18 +1,18 @@
 {
-  "apkName": "com.activitymanager_570.apk",
+  "apkName": "com.activitymanager_571.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-LDGYcDBRMmLZM/14anBIrI0tss5BOzCRBWsoVklJHT4="
+      "hash": "sha256-b6qiY3ltRlRxeBaQCeXUMdWb3b1HhMlDiGpge6r+Dnw="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-LDGYcDBRMmLZM/14anBIrI0tss5BOzCRBWsoVklJHT4="
+      "hash": "sha256-b6qiY3ltRlRxeBaQCeXUMdWb3b1HhMlDiGpge6r+Dnw="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-LDGYcDBRMmLZM/14anBIrI0tss5BOzCRBWsoVklJHT4="
+      "hash": "sha256-b6qiY3ltRlRxeBaQCeXUMdWb3b1HhMlDiGpge6r+Dnw="
     }
   },
-  "version": "5.6.0"
+  "version": "5.6.1"
 }

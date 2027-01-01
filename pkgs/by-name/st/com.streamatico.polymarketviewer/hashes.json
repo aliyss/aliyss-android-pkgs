@@ -1,18 +1,18 @@
 {
-  "apkName": "com.streamatico.polymarketviewer_45.apk",
+  "apkName": "com.streamatico.polymarketviewer_46.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-IkxwitlEe55o32JAy7NRJIpnnYj0KP/T1Dr7/dnT3c8="
+      "hash": "sha256-r2HBQp3CH9cNmeVa8bbKvuGZEyhEklw8dj/2hgNLk6A="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-IkxwitlEe55o32JAy7NRJIpnnYj0KP/T1Dr7/dnT3c8="
+      "hash": "sha256-r2HBQp3CH9cNmeVa8bbKvuGZEyhEklw8dj/2hgNLk6A="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-IkxwitlEe55o32JAy7NRJIpnnYj0KP/T1Dr7/dnT3c8="
+      "hash": "sha256-r2HBQp3CH9cNmeVa8bbKvuGZEyhEklw8dj/2hgNLk6A="
     }
   },
-  "version": "1.45"
+  "version": "1.46"
 }

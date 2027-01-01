@@ -1,18 +1,18 @@
 {
-  "apkName": "app.inkos_101013.apk",
+  "apkName": "app.inkos_101015.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-jglpgnmoV2UbOFkDFZUutsS9ZFH33SL/T3oYk9g6BR8="
+      "hash": "sha256-SYs2uhS5K0/w5eeyeNpJPGET8vIW0vv07hpn2H8rqm8="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-jglpgnmoV2UbOFkDFZUutsS9ZFH33SL/T3oYk9g6BR8="
+      "hash": "sha256-SYs2uhS5K0/w5eeyeNpJPGET8vIW0vv07hpn2H8rqm8="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-jglpgnmoV2UbOFkDFZUutsS9ZFH33SL/T3oYk9g6BR8="
+      "hash": "sha256-SYs2uhS5K0/w5eeyeNpJPGET8vIW0vv07hpn2H8rqm8="
     }
   },
-  "version": "0.6"
+  "version": "0.7"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "de.luhmer.owncloudnewsreader_198.apk",
+  "apkName": "de.luhmer.owncloudnewsreader_199.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-zkUAhRUZMq3Yo0WTvIBuO1Uj2SSqETtuE5KK8vxWw/M="
+      "hash": "sha256-mbz3kgDhhhSYiwQfkuzza3cPhUqjemMR1UxWLCQFNpA="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-zkUAhRUZMq3Yo0WTvIBuO1Uj2SSqETtuE5KK8vxWw/M="
+      "hash": "sha256-mbz3kgDhhhSYiwQfkuzza3cPhUqjemMR1UxWLCQFNpA="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-zkUAhRUZMq3Yo0WTvIBuO1Uj2SSqETtuE5KK8vxWw/M="
+      "hash": "sha256-mbz3kgDhhhSYiwQfkuzza3cPhUqjemMR1UxWLCQFNpA="
     }
   },
-  "version": "0.9.9.97"
+  "version": "0.9.9.98"
 }

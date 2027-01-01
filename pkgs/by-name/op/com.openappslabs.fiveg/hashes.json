@@ -1,18 +1,18 @@
 {
-  "apkName": "com.openappslabs.fiveg_6.apk",
+  "apkName": "com.openappslabs.fiveg_7.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-NBcRsDV5mL94CPwpmXmAALUN+/s9mBrnR1h0nF8y3RE="
+      "hash": "sha256-Qaj+a6ctzsPlp7+1zAuCA3kZatWnoLbVeSWfw2/4kj4="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-NBcRsDV5mL94CPwpmXmAALUN+/s9mBrnR1h0nF8y3RE="
+      "hash": "sha256-Qaj+a6ctzsPlp7+1zAuCA3kZatWnoLbVeSWfw2/4kj4="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-NBcRsDV5mL94CPwpmXmAALUN+/s9mBrnR1h0nF8y3RE="
+      "hash": "sha256-Qaj+a6ctzsPlp7+1zAuCA3kZatWnoLbVeSWfw2/4kj4="
     }
   },
-  "version": "1.4.0"
+  "version": "1.5.0"
 }

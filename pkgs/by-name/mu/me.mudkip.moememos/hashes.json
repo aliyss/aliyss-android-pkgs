@@ -1,18 +1,18 @@
 {
-  "apkName": "me.mudkip.moememos_53.apk",
+  "apkName": "me.mudkip.moememos_54.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-TiYPKZx5FUglazrZzGYx2cfepsC2tq04jmuxbyfYrCQ="
+      "hash": "sha256-YVhkQ0DnIhfgespI6Ig7Tcs8ckrZ3efuVzNiYqOt/RM="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-TiYPKZx5FUglazrZzGYx2cfepsC2tq04jmuxbyfYrCQ="
+      "hash": "sha256-YVhkQ0DnIhfgespI6Ig7Tcs8ckrZ3efuVzNiYqOt/RM="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-TiYPKZx5FUglazrZzGYx2cfepsC2tq04jmuxbyfYrCQ="
+      "hash": "sha256-YVhkQ0DnIhfgespI6Ig7Tcs8ckrZ3efuVzNiYqOt/RM="
     }
   },
-  "version": "2.2.0"
+  "version": "2.2.1"
 }

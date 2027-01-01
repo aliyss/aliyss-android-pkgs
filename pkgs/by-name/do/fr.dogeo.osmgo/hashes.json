@@ -1,18 +1,18 @@
 {
-  "apkName": "fr.dogeo.osmgo_1720187380.apk",
+  "apkName": "fr.dogeo.osmgo_1796507813.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-B6NmnCNepD1MraEDt5ngcPDV1TDN4IU83aCKe5cfvL4="
+      "hash": "sha256-Sr6VZy9FU9m0QkPgpvmW+76f7NkWOCva+WL+g7D+YsY="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-B6NmnCNepD1MraEDt5ngcPDV1TDN4IU83aCKe5cfvL4="
+      "hash": "sha256-Sr6VZy9FU9m0QkPgpvmW+76f7NkWOCva+WL+g7D+YsY="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-B6NmnCNepD1MraEDt5ngcPDV1TDN4IU83aCKe5cfvL4="
+      "hash": "sha256-Sr6VZy9FU9m0QkPgpvmW+76f7NkWOCva+WL+g7D+YsY="
     }
   },
-  "version": "1.7.0"
+  "version": "2.0.1"
 }

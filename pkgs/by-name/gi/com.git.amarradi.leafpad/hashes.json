@@ -1,18 +1,18 @@
 {
-  "apkName": "com.git.amarradi.leafpad_34.apk",
+  "apkName": "com.git.amarradi.leafpad_35.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-Zx2J0hA44/XlAXuAzlnxfPCWwCjID13Q1dZYu+o54bo="
+      "hash": "sha256-DEWNCzqcQ/eJXgA3fGpM7tL0BZ2xNm/Ac0mN9ctdmfQ="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Zx2J0hA44/XlAXuAzlnxfPCWwCjID13Q1dZYu+o54bo="
+      "hash": "sha256-DEWNCzqcQ/eJXgA3fGpM7tL0BZ2xNm/Ac0mN9ctdmfQ="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Zx2J0hA44/XlAXuAzlnxfPCWwCjID13Q1dZYu+o54bo="
+      "hash": "sha256-DEWNCzqcQ/eJXgA3fGpM7tL0BZ2xNm/Ac0mN9ctdmfQ="
     }
   },
-  "version": "1.26"
+  "version": "1.27"
 }

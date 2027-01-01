@@ -1,18 +1,18 @@
 {
-  "apkName": "de.ltheinrich.etopa_30.apk",
+  "apkName": "de.ltheinrich.etopa_31.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-yG/4yOPnJqTy6UUX7hgxUvuucznite8WPJqrza+6Vy8="
+      "hash": "sha256-TYymwGqEtVpEPt/eDysNT/szkJct8LVK/S/vJkdwySE="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-yG/4yOPnJqTy6UUX7hgxUvuucznite8WPJqrza+6Vy8="
+      "hash": "sha256-TYymwGqEtVpEPt/eDysNT/szkJct8LVK/S/vJkdwySE="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-yG/4yOPnJqTy6UUX7hgxUvuucznite8WPJqrza+6Vy8="
+      "hash": "sha256-TYymwGqEtVpEPt/eDysNT/szkJct8LVK/S/vJkdwySE="
     }
   },
-  "version": "1.2.1"
+  "version": "1.2.2"
 }

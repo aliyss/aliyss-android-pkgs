@@ -1,18 +1,18 @@
 {
-  "apkName": "com.werdeil.lyriondashboard_600.apk",
+  "apkName": "com.werdeil.lyriondashboard_10000.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-jA5TcA4fn3e88NKMPC+SWKB8GRvYzr+YhtP4e2uqGvk="
+      "hash": "sha256-jtm1vZCc+k0IrLXR6I+R1UKiVEbVEKPcKrtyq9z0Ovo="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-jA5TcA4fn3e88NKMPC+SWKB8GRvYzr+YhtP4e2uqGvk="
+      "hash": "sha256-jtm1vZCc+k0IrLXR6I+R1UKiVEbVEKPcKrtyq9z0Ovo="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-jA5TcA4fn3e88NKMPC+SWKB8GRvYzr+YhtP4e2uqGvk="
+      "hash": "sha256-jtm1vZCc+k0IrLXR6I+R1UKiVEbVEKPcKrtyq9z0Ovo="
     }
   },
-  "version": "0.6.0"
+  "version": "1.0.0"
 }

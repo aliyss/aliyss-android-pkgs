@@ -1,18 +1,18 @@
 {
-  "apkName": "io.github.yawnoc.strokeinput_76.apk",
+  "apkName": "io.github.yawnoc.strokeinput_77.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-rZO6cWMzDzVdLfg0YT+h5NZyuV72CRKrULh6hWrDukU="
+      "hash": "sha256-7K+L0O9yZUSsG3/D0Pn/4Nv4aiARJkPUYJM6W8VkTdQ="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-rZO6cWMzDzVdLfg0YT+h5NZyuV72CRKrULh6hWrDukU="
+      "hash": "sha256-7K+L0O9yZUSsG3/D0Pn/4Nv4aiARJkPUYJM6W8VkTdQ="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-rZO6cWMzDzVdLfg0YT+h5NZyuV72CRKrULh6hWrDukU="
+      "hash": "sha256-7K+L0O9yZUSsG3/D0Pn/4Nv4aiARJkPUYJM6W8VkTdQ="
     }
   },
-  "version": "1.8.0"
+  "version": "1.8.1"
 }

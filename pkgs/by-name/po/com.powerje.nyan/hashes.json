@@ -1,18 +1,18 @@
 {
-  "apkName": "com.powerje.nyan_20.apk",
+  "apkName": "com.powerje.nyan_21.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-+BRukHgU0z7Pg2g0NrEcV3yMnKdPe8K8wcvgaygV+UI="
+      "hash": "sha256-8AYszcedL05V81ewkipDwos0Iq2ohD3n5G6r2GRn6W4="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-+BRukHgU0z7Pg2g0NrEcV3yMnKdPe8K8wcvgaygV+UI="
+      "hash": "sha256-8AYszcedL05V81ewkipDwos0Iq2ohD3n5G6r2GRn6W4="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-+BRukHgU0z7Pg2g0NrEcV3yMnKdPe8K8wcvgaygV+UI="
+      "hash": "sha256-8AYszcedL05V81ewkipDwos0Iq2ohD3n5G6r2GRn6W4="
     }
   },
-  "version": "2.1.1"
+  "version": "2.2.0"
 }

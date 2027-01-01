@@ -1,18 +1,18 @@
 {
-  "apkName": "com.tommihirvonen.exifnotes_50.apk",
+  "apkName": "com.tommihirvonen.exifnotes_51.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-OcxwIIWXJ7NlM84fjdRMdZvC8pWVh+96OFB9yCR0XVQ="
+      "hash": "sha256-OIcDZWWZ72hyBKZXUw5JQlMI8rAPnP6ieK4oDYHZUNw="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-OcxwIIWXJ7NlM84fjdRMdZvC8pWVh+96OFB9yCR0XVQ="
+      "hash": "sha256-OIcDZWWZ72hyBKZXUw5JQlMI8rAPnP6ieK4oDYHZUNw="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-OcxwIIWXJ7NlM84fjdRMdZvC8pWVh+96OFB9yCR0XVQ="
+      "hash": "sha256-OIcDZWWZ72hyBKZXUw5JQlMI8rAPnP6ieK4oDYHZUNw="
     }
   },
-  "version": "1.22.2"
+  "version": "1.23.0"
 }

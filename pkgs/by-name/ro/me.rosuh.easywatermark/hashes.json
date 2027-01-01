@@ -1,18 +1,18 @@
 {
-  "apkName": "me.rosuh.easywatermark_30201.apk",
+  "apkName": "me.rosuh.easywatermark_30300.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-ewhjOJZMkic8S4SG7CrDqvZLIRBuIredZSnvqnD9V3c="
+      "hash": "sha256-TA+eBDD4OO83tLQYYGrXYtVvfqXMaafRtNRlZQQGmNc="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ewhjOJZMkic8S4SG7CrDqvZLIRBuIredZSnvqnD9V3c="
+      "hash": "sha256-TA+eBDD4OO83tLQYYGrXYtVvfqXMaafRtNRlZQQGmNc="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-ewhjOJZMkic8S4SG7CrDqvZLIRBuIredZSnvqnD9V3c="
+      "hash": "sha256-TA+eBDD4OO83tLQYYGrXYtVvfqXMaafRtNRlZQQGmNc="
     }
   },
-  "version": "3.2.1"
+  "version": "3.3.0"
 }

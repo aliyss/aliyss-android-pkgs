@@ -1,18 +1,18 @@
 {
-  "apkName": "com.github.warren_bank.slideshow_screensaver_2010617.apk",
+  "apkName": "com.github.warren_bank.slideshow_screensaver_2020017.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-u//furWMw0Iz07EqfW1hv6qYDRHnbRYEUPXtfLu0yWE="
+      "hash": "sha256-skRyYPZw4jhxBp9nMg4IqMbYbd6Yvj9w/PUrM5F1qRY="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-u//furWMw0Iz07EqfW1hv6qYDRHnbRYEUPXtfLu0yWE="
+      "hash": "sha256-skRyYPZw4jhxBp9nMg4IqMbYbd6Yvj9w/PUrM5F1qRY="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-u//furWMw0Iz07EqfW1hv6qYDRHnbRYEUPXtfLu0yWE="
+      "hash": "sha256-skRyYPZw4jhxBp9nMg4IqMbYbd6Yvj9w/PUrM5F1qRY="
     }
   },
-  "version": "002.01.06-17API"
+  "version": "002.02.00-17API"
 }
