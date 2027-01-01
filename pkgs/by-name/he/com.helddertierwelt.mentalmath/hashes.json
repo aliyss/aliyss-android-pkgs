@@ -1,18 +1,18 @@
 {
-  "apkName": "com.helddertierwelt.mentalmath_31.apk",
+  "apkName": "com.helddertierwelt.mentalmath_32.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-frcXh/6iYzqbtnGqT85rUiLob9NSA1lv+pr1uxktwto="
+      "hash": "sha256-vvLLVFKv7ucu4eBGHQdCNyFImXXsOZ+89u/DD96LXHo="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-frcXh/6iYzqbtnGqT85rUiLob9NSA1lv+pr1uxktwto="
+      "hash": "sha256-vvLLVFKv7ucu4eBGHQdCNyFImXXsOZ+89u/DD96LXHo="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-frcXh/6iYzqbtnGqT85rUiLob9NSA1lv+pr1uxktwto="
+      "hash": "sha256-vvLLVFKv7ucu4eBGHQdCNyFImXXsOZ+89u/DD96LXHo="
     }
   },
-  "version": "31"
+  "version": "32"
 }

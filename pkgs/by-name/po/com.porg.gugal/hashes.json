@@ -1,18 +1,18 @@
 {
-  "apkName": "com.porg.gugal_29.apk",
+  "apkName": "com.porg.gugal_30.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-IngflIwcHomflLB/RqKbPhqHusl/vPa+Jal3yZSQ2j4="
+      "hash": "sha256-9qYfXGGCX11OJRIhw8ad5tVgOWCP4/a7uBpJLMpOmNg="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-IngflIwcHomflLB/RqKbPhqHusl/vPa+Jal3yZSQ2j4="
+      "hash": "sha256-9qYfXGGCX11OJRIhw8ad5tVgOWCP4/a7uBpJLMpOmNg="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-IngflIwcHomflLB/RqKbPhqHusl/vPa+Jal3yZSQ2j4="
+      "hash": "sha256-9qYfXGGCX11OJRIhw8ad5tVgOWCP4/a7uBpJLMpOmNg="
     }
   },
-  "version": "0.9"
+  "version": "0.9.1"
 }

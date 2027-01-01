@@ -1,18 +1,18 @@
 {
-  "apkName": "codes.swistak.batterymonitor_2002001.apk",
+  "apkName": "codes.swistak.batterymonitor_2002003.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-6CC/yCFqVuyG+B6tZeVm9uc2prv0T02VZe08GjdP7vM="
+      "hash": "sha256-mTduGL5rwyJ8/amjHHvs1ovdQoZ26ufp872B0j4xv2E="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-6CC/yCFqVuyG+B6tZeVm9uc2prv0T02VZe08GjdP7vM="
+      "hash": "sha256-mTduGL5rwyJ8/amjHHvs1ovdQoZ26ufp872B0j4xv2E="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-6CC/yCFqVuyG+B6tZeVm9uc2prv0T02VZe08GjdP7vM="
+      "hash": "sha256-mTduGL5rwyJ8/amjHHvs1ovdQoZ26ufp872B0j4xv2E="
     }
   },
-  "version": "2.2.1"
+  "version": "2.2.3"
 }

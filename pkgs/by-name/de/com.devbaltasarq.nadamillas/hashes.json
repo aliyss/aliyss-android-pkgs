@@ -1,18 +1,18 @@
 {
-  "apkName": "com.devbaltasarq.nadamillas_42.apk",
+  "apkName": "com.devbaltasarq.nadamillas_44.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-C2Vu8CAibiCDoTndzkIlxatcmS9bqZ0/FiHE4tNZzdw="
+      "hash": "sha256-8XIkf2+nZMmH4gpK51WEfE2yXj8ltHVCZkeq/I4NSCQ="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-C2Vu8CAibiCDoTndzkIlxatcmS9bqZ0/FiHE4tNZzdw="
+      "hash": "sha256-8XIkf2+nZMmH4gpK51WEfE2yXj8ltHVCZkeq/I4NSCQ="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-C2Vu8CAibiCDoTndzkIlxatcmS9bqZ0/FiHE4tNZzdw="
+      "hash": "sha256-8XIkf2+nZMmH4gpK51WEfE2yXj8ltHVCZkeq/I4NSCQ="
     }
   },
-  "version": "1.4.2.20261214"
+  "version": "1.4.3.20261230"
 }

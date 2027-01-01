@@ -1,18 +1,18 @@
 {
-  "apkName": "com.github.andreyasadchy.xtra_367.apk",
+  "apkName": "com.github.andreyasadchy.xtra_369.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-gxHm9grR7OJf3YXyhClmtMLxOMsC0U9VH8YyR8DvrWw="
+      "hash": "sha256-iaTnkkWvFmlWoHHuD1YjunpEjc7xHByy8Xm0RQvbGa8="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-gxHm9grR7OJf3YXyhClmtMLxOMsC0U9VH8YyR8DvrWw="
+      "hash": "sha256-iaTnkkWvFmlWoHHuD1YjunpEjc7xHByy8Xm0RQvbGa8="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-gxHm9grR7OJf3YXyhClmtMLxOMsC0U9VH8YyR8DvrWw="
+      "hash": "sha256-iaTnkkWvFmlWoHHuD1YjunpEjc7xHByy8Xm0RQvbGa8="
     }
   },
-  "version": "2.61.1"
+  "version": "2.61.3"
 }

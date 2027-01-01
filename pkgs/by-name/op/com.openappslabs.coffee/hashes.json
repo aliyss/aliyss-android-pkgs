@@ -1,18 +1,18 @@
 {
-  "apkName": "com.openappslabs.coffee_11.apk",
+  "apkName": "com.openappslabs.coffee_12.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-NrO9Pzai+Z1wlb5n5PtU1Mr7uprA5yzlyITFtnemZ1k="
+      "hash": "sha256-atLTfZ0MqMos6A47fgWBMCg/oBmtiLVqz/35YU8sYFg="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-NrO9Pzai+Z1wlb5n5PtU1Mr7uprA5yzlyITFtnemZ1k="
+      "hash": "sha256-atLTfZ0MqMos6A47fgWBMCg/oBmtiLVqz/35YU8sYFg="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-NrO9Pzai+Z1wlb5n5PtU1Mr7uprA5yzlyITFtnemZ1k="
+      "hash": "sha256-atLTfZ0MqMos6A47fgWBMCg/oBmtiLVqz/35YU8sYFg="
     }
   },
-  "version": "1.7.1"
+  "version": "1.8.0"
 }

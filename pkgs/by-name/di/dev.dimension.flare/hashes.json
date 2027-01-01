@@ -1,18 +1,18 @@
 {
-  "apkName": "dev.dimension.flare_1810.apk",
+  "apkName": "dev.dimension.flare_1830.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-UedZO/yMiEKnwLjNDNOBYkW295djyVezTmVIQg1Acno="
+      "hash": "sha256-1gu/qKN5neTQpK3j3F8yLFjBS40tAl53xvFRklRJuno="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-UedZO/yMiEKnwLjNDNOBYkW295djyVezTmVIQg1Acno="
+      "hash": "sha256-1gu/qKN5neTQpK3j3F8yLFjBS40tAl53xvFRklRJuno="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-UedZO/yMiEKnwLjNDNOBYkW295djyVezTmVIQg1Acno="
+      "hash": "sha256-1gu/qKN5neTQpK3j3F8yLFjBS40tAl53xvFRklRJuno="
     }
   },
-  "version": "1.8.1"
+  "version": "1.8.3"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "com.daniebeler.pfpixelix_49.apk",
+  "apkName": "com.daniebeler.pfpixelix_52.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-5U3NINIrT/zf2v19TvCnooZG6Miww06dwyrn7oYJSdM="
+      "hash": "sha256-Qd0+q6eyE5KMQ/qTjwssEHmyD3bCdeubiuAA3+3WZxE="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-5U3NINIrT/zf2v19TvCnooZG6Miww06dwyrn7oYJSdM="
+      "hash": "sha256-Qd0+q6eyE5KMQ/qTjwssEHmyD3bCdeubiuAA3+3WZxE="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-5U3NINIrT/zf2v19TvCnooZG6Miww06dwyrn7oYJSdM="
+      "hash": "sha256-Qd0+q6eyE5KMQ/qTjwssEHmyD3bCdeubiuAA3+3WZxE="
     }
   },
-  "version": "5.2.2"
+  "version": "5.3.1"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "com.sshborg_41.apk",
+  "apkName": "com.sshborg_42.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-1dlfRmednJ/BcwrTE8+54lN3qzojn9wSBjLbWdvzNB8="
+      "hash": "sha256-sLhTeYeQQA9d7BpBxdyjp60Y3A2a2zbVx4A6B+txub4="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-1dlfRmednJ/BcwrTE8+54lN3qzojn9wSBjLbWdvzNB8="
+      "hash": "sha256-sLhTeYeQQA9d7BpBxdyjp60Y3A2a2zbVx4A6B+txub4="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-1dlfRmednJ/BcwrTE8+54lN3qzojn9wSBjLbWdvzNB8="
+      "hash": "sha256-sLhTeYeQQA9d7BpBxdyjp60Y3A2a2zbVx4A6B+txub4="
     }
   },
-  "version": "1.23.0"
+  "version": "1.24.0"
 }

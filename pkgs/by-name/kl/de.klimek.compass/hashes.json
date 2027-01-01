@@ -1,18 +1,18 @@
 {
-  "apkName": "de.klimek.compass_9.apk",
+  "apkName": "de.klimek.compass_10.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-hrrs/Qserr8lfVq1fpRbyM3XdrfZlcD/iDfRKJzgqN8="
+      "hash": "sha256-kJ2XZpXiEQVddDmr2HaDQnW0JEK90kddLueJEtwIozc="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-hrrs/Qserr8lfVq1fpRbyM3XdrfZlcD/iDfRKJzgqN8="
+      "hash": "sha256-kJ2XZpXiEQVddDmr2HaDQnW0JEK90kddLueJEtwIozc="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-hrrs/Qserr8lfVq1fpRbyM3XdrfZlcD/iDfRKJzgqN8="
+      "hash": "sha256-kJ2XZpXiEQVddDmr2HaDQnW0JEK90kddLueJEtwIozc="
     }
   },
-  "version": "1.5.0"
+  "version": "1.6.0"
 }

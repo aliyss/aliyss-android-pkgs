@@ -1,18 +1,18 @@
 {
-  "apkName": "eu.domob.panoramicon_3.apk",
+  "apkName": "eu.domob.panoramicon_4.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-VFcUeIFkQu/+JFodzSs+GWe3VQwcEXrq1HPHcWso5GY="
+      "hash": "sha256-3pC4vyPeVynPCyfpfO3u+1kHeUQ7jfR/BCfmQqQFz1U="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-VFcUeIFkQu/+JFodzSs+GWe3VQwcEXrq1HPHcWso5GY="
+      "hash": "sha256-3pC4vyPeVynPCyfpfO3u+1kHeUQ7jfR/BCfmQqQFz1U="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-VFcUeIFkQu/+JFodzSs+GWe3VQwcEXrq1HPHcWso5GY="
+      "hash": "sha256-3pC4vyPeVynPCyfpfO3u+1kHeUQ7jfR/BCfmQqQFz1U="
     }
   },
-  "version": "1.1.1"
+  "version": "1.2.0"
 }

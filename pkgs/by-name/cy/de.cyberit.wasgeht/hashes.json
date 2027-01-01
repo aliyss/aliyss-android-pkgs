@@ -1,18 +1,18 @@
 {
-  "apkName": "de.cyberit.wasgeht_18.apk",
+  "apkName": "de.cyberit.wasgeht_19.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-z1Bu/ZLCWcudlOpyPkof7xgjBgF5wud9OByTRhBtkvw="
+      "hash": "sha256-RkO9ecbNtXCA2MZQIOvXaZECsI845bQm6u+7A723k4M="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-z1Bu/ZLCWcudlOpyPkof7xgjBgF5wud9OByTRhBtkvw="
+      "hash": "sha256-RkO9ecbNtXCA2MZQIOvXaZECsI845bQm6u+7A723k4M="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-z1Bu/ZLCWcudlOpyPkof7xgjBgF5wud9OByTRhBtkvw="
+      "hash": "sha256-RkO9ecbNtXCA2MZQIOvXaZECsI845bQm6u+7A723k4M="
     }
   },
-  "version": "1.17"
+  "version": "1.18"
 }

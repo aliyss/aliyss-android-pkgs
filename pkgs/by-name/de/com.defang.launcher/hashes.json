@@ -1,18 +1,18 @@
 {
-  "apkName": "com.defang.launcher_28.apk",
+  "apkName": "com.defang.launcher_29.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-jNYc7N9LoLK/uOBDfmfGkr/LENax4dD4JDdgfy8EoU8="
+      "hash": "sha256-lo3JVnKd6+ATdK46QAbMIKCKVHbGEy7TiaEvDJPmTNg="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-jNYc7N9LoLK/uOBDfmfGkr/LENax4dD4JDdgfy8EoU8="
+      "hash": "sha256-lo3JVnKd6+ATdK46QAbMIKCKVHbGEy7TiaEvDJPmTNg="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-jNYc7N9LoLK/uOBDfmfGkr/LENax4dD4JDdgfy8EoU8="
+      "hash": "sha256-lo3JVnKd6+ATdK46QAbMIKCKVHbGEy7TiaEvDJPmTNg="
     }
   },
-  "version": "0.1.27"
+  "version": "0.1.28"
 }

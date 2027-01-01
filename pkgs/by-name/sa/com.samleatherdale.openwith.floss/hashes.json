@@ -1,18 +1,18 @@
 {
-  "apkName": "com.samleatherdale.openwith.floss_30400.apk",
+  "apkName": "com.samleatherdale.openwith.floss_30604.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-n77ZagcPxAT7SSywhULVOf3dlw8pjOZNUaAjCUnvgMU="
+      "hash": "sha256-1RYUXFQFmjatALSrUdpMKEAkVZ3FF0zATO0gAo4bfBg="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-n77ZagcPxAT7SSywhULVOf3dlw8pjOZNUaAjCUnvgMU="
+      "hash": "sha256-1RYUXFQFmjatALSrUdpMKEAkVZ3FF0zATO0gAo4bfBg="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-n77ZagcPxAT7SSywhULVOf3dlw8pjOZNUaAjCUnvgMU="
+      "hash": "sha256-1RYUXFQFmjatALSrUdpMKEAkVZ3FF0zATO0gAo4bfBg="
     }
   },
-  "version": "3.4.0-floss"
+  "version": "2026.12.2-floss"
 }

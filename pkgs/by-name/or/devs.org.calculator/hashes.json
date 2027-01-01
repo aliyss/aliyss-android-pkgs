@@ -1,18 +1,18 @@
 {
-  "apkName": "devs.org.calculator_28.apk",
+  "apkName": "devs.org.calculator_29.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-MMr0+OIDo559vN3qHWJX1X6Z++jX/PZH3jg1c6GGW5o="
+      "hash": "sha256-Zj/ONUz3ZlPgXjir2aBM1HZ+N5y3H7rlXXTd6dYK8m4="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-MMr0+OIDo559vN3qHWJX1X6Z++jX/PZH3jg1c6GGW5o="
+      "hash": "sha256-Zj/ONUz3ZlPgXjir2aBM1HZ+N5y3H7rlXXTd6dYK8m4="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-MMr0+OIDo559vN3qHWJX1X6Z++jX/PZH3jg1c6GGW5o="
+      "hash": "sha256-Zj/ONUz3ZlPgXjir2aBM1HZ+N5y3H7rlXXTd6dYK8m4="
     }
   },
-  "version": "2.1.12"
+  "version": "2.1.13"
 }

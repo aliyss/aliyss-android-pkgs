@@ -1,18 +1,18 @@
 {
-  "apkName": "com.craigd.lmsmaterial.app_1001.apk",
+  "apkName": "com.craigd.lmsmaterial.app_1100.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-vqg/ifwLwjkWu8n3tnE0KOhET0WPZeNYCpCSLDSGvRI="
+      "hash": "sha256-k3PZVt4w4sM4Vlumg2XB6MIr7AKVOKAlelsm+hy5hts="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-vqg/ifwLwjkWu8n3tnE0KOhET0WPZeNYCpCSLDSGvRI="
+      "hash": "sha256-k3PZVt4w4sM4Vlumg2XB6MIr7AKVOKAlelsm+hy5hts="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-vqg/ifwLwjkWu8n3tnE0KOhET0WPZeNYCpCSLDSGvRI="
+      "hash": "sha256-k3PZVt4w4sM4Vlumg2XB6MIr7AKVOKAlelsm+hy5hts="
     }
   },
-  "version": "0.10.1"
+  "version": "0.11.0"
 }

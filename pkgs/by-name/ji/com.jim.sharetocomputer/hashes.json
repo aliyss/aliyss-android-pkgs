@@ -1,18 +1,18 @@
 {
-  "apkName": "com.jim.sharetocomputer_1140.apk",
+  "apkName": "com.jim.sharetocomputer_3000.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-cfueQVGgLowSx0W9zbFpL+390oLuWeYcm1E6oDVXsZI="
+      "hash": "sha256-Cpd3tudu9OYARO+TkNlNB530gtlgE+nt2+P9Q6b880A="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-cfueQVGgLowSx0W9zbFpL+390oLuWeYcm1E6oDVXsZI="
+      "hash": "sha256-Cpd3tudu9OYARO+TkNlNB530gtlgE+nt2+P9Q6b880A="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-cfueQVGgLowSx0W9zbFpL+390oLuWeYcm1E6oDVXsZI="
+      "hash": "sha256-Cpd3tudu9OYARO+TkNlNB530gtlgE+nt2+P9Q6b880A="
     }
   },
-  "version": "1.1.4"
+  "version": "3.0.0"
 }

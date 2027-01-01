@@ -1,18 +1,18 @@
 {
-  "apkName": "lab.rreedd.oyatsu_14.apk",
+  "apkName": "lab.rreedd.oyatsu_16.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-J3eG7Pjsj3OlyzcQ4LjKPSvdKNZpqR9l9l+zB7rYXKk="
+      "hash": "sha256-KBN5Ct/ly7WZYqZnLIaB7OWrdSL3MvUWP4JY2MBoRYc="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-J3eG7Pjsj3OlyzcQ4LjKPSvdKNZpqR9l9l+zB7rYXKk="
+      "hash": "sha256-KBN5Ct/ly7WZYqZnLIaB7OWrdSL3MvUWP4JY2MBoRYc="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-J3eG7Pjsj3OlyzcQ4LjKPSvdKNZpqR9l9l+zB7rYXKk="
+      "hash": "sha256-KBN5Ct/ly7WZYqZnLIaB7OWrdSL3MvUWP4JY2MBoRYc="
     }
   },
-  "version": "7.2"
+  "version": "7.4"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "com.phstudio.freetv_6.apk",
+  "apkName": "com.phstudio.freetv_7.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-Hq5ExOSi1SOncchz+K5/XLdIGyHtSEWAf/ff1S27a/g="
+      "hash": "sha256-TG1V5PFNQyfxi6I3sgmtLKfRyGuosJnxjU7AgAuOvvU="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Hq5ExOSi1SOncchz+K5/XLdIGyHtSEWAf/ff1S27a/g="
+      "hash": "sha256-TG1V5PFNQyfxi6I3sgmtLKfRyGuosJnxjU7AgAuOvvU="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-Hq5ExOSi1SOncchz+K5/XLdIGyHtSEWAf/ff1S27a/g="
+      "hash": "sha256-TG1V5PFNQyfxi6I3sgmtLKfRyGuosJnxjU7AgAuOvvU="
     }
   },
-  "version": "1.5"
+  "version": "1.6"
 }

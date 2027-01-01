@@ -1,18 +1,18 @@
 {
-  "apkName": "de.dbauer.expensetracker_69.apk",
+  "apkName": "de.dbauer.expensetracker_71.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-LTW66TC94EWWdEnHbAnKM7MiZp4pLDPEig63B0MW2+w="
+      "hash": "sha256-8KtA+oeMvHKy4mMjXfLjGMXYYvAw278qaJApuW7e404="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-LTW66TC94EWWdEnHbAnKM7MiZp4pLDPEig63B0MW2+w="
+      "hash": "sha256-8KtA+oeMvHKy4mMjXfLjGMXYYvAw278qaJApuW7e404="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-LTW66TC94EWWdEnHbAnKM7MiZp4pLDPEig63B0MW2+w="
+      "hash": "sha256-8KtA+oeMvHKy4mMjXfLjGMXYYvAw278qaJApuW7e404="
     }
   },
-  "version": "0.21.5"
+  "version": "0.23.0"
 }

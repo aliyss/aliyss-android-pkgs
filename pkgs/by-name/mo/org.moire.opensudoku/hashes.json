@@ -1,18 +1,18 @@
 {
-  "apkName": "org.moire.opensudoku_20261231.apk",
+  "apkName": "org.moire.opensudoku_20261232.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-vpfwLphEdoPzR2YuIgkfARHarR45GT2yxZxsVaEk3KI="
+      "hash": "sha256-W2MFyS+DaMkBlBXXu5X+dFwp/IKO7ZypUixZDcnsyIg="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-vpfwLphEdoPzR2YuIgkfARHarR45GT2yxZxsVaEk3KI="
+      "hash": "sha256-W2MFyS+DaMkBlBXXu5X+dFwp/IKO7ZypUixZDcnsyIg="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-vpfwLphEdoPzR2YuIgkfARHarR45GT2yxZxsVaEk3KI="
+      "hash": "sha256-W2MFyS+DaMkBlBXXu5X+dFwp/IKO7ZypUixZDcnsyIg="
     }
   },
-  "version": "5.2.0"
+  "version": "5.2.1"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "app.passwordstore.pando85_13000.apk",
+  "apkName": "app.passwordstore.pando85_13001.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-oCAilFHqpQsvfg0wjy+bJpdQ07HMLEeGwiXr1GEaJn4="
+      "hash": "sha256-fM8pXNZJysDujtLRWSHm6ns3R44tHhKKm996cjwWSxs="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-oCAilFHqpQsvfg0wjy+bJpdQ07HMLEeGwiXr1GEaJn4="
+      "hash": "sha256-fM8pXNZJysDujtLRWSHm6ns3R44tHhKKm996cjwWSxs="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-oCAilFHqpQsvfg0wjy+bJpdQ07HMLEeGwiXr1GEaJn4="
+      "hash": "sha256-fM8pXNZJysDujtLRWSHm6ns3R44tHhKKm996cjwWSxs="
     }
   },
-  "version": "1.30.0"
+  "version": "1.30.1"
 }

@@ -1,18 +1,18 @@
 {
-  "apkName": "io.github.nofuturekid.nova_134.apk",
+  "apkName": "io.github.nofuturekid.nova_139.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-pHBdPom1r0zK1chD4DbxhN8FoVPreNOahDufsqQbnbU="
+      "hash": "sha256-ZKaeAFzoloryExyhYc3I+xG7HxHZUh+L5dOaBluZwNI="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-pHBdPom1r0zK1chD4DbxhN8FoVPreNOahDufsqQbnbU="
+      "hash": "sha256-ZKaeAFzoloryExyhYc3I+xG7HxHZUh+L5dOaBluZwNI="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-pHBdPom1r0zK1chD4DbxhN8FoVPreNOahDufsqQbnbU="
+      "hash": "sha256-ZKaeAFzoloryExyhYc3I+xG7HxHZUh+L5dOaBluZwNI="
     }
   },
-  "version": "0.1.48"
+  "version": "0.1.49"
 }

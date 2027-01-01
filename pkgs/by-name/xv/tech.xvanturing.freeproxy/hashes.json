@@ -1,18 +1,18 @@
 {
-  "apkName": "tech.xvanturing.freeproxy_4.apk",
+  "apkName": "tech.xvanturing.freeproxy_5.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-YfnuBHva98Jn+uShNXsq+F2QHjdsDk/Erl5SVdfaK8E="
+      "hash": "sha256-T0cBFnDvqibmgauSh7Drwjrx2aVC3q5sm0IljOI8P1k="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-YfnuBHva98Jn+uShNXsq+F2QHjdsDk/Erl5SVdfaK8E="
+      "hash": "sha256-T0cBFnDvqibmgauSh7Drwjrx2aVC3q5sm0IljOI8P1k="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-YfnuBHva98Jn+uShNXsq+F2QHjdsDk/Erl5SVdfaK8E="
+      "hash": "sha256-T0cBFnDvqibmgauSh7Drwjrx2aVC3q5sm0IljOI8P1k="
     }
   },
-  "version": "1.0.3"
+  "version": "1.1.0"
 }

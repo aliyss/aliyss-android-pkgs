@@ -1,18 +1,18 @@
 {
-  "apkName": "rkr.simplekeyboard.inputmethod_152.apk",
+  "apkName": "rkr.simplekeyboard.inputmethod_153.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-G01f6e5+R2I90djL+dY1vL2OWSKajTbJ7lxs3+ry9yg="
+      "hash": "sha256-jfgVPf3Sr7rS9s+hUIjTY7QVjeCyu6d25dydo2IERSo="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-G01f6e5+R2I90djL+dY1vL2OWSKajTbJ7lxs3+ry9yg="
+      "hash": "sha256-jfgVPf3Sr7rS9s+hUIjTY7QVjeCyu6d25dydo2IERSo="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-G01f6e5+R2I90djL+dY1vL2OWSKajTbJ7lxs3+ry9yg="
+      "hash": "sha256-jfgVPf3Sr7rS9s+hUIjTY7QVjeCyu6d25dydo2IERSo="
     }
   },
-  "version": "6.11"
+  "version": "6.12"
 }

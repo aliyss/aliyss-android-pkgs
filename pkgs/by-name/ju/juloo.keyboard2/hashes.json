@@ -1,18 +1,18 @@
 {
-  "apkName": "juloo.keyboard2_58_0fd96da.apk",
+  "apkName": "juloo.keyboard2_59_0fd96da.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-FClpAlkeXjyPkECz/IownQBxzQ+kCFwVnxGHpIciiB0="
+      "hash": "sha256-bkt0VSnv2iwxZSwy4pKLn8sTV9hE18fp5SVMhl7zmvM="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-FClpAlkeXjyPkECz/IownQBxzQ+kCFwVnxGHpIciiB0="
+      "hash": "sha256-bkt0VSnv2iwxZSwy4pKLn8sTV9hE18fp5SVMhl7zmvM="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-FClpAlkeXjyPkECz/IownQBxzQ+kCFwVnxGHpIciiB0="
+      "hash": "sha256-bkt0VSnv2iwxZSwy4pKLn8sTV9hE18fp5SVMhl7zmvM="
     }
   },
-  "version": "2.2.1"
+  "version": "2.3.0"
 }

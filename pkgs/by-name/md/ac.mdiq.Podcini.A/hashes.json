@@ -1,18 +1,18 @@
 {
-  "apkName": "ac.mdiq.Podcini.A_178.apk",
+  "apkName": "ac.mdiq.Podcini.A_179.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-XhnNfHOgIEXzFm/DMa+IbrbqxzIf0YxyNXaCcUw63yE="
+      "hash": "sha256-9r0dCPi+oTzwLp44UxDNSkUwX1grf1F2FkwHiwYQlI8="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-XhnNfHOgIEXzFm/DMa+IbrbqxzIf0YxyNXaCcUw63yE="
+      "hash": "sha256-9r0dCPi+oTzwLp44UxDNSkUwX1grf1F2FkwHiwYQlI8="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-XhnNfHOgIEXzFm/DMa+IbrbqxzIf0YxyNXaCcUw63yE="
+      "hash": "sha256-9r0dCPi+oTzwLp44UxDNSkUwX1grf1F2FkwHiwYQlI8="
     }
   },
-  "version": "12.29.3"
+  "version": "12.29.4"
 }

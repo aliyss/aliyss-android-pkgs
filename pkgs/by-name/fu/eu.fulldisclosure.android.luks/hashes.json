@@ -1,18 +1,18 @@
 {
-  "apkName": "eu.fulldisclosure.android.luks_2.apk",
+  "apkName": "eu.fulldisclosure.android.luks_4.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-tss+mkP3j0ZQGgrpu/QWqV58IU2be9kKU1FdFcDxQ4E="
+      "hash": "sha256-SWBlGhkbwswdev2G30p4UvhhhGUEThoaJXLIWBDJ73s="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-tss+mkP3j0ZQGgrpu/QWqV58IU2be9kKU1FdFcDxQ4E="
+      "hash": "sha256-SWBlGhkbwswdev2G30p4UvhhhGUEThoaJXLIWBDJ73s="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-tss+mkP3j0ZQGgrpu/QWqV58IU2be9kKU1FdFcDxQ4E="
+      "hash": "sha256-SWBlGhkbwswdev2G30p4UvhhhGUEThoaJXLIWBDJ73s="
     }
   },
-  "version": "1.1"
+  "version": "1.3"
 }
