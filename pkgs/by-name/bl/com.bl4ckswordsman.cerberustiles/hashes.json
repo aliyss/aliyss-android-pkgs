@@ -1,18 +1,18 @@
 {
-  "apkName": "com.bl4ckswordsman.cerberustiles_504.apk",
+  "apkName": "com.bl4ckswordsman.cerberustiles_505.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-a0KLpJNX6laazKRXq02T9NfLc+bbHTuzXoB6YCbgcE4="
+      "hash": "sha256-Ay59PBX7tIMYhaERl4nVF7rnbCgra1/8X9M6i9vqXW0="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-a0KLpJNX6laazKRXq02T9NfLc+bbHTuzXoB6YCbgcE4="
+      "hash": "sha256-Ay59PBX7tIMYhaERl4nVF7rnbCgra1/8X9M6i9vqXW0="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-a0KLpJNX6laazKRXq02T9NfLc+bbHTuzXoB6YCbgcE4="
+      "hash": "sha256-Ay59PBX7tIMYhaERl4nVF7rnbCgra1/8X9M6i9vqXW0="
     }
   },
-  "version": "0.5.4"
+  "version": "0.5.5"
 }
