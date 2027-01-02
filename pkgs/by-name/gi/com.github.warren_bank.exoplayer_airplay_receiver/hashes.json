@@ -1,18 +1,18 @@
 {
-  "apkName": "com.github.warren_bank.exoplayer_airplay_receiver_3150423.apk",
+  "apkName": "com.github.warren_bank.exoplayer_airplay_receiver_3160024.apk",
   "architectures": {
     "aarch64-darwin": {
       "archStr": "universal",
-      "hash": "sha256-+BLDGQtTNu1ypJIjj+tg0QKCwGNJStAMQ68JyP7UwFU="
+      "hash": "sha256-RJQqr3xPLnkrCrKKjpmGRifiB9LPppCxYy9ojacISYo="
     },
     "aarch64-linux": {
       "archStr": "universal",
-      "hash": "sha256-+BLDGQtTNu1ypJIjj+tg0QKCwGNJStAMQ68JyP7UwFU="
+      "hash": "sha256-RJQqr3xPLnkrCrKKjpmGRifiB9LPppCxYy9ojacISYo="
     },
     "x86_64-linux": {
       "archStr": "universal",
-      "hash": "sha256-+BLDGQtTNu1ypJIjj+tg0QKCwGNJStAMQ68JyP7UwFU="
+      "hash": "sha256-RJQqr3xPLnkrCrKKjpmGRifiB9LPppCxYy9ojacISYo="
     }
   },
-  "version": "003.15.04-23API"
+  "version": "003.16.00-24API"
 }

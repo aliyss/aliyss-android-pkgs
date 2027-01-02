@@ -1,16 +1,10 @@
 {
   "versions": [
     {
-      "version": "25.33.1"
-    },
-    {
       "version": "26.14.1"
     },
     {
       "version": "26.15.0"
-    },
-    {
-      "version": "26.16.0"
     },
     {
       "version": "26.21.2"

@@ -1,16 +1,16 @@
 {
   "versions": [
     {
+      "version": "003.16.00-24API",
+      "versionCode": 3160024
+    },
+    {
       "version": "003.15.04-23API",
       "versionCode": 3150423
     },
     {
       "version": "003.15.03-23API",
       "versionCode": 3150323
-    },
-    {
-      "version": "003.15.02-23API",
-      "versionCode": 3150223
     }
   ]
 }
